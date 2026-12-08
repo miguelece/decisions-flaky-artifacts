@@ -6,7 +6,7 @@ This repository holds the code, tests, frozen folds, saved predictions, results 
 - **Categorization is where some decision models deliver.** Kev-4B and the three zero-shot models reach macro-F1 from 0.589 to 0.688, against a floor of 0.181, and the signal replicates on an independently built dataset.
 - **The calibration claim does not hold.** Every model needs recalibration, and 0 of 30 model and calibration combinations stay calibrated when the flaky share moves.
 
-The supplement, with the full design, extended results and full tables, is [`paper/supplement.pdf`](paper/supplement.pdf).
+The paper is [`paper/final_report.pdf`](paper/final_report.pdf). The supplement, with the full design, extended results and full tables, is [`paper/supplement.pdf`](paper/supplement.pdf).
 
 ## What each folder holds
 
@@ -19,7 +19,7 @@ The supplement, with the full design, extended results and full tables, is [`pap
 | `data/processed/folds/` | The frozen folds: test ids only, with SHA-256 checksums checked on load. |
 | `results/` | Every analysis's saved output, as JSON, Markdown and CSV. `results/runs/` holds each training run's predictions and metrics, and `results/hosted_zeroshot/` and similar folders hold the hosted models' saved answers. `results/final/` holds the paper's numbers (`numbers.tex`, one LaTeX macro per number, with each macro's source file and key in `numbers.json`), tables and figures. |
 | `docs/` | `reproduction.md` (what each step needs, with measured times), `cues.md` (the frozen cue list), and `adr/` (design decisions: model input, calibration protocol, duplicates, name stripping, the RLCD fix, the prevalence metric). |
-| `paper/` | `supplement.pdf`. |
+| `paper/` | The paper (`final_report.pdf`) and its supplement (`supplement.pdf`). |
 
 ## Install
 
@@ -104,6 +104,6 @@ Training and scoring ran on a 12 GB NVIDIA GeForce RTX 5070 Ti Laptop GPU under 
 
 ## License
 
-The code (`src/`, `scripts/`, `tests/`, `configs/`) is under the MIT License, in [`LICENSE`](LICENSE). The results, documentation, fold files and supplement (`results/`, `docs/`, `data/processed/folds/`, `paper/`) are under the Creative Commons Attribution 4.0 International License (CC BY 4.0), in [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0).
+The code (`src/`, `scripts/`, `tests/`, `configs/`) is under the MIT License, in [`LICENSE`](LICENSE). The results, documentation, fold files, paper and supplement (`results/`, `docs/`, `data/processed/folds/`, `paper/`) are under the Creative Commons Attribution 4.0 International License (CC BY 4.0), in [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0).
 
 The datasets the code reads are not part of this repository and keep their own terms. FlakyFix's fix-category labels in `results/fix_categories/mapping.csv` are the FlakyFix authors' work, redistributed under CC BY 4.0 from its replication package (<https://doi.org/10.6084/m9.figshare.22756685>).
