@@ -104,6 +104,6 @@ Training and scoring ran on a 12 GB NVIDIA GeForce RTX 5070 Ti Laptop GPU under 
 
 ## License
 
-The code (`src/`, `scripts/`, `tests/`, `configs/`) is under the MIT License. The results, documentation and supplement (`results/`, `docs/`, `data/processed/folds/`, `paper/`) are under CC BY 4.0. See [`LICENSE`](LICENSE).
+The code (`src/`, `scripts/`, `tests/`, `configs/`) is under the MIT License, in [`LICENSE`](LICENSE). The results, documentation, fold files and supplement (`results/`, `docs/`, `data/processed/folds/`, `paper/`) are under the Creative Commons Attribution 4.0 International License (CC BY 4.0), in [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0).
 
-The datasets keep their own terms. FlakyFix's fix-category labels in `results/fix_categories/mapping.csv` come from its replication package (<https://doi.org/10.6084/m9.figshare.22756685>, CC BY 4.0).
+The datasets the code reads are not part of this repository and keep their own terms. FlakyFix's fix-category labels in `results/fix_categories/mapping.csv` are the FlakyFix authors' work, redistributed under CC BY 4.0 from its replication package (<https://doi.org/10.6084/m9.figshare.22756685>).
