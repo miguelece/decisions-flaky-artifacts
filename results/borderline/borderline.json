@@ -1,0 +1,3231 @@
+{
+ "resamples": {
+  "categories": 10000,
+  "budget_seeds": 10000,
+  "context": 10000,
+  "category_transfer": 10000
+ },
+ "replicate": 1000,
+ "checked_against_published": true,
+ "near": 0.01,
+ "near_per_100": 1.0,
+ "mc_z": 2,
+ "summary": {
+  "margins": {
+   "verdicts": 48,
+   "borderline": 8,
+   "not_stable_old": 2,
+   "not_stable_new": 2,
+   "not_stable": 2,
+   "not_stable_not_borderline": 0
+  },
+  "sensitivities": {
+   "verdicts": 66,
+   "borderline": 36,
+   "not_stable_old": 6,
+   "not_stable_new": 8,
+   "not_stable": 11,
+   "not_stable_not_borderline": 0
+  },
+  "budget_seeds": {
+   "verdicts": 72,
+   "borderline": 27,
+   "not_stable_old": 7,
+   "not_stable_new": 7,
+   "not_stable": 7,
+   "not_stable_not_borderline": 1
+  },
+  "context": {
+   "verdicts": 126,
+   "borderline": 41,
+   "not_stable_old": 1,
+   "not_stable_new": 2,
+   "not_stable": 2,
+   "not_stable_not_borderline": 0
+  },
+  "category_transfer": {
+   "verdicts": 132,
+   "borderline": 38,
+   "not_stable_old": 9,
+   "not_stable_new": 8,
+   "not_stable": 11,
+   "not_stable_not_borderline": 3
+  }
+ },
+ "median_mcse_borderline": 0.001141894318075154,
+ "not_stable": [
+  {
+   "key": [
+    "margins",
+    "ReproFlake",
+    "RLCD Laya-512",
+    "raw",
+    "margin"
+   ],
+   "label": "ReproFlake margin over the floor, RLCD Laya-512, raw",
+   "point": 0.05678807710237624,
+   "old": {
+    "point": 0.05678807710237624,
+    "lo": 0.014953141227857026,
+    "hi": 0.1097476994377021,
+    "dropped": 0,
+    "se_lo": 0.0007615887117759651,
+    "se_hi": 0.0010917774207684777
+   },
+   "new": {
+    "point": 0.05678807710237624,
+    "lo": 0.006062842482238262,
+    "hi": 0.1274855665569403,
+    "dropped": 0,
+    "se_lo": 0.0004655971381038876,
+    "se_hi": 0.001454762986381794
+   },
+   "per_unit": [
+    {
+     "point": 0.10288878497818202,
+     "lo": 0.01611539690078907,
+     "hi": 0.17097596749132798,
+     "dropped": 0,
+     "se_lo": 0.0009568578154869889,
+     "se_hi": 0.0013122680510710555
+    },
+    {
+     "point": 0.04349064405309108,
+     "lo": 0.0007331030332348515,
+     "hi": 0.12465005518339535,
+     "dropped": 0,
+     "se_lo": 0.00031267258821573995,
+     "se_hi": 0.001630356129729782
+    },
+    {
+     "point": 0.02398480227585556,
+     "lo": -2.026705614861855e-05,
+     "hi": 0.07301188752790137,
+     "dropped": 0,
+     "se_lo": 1.743725594283152e-05,
+     "se_hi": 0.0015196659120207123
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 9,
+      "ahead": 1
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 9,
+      "ahead": 1
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": null
+  },
+  {
+   "key": [
+    "margins",
+    "ReproFlake",
+    "CE-only Laya-512",
+    "bcts",
+    "margin"
+   ],
+   "label": "ReproFlake margin over the floor, CE-only Laya-512, BCTS",
+   "point": 0.11126496457662541,
+   "old": {
+    "point": 0.11126496457662541,
+    "lo": 0.04779206995319687,
+    "hi": 0.18034887638730465,
+    "dropped": 0,
+    "se_lo": 0.0012848552864558882,
+    "se_hi": 0.000974829702759597
+   },
+   "new": {
+    "point": 0.11126496457662541,
+    "lo": 0.01219753749498541,
+    "hi": 0.18131411140978193,
+    "dropped": 0,
+    "se_lo": 0.0006508765180852361,
+    "se_hi": 0.0014093507392743954
+   },
+   "per_unit": [
+    {
+     "point": 0.08583252076294515,
+     "lo": 0.0021289685591306053,
+     "hi": 0.17094903419410176,
+     "dropped": 0,
+     "se_lo": 0.0008851802672276282,
+     "se_hi": 0.0011705244619944072
+    },
+    {
+     "point": 0.09542177610470656,
+     "lo": 0.025138460568292244,
+     "hi": 0.18934965547329002,
+     "dropped": 0,
+     "se_lo": 0.0009547075807571914,
+     "se_hi": 0.0012509495378137947
+    },
+    {
+     "point": 0.1525405968622244,
+     "lo": 0.06232513633012483,
+     "hi": 0.24586162287431665,
+     "dropped": 0,
+     "se_lo": 0.0013855548460226519,
+     "se_hi": 0.0011220681754065265
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 9,
+      "level": 1
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 9,
+      "level": 1
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "idoft_three_way",
+    "Kev-4B",
+    "raw",
+    "minus_length"
+   ],
+   "label": "ReproFlake iDoFT-sourced ID/OD/NIO, Kev-4B minus length, raw",
+   "point": 0.07897452294712731,
+   "old": {
+    "point": 0.07897452294712731,
+    "lo": 0.01402093304100233,
+    "hi": 0.1928181501446912,
+    "dropped": 0,
+    "se_lo": 0.00125686923278287,
+    "se_hi": 0.0008475881789911516
+   },
+   "new": {
+    "point": 0.07897452294712731,
+    "lo": 0.009687742016755782,
+    "hi": 0.231788081258932,
+    "dropped": 0,
+    "se_lo": 0.0012088225959638321,
+    "se_hi": 0.01021330617545696
+   },
+   "per_unit": [
+    {
+     "point": 0.09478170042317102,
+     "lo": 0.01911174569245852,
+     "hi": 0.4272198862132614,
+     "dropped": 0,
+     "se_lo": 0.0013046884589898167,
+     "se_hi": 0.0006718932283608647
+    },
+    {
+     "point": 0.05036159044268418,
+     "lo": 0.005391357074196271,
+     "hi": 0.14300019200368436,
+     "dropped": 0,
+     "se_lo": 0.0010061105138161053,
+     "se_hi": 0.0022027164195108917
+    },
+    {
+     "point": 0.09178027797552668,
+     "lo": 0.003939437948103647,
+     "hi": 0.14061596520827388,
+     "dropped": 0,
+     "se_lo": 0.0009277820969509631,
+     "se_hi": 0.0017985627701422868
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "ahead",
+     "replicates": {
+      "level": 1,
+      "ahead": 9
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "ahead",
+     "replicates": {
+      "level": 1,
+      "ahead": 9
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "without_idoft_overlap",
+    "Kev-4B",
+    "bcts",
+    "minus_length"
+   ],
+   "label": "ReproFlake without IDoFT overlap, Kev-4B minus length, BCTS",
+   "point": 0.18035553985837488,
+   "old": {
+    "point": 0.18035553985837488,
+    "lo": 0.018797830388062868,
+    "hi": 0.3308862099860948,
+    "dropped": 0,
+    "se_lo": 0.0021903372766567675,
+    "se_hi": 0.001768114165040302
+   },
+   "new": {
+    "point": 0.18035553985837488,
+    "lo": 0.0020140941170699003,
+    "hi": 0.30099641323744675,
+    "dropped": 0,
+    "se_lo": 0.0018268729768270986,
+    "se_hi": 0.001684517428922172
+   },
+   "per_unit": [
+    {
+     "point": 0.19874671247033354,
+     "lo": 0.020391573325527178,
+     "hi": 0.3652690203142121,
+     "dropped": 0,
+     "se_lo": 0.0017945268875728115,
+     "se_hi": 0.0025930563669712414
+    },
+    {
+     "point": 0.17300676669475767,
+     "lo": 0.012201601025068844,
+     "hi": 0.32631448723091555,
+     "dropped": 0,
+     "se_lo": 0.00222872458551282,
+     "se_hi": 0.0030716569614828437
+    },
+    {
+     "point": 0.16931314041003337,
+     "lo": 0.017377064205144257,
+     "hi": 0.3105461777533011,
+     "dropped": 0,
+     "se_lo": 0.002416276567469733,
+     "se_hi": 0.0016543619533130605
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 10
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": true,
+     "reasons": []
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 7,
+      "level": 3
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "idoft_three_way",
+    "Kev-4B",
+    "bcts",
+    "minus_length"
+   ],
+   "label": "ReproFlake iDoFT-sourced ID/OD/NIO, Kev-4B minus length, BCTS",
+   "point": 0.0797622623612616,
+   "old": {
+    "point": 0.0797622623612616,
+    "lo": 0.03145332568346416,
+    "hi": 0.1689958862970244,
+    "dropped": 0,
+    "se_lo": 0.001451236477279183,
+    "se_hi": 0.0017511546013999346
+   },
+   "new": {
+    "point": 0.0797622623612616,
+    "lo": 0.0012168570020783173,
+    "hi": 0.174801548436357,
+    "dropped": 0,
+    "se_lo": 0.0010186501978848572,
+    "se_hi": 0.0020634232177651757
+   },
+   "per_unit": [
+    {
+     "point": 0.06266106260396281,
+     "lo": 0.01255015530454236,
+     "hi": 0.12395629439342065,
+     "dropped": 0,
+     "se_lo": 0.001154416657489804,
+     "se_hi": 0.0016020391864497718
+    },
+    {
+     "point": 0.07790020212740789,
+     "lo": 0.022763166244271937,
+     "hi": 0.15614278205670562,
+     "dropped": 0,
+     "se_lo": 0.0015281310151946392,
+     "se_hi": 0.0010651600591997934
+    },
+    {
+     "point": 0.09872552235241422,
+     "lo": 0.038616817952700846,
+     "hi": 0.32023573727430754,
+     "dropped": 0,
+     "se_lo": 0.0019007529426240954,
+     "se_hi": 0.004624383802975196
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 10
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": true,
+     "reasons": []
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "ahead",
+     "replicates": {
+      "level": 4,
+      "ahead": 6
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "without_idoft_overlap",
+    "Clef",
+    "raw",
+    "minus_length"
+   ],
+   "label": "ReproFlake without IDoFT overlap, Clef minus length, raw",
+   "point": 0.14813992325516995,
+   "old": {
+    "point": 0.14813992325516995,
+    "lo": 0.0068433537874005145,
+    "hi": 0.2917113803141153,
+    "dropped": 0,
+    "se_lo": 0.002100619237437734,
+    "se_hi": 0.0019604423770537838
+   },
+   "new": {
+    "point": 0.14813992325516995,
+    "lo": 0.0068433537874005145,
+    "hi": 0.2917113803141153,
+    "dropped": 0,
+    "se_lo": 0.002100619237437734,
+    "se_hi": 0.0019604423770537838
+   },
+   "per_unit": [
+    {
+     "point": 0.14813992325516995,
+     "lo": 0.0068433537874005145,
+     "hi": 0.2917113803141153,
+     "dropped": 0,
+     "se_lo": 0.002100619237437734,
+     "se_hi": 0.0019604423770537838
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 9,
+      "level": 1
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 9,
+      "level": 1
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "without_idoft_overlap",
+    "Clef",
+    "bcts",
+    "minus_length"
+   ],
+   "label": "ReproFlake without IDoFT overlap, Clef minus length, BCTS",
+   "point": 0.2029409698158514,
+   "old": {
+    "point": 0.2029409698158514,
+    "lo": 0.04294741274597142,
+    "hi": 0.3413919998595495,
+    "dropped": 0,
+    "se_lo": 0.002087208097676513,
+    "se_hi": 0.002553543688441906
+   },
+   "new": {
+    "point": 0.2029409698158514,
+    "lo": -0.0048646632124545765,
+    "hi": 0.30628620917157123,
+    "dropped": 0,
+    "se_lo": 0.0021821135396101476,
+    "se_hi": 0.002460795595852716
+   },
+   "per_unit": [
+    {
+     "point": 0.2029409698158514,
+     "lo": 0.04294741274597142,
+     "hi": 0.3413919998595495,
+     "dropped": 0,
+     "se_lo": 0.002087208097676513,
+     "se_hi": 0.002553543688441906
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 10
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": true,
+     "reasons": []
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "level",
+     "replicates": {
+      "ahead": 2,
+      "level": 8
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "idoft_three_way",
+    "Clef",
+    "bcts",
+    "minus_floor"
+   ],
+   "label": "ReproFlake iDoFT-sourced ID/OD/NIO, Clef minus floor, BCTS",
+   "point": 0.06046239578506152,
+   "old": {
+    "point": 0.06046239578506152,
+    "lo": -0.0012822270854710022,
+    "hi": 0.1728795582270497,
+    "dropped": 0,
+    "se_lo": 0.0004693166953944894,
+    "se_hi": 0.0008727309646850423
+   },
+   "new": {
+    "point": 0.06046239578506152,
+    "lo": -0.02547957005981085,
+    "hi": 0.15614731493090975,
+    "dropped": 0,
+    "se_lo": 0.0011813042608193325,
+    "se_hi": 0.0016527307721389273
+   },
+   "per_unit": [
+    {
+     "point": 0.06046239578506152,
+     "lo": -0.0012822270854710022,
+     "hi": 0.1728795582270497,
+     "dropped": 0,
+     "se_lo": 0.0004693166953944894,
+     "se_hi": 0.0008727309646850423
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "level",
+     "replicates": {
+      "ahead": 2,
+      "level": 8
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 10
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": true,
+     "reasons": []
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "without_idoft_overlap",
+    "Clef-flash",
+    "raw",
+    "minus_length"
+   ],
+   "label": "ReproFlake without IDoFT overlap, Clef-flash minus length, raw",
+   "point": 0.17050130435612976,
+   "old": {
+    "point": 0.17050130435612976,
+    "lo": -0.0012121368691116582,
+    "hi": 0.33892227667391456,
+    "dropped": 0,
+    "se_lo": 0.002181169570137892,
+    "se_hi": 0.002993791940129692
+   },
+   "new": {
+    "point": 0.17050130435612976,
+    "lo": -0.0012121368691116582,
+    "hi": 0.33892227667391456,
+    "dropped": 0,
+    "se_lo": 0.002181169570137892,
+    "se_hi": 0.002993791940129692
+   },
+   "per_unit": [
+    {
+     "point": 0.17050130435612976,
+     "lo": -0.0012121368691116582,
+     "hi": 0.33892227667391456,
+     "dropped": 0,
+     "se_lo": 0.002181169570137892,
+     "se_hi": 0.002993791940129692
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "level",
+     "replicates": {
+      "ahead": 6,
+      "level": 4
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "level",
+     "replicates": {
+      "ahead": 6,
+      "level": 4
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "without_idoft_overlap",
+    "Clef-flash",
+    "bcts",
+    "minus_floor"
+   ],
+   "label": "ReproFlake without IDoFT overlap, Clef-flash minus floor, BCTS",
+   "point": 0.18301099865631637,
+   "old": {
+    "point": 0.18301099865631637,
+    "lo": 0.04225542499437533,
+    "hi": 0.34579306242945723,
+    "dropped": 0,
+    "se_lo": 0.001581445351673122,
+    "se_hi": 0.0024678025535724846
+   },
+   "new": {
+    "point": 0.18301099865631637,
+    "lo": -0.00044476943680431177,
+    "hi": 0.3290421558640269,
+    "dropped": 0,
+    "se_lo": 0.001955417721602043,
+    "se_hi": 0.0018591073212110842
+   },
+   "per_unit": [
+    {
+     "point": 0.18301099865631637,
+     "lo": 0.04225542499437533,
+     "hi": 0.34579306242945723,
+     "dropped": 0,
+     "se_lo": 0.001581445351673122,
+     "se_hi": 0.0024678025535724846
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 10
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": true,
+     "reasons": []
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "level",
+     "replicates": {
+      "ahead": 4,
+      "level": 6
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "without_idoft_overlap",
+    "Clef-flash",
+    "bcts",
+    "minus_length"
+   ],
+   "label": "ReproFlake without IDoFT overlap, Clef-flash minus length, BCTS",
+   "point": 0.14961011064216245,
+   "old": {
+    "point": 0.14961011064216245,
+    "lo": 0.00118976033251744,
+    "hi": 0.3150493240341142,
+    "dropped": 0,
+    "se_lo": 0.0014683424297002867,
+    "se_hi": 0.002063871443097859
+   },
+   "new": {
+    "point": 0.14961011064216245,
+    "lo": -0.037513103749421066,
+    "hi": 0.2978689964068308,
+    "dropped": 0,
+    "se_lo": 0.0016404752185561755,
+    "se_hi": 0.0026754849401029457
+   },
+   "per_unit": [
+    {
+     "point": 0.14961011064216245,
+     "lo": 0.00118976033251744,
+     "hi": 0.3150493240341142,
+     "dropped": 0,
+     "se_lo": 0.0014683424297002867,
+     "se_hi": 0.002063871443097859
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "ahead",
+     "replicates": {
+      "level": 5,
+      "ahead": 5
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 10
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": true,
+     "reasons": []
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "without_idoft_overlap",
+    "Jev",
+    "bcts",
+    "minus_length"
+   ],
+   "label": "ReproFlake without IDoFT overlap, Jev minus length, BCTS",
+   "point": 0.1806789950563692,
+   "old": {
+    "point": 0.1806789950563692,
+    "lo": 0.03753817543899676,
+    "hi": 0.3230994910576411,
+    "dropped": 0,
+    "se_lo": 0.001733549270130641,
+    "se_hi": 0.0019806782133287293
+   },
+   "new": {
+    "point": 0.1806789950563692,
+    "lo": -0.010065960932702277,
+    "hi": 0.31506874678713437,
+    "dropped": 0,
+    "se_lo": 0.001664236000260888,
+    "se_hi": 0.0030302735442673534
+   },
+   "per_unit": [
+    {
+     "point": 0.1806789950563692,
+     "lo": 0.03753817543899676,
+     "hi": 0.3230994910576411,
+     "dropped": 0,
+     "se_lo": 0.001733549270130641,
+     "se_hi": 0.0019806782133287293
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 10
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": true,
+     "reasons": []
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "level",
+     "replicates": {
+      "ahead": 1,
+      "level": 9
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 2,
+   "primary": null
+  },
+  {
+   "key": [
+    "sensitivities",
+    "idoft_three_way",
+    "Jev",
+    "bcts",
+    "minus_length"
+   ],
+   "label": "ReproFlake iDoFT-sourced ID/OD/NIO, Jev minus length, BCTS",
+   "point": 0.22893308237034055,
+   "old": {
+    "point": 0.22893308237034055,
+    "lo": -0.000300507993914563,
+    "hi": 0.292662332918811,
+    "dropped": 0,
+    "se_lo": 0.0018067045909000157,
+    "se_hi": 0.000979598259562453
+   },
+   "new": {
+    "point": 0.22893308237034055,
+    "lo": -0.029443708715228972,
+    "hi": 0.27150529835684356,
+    "dropped": 0,
+    "se_lo": 0.0011024254295451674,
+    "se_hi": 0.000953800723097642
+   },
+   "per_unit": [
+    {
+     "point": 0.22893308237034055,
+     "lo": -0.000300507993914563,
+     "hi": 0.292662332918811,
+     "dropped": 0,
+     "se_lo": 0.0018067045909000157,
+     "se_hi": 0.000979598259562453
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 4,
+      "ahead": 6
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 10
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": true,
+     "reasons": []
+    }
+   },
+   "kind": "runs",
+   "units": 2,
+   "primary": null
+  },
+  {
+   "key": [
+    "budget_seeds",
+    "Length-only",
+    "CodeBERT CE",
+    "raw",
+    "top5_per_100"
+   ],
+   "label": "FlakeBench detection, CodeBERT CE minus Length-only, top5_per_100",
+   "point": 6.577344701583433,
+   "old": {
+    "point": 6.577344701583433,
+    "lo": 1.8003035256429294,
+    "hi": 10.960588749740573,
+    "dropped": 0,
+    "se_lo": 0.06374119758632713,
+    "se_hi": 0.07335350126995532
+   },
+   "new": {
+    "point": 6.577344701583433,
+    "lo": 1.2808936454636644,
+    "hi": 11.460988149110758,
+    "dropped": 0,
+    "se_lo": 0.07101975427631979,
+    "se_hi": 0.07233414888584644
+   },
+   "per_unit": [
+    {
+     "point": 6.090133982947625,
+     "lo": 1.0315659437927907,
+     "hi": 10.61310461226024,
+     "dropped": 0,
+     "se_lo": 0.072821244019047,
+     "se_hi": 0.07721961147364187
+    },
+    {
+     "point": 6.333739342265531,
+     "lo": 0.20538959948407,
+     "hi": 12.003198420630554,
+     "dropped": 0,
+     "se_lo": 0.12061271257990569,
+     "se_hi": 0.07183163418862204
+    },
+    {
+     "point": 7.308160779537149,
+     "lo": 0.8354767171048259,
+     "hi": 13.443879231630174,
+     "dropped": 0,
+     "se_lo": 0.08653942531225045,
+     "se_hi": 0.10899437058563954
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "ahead",
+     "replicates": {
+      "level": 3,
+      "ahead": 7
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "ahead",
+     "replicates": {
+      "level": 3,
+      "ahead": 7
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": null
+  },
+  {
+   "key": [
+    "budget_seeds",
+    "Length + surface features",
+    "Kev-4B (binary head)",
+    "raw",
+    "top5_per_100"
+   ],
+   "label": "FlakeBench detection, Kev-4B (binary head) minus Length + surface features, top5_per_100",
+   "point": 7.226958993097847,
+   "old": {
+    "point": 7.226958993097847,
+    "lo": 1.2576668477866708,
+    "hi": 13.741483784295,
+    "dropped": 0,
+    "se_lo": 0.07325306267196652,
+    "se_hi": 0.08813737863420634
+   },
+   "new": {
+    "point": 7.226958993097847,
+    "lo": 1.0169299754296686,
+    "hi": 13.975569959873676,
+    "dropped": 0,
+    "se_lo": 0.07754532296627303,
+    "se_hi": 0.08367441151321131
+   },
+   "per_unit": [
+    {
+     "point": 8.76979293544458,
+     "lo": 2.491583121712601,
+     "hi": 15.62120202945173,
+     "dropped": 0,
+     "se_lo": 0.07951244496348675,
+     "se_hi": 0.1065621231260998
+    },
+    {
+     "point": 6.577344701583437,
+     "lo": 0.47450240898389645,
+     "hi": 13.229736173095915,
+     "dropped": 0,
+     "se_lo": 0.11923756922717832,
+     "se_hi": 0.1143274388379778
+    },
+    {
+     "point": 6.333739342265529,
+     "lo": -0.3019460342445301,
+     "hi": 13.273558539052631,
+     "dropped": 0,
+     "se_lo": 0.11417866061596982,
+     "se_hi": 0.09301783769169791
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 8,
+      "ahead": 2
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 8,
+      "ahead": 2
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": null
+  },
+  {
+   "key": [
+    "budget_seeds",
+    "Length + surface features",
+    "Kev-4B (six-way head)",
+    "raw",
+    "top5_per_100"
+   ],
+   "label": "FlakeBench detection, Kev-4B (six-way head) minus Length + surface features, top5_per_100",
+   "point": 6.902151847340642,
+   "old": {
+    "point": 6.902151847340642,
+    "lo": 1.9928871989975456,
+    "hi": 12.731070578738892,
+    "dropped": 0,
+    "se_lo": 0.05780517387325368,
+    "se_hi": 0.09951940274191973
+   },
+   "new": {
+    "point": 6.902151847340642,
+    "lo": 1.6898493526495648,
+    "hi": 12.944357510564132,
+    "dropped": 0,
+    "se_lo": 0.0542647189558183,
+    "se_hi": 0.09928439365166142
+   },
+   "per_unit": [
+    {
+     "point": 6.820950060901341,
+     "lo": 1.6899895335010986,
+     "hi": 12.800778988846986,
+     "dropped": 0,
+     "se_lo": 0.07581535360424496,
+     "se_hi": 0.06783916601063833
+    },
+    {
+     "point": 5.846528623629721,
+     "lo": 0.2529684288429763,
+     "hi": 12.345817634387133,
+     "dropped": 0,
+     "se_lo": 0.08239112081478872,
+     "se_hi": 0.09072493699234929
+    },
+    {
+     "point": 8.038976857490864,
+     "lo": 2.251900126467963,
+     "hi": 14.611329401529023,
+     "dropped": 0,
+     "se_lo": 0.09531194468676318,
+     "se_hi": 0.08202947117431147
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 7,
+      "level": 3
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 7,
+      "level": 3
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": null
+  },
+  {
+   "key": [
+    "budget_seeds",
+    "Length-only",
+    "Clef (six-way P(flaky))",
+    "raw",
+    "top1_per_100"
+   ],
+   "label": "FlakeBench detection, Clef (six-way P(flaky)) minus Length-only, top1_per_100",
+   "point": 12.180267965895249,
+   "old": {
+    "point": 12.180267965895249,
+    "lo": 1.107062183443737,
+    "hi": 25.56179348812283,
+    "dropped": 0,
+    "se_lo": 0.4196182158315498,
+    "se_hi": 0.1774510907083755
+   },
+   "new": {
+    "point": 12.180267965895249,
+    "lo": 1.107062183443737,
+    "hi": 25.56179348812283,
+    "dropped": 0,
+    "se_lo": 0.4196182158315498,
+    "se_hi": 0.1774510907083755
+   },
+   "per_unit": [
+    {
+     "point": 12.180267965895249,
+     "lo": 1.107062183443737,
+     "hi": 25.56179348812283,
+     "dropped": 0,
+     "se_lo": 0.4196182158315498,
+     "se_hi": 0.1774510907083755
+    }
+   ],
+   "borderline": false,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 8,
+      "level": 2
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 8,
+      "level": 2
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  {
+   "key": [
+    "budget_seeds",
+    "Length + surface features",
+    "Clef (six-way P(flaky))",
+    "raw",
+    "top10_per_100"
+   ],
+   "label": "FlakeBench detection, Clef (six-way P(flaky)) minus Length + surface features, top10_per_100",
+   "point": 2.92326431181486,
+   "old": {
+    "point": 2.92326431181486,
+    "lo": 0.0,
+    "hi": 6.4684593865334685,
+    "dropped": 0,
+    "se_lo": 0.06070171178827177,
+    "se_hi": 0.06114702806095451
+   },
+   "new": {
+    "point": 2.92326431181486,
+    "lo": 0.0,
+    "hi": 6.4684593865334685,
+    "dropped": 0,
+    "se_lo": 0.06070171178827177,
+    "se_hi": 0.06114702806095451
+   },
+   "per_unit": [
+    {
+     "point": 2.92326431181486,
+     "lo": 0.0,
+     "hi": 6.4684593865334685,
+     "dropped": 0,
+     "se_lo": 0.06070171178827177,
+     "se_hi": 0.06114702806095451
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 8,
+      "ahead": 2
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 8,
+      "ahead": 2
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  {
+   "key": [
+    "budget_seeds",
+    "Length-only",
+    "Clef-flash (six-way P(flaky))",
+    "raw",
+    "top10_per_100"
+   ],
+   "label": "FlakeBench detection, Clef-flash (six-way P(flaky)) minus Length-only, top10_per_100",
+   "point": 2.679658952496954,
+   "old": {
+    "point": 2.679658952496954,
+    "lo": 0.12531210589419797,
+    "hi": 5.919401559668881,
+    "dropped": 0,
+    "se_lo": 0.055456879507142176,
+    "se_hi": 0.03458760447282572
+   },
+   "new": {
+    "point": 2.679658952496954,
+    "lo": 0.12531210589419797,
+    "hi": 5.919401559668881,
+    "dropped": 0,
+    "se_lo": 0.055456879507142176,
+    "se_hi": 0.03458760447282572
+   },
+   "per_unit": [
+    {
+     "point": 2.679658952496954,
+     "lo": 0.12531210589419797,
+     "hi": 5.919401559668881,
+     "dropped": 0,
+     "se_lo": 0.055456879507142176,
+     "se_hi": 0.03458760447282572
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "ahead",
+     "replicates": {
+      "level": 3,
+      "ahead": 7
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "ahead",
+     "replicates": {
+      "level": 3,
+      "ahead": 7
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  {
+   "key": [
+    "budget_seeds",
+    "Length-only",
+    "Clef-flash (six-way P(flaky))",
+    "raw",
+    "auprc_fold"
+   ],
+   "label": "FlakeBench detection, Clef-flash (six-way P(flaky)) minus Length-only, auprc_fold",
+   "point": 0.03373417485846672,
+   "old": {
+    "point": 0.03373417485846672,
+    "lo": 0.0016777389479395316,
+    "hi": 0.09832704892235612,
+    "dropped": 0,
+    "se_lo": 0.0006062246348768688,
+    "se_hi": 0.0008118961054043236
+   },
+   "new": {
+    "point": 0.03373417485846672,
+    "lo": 0.0016777389479395316,
+    "hi": 0.09832704892235612,
+    "dropped": 0,
+    "se_lo": 0.0006062246348768688,
+    "se_hi": 0.0008118961054043236
+   },
+   "per_unit": [
+    {
+     "point": 0.03373417485846672,
+     "lo": 0.0016777389479395316,
+     "hi": 0.09832704892235612,
+     "dropped": 0,
+     "se_lo": 0.0006062246348768688,
+     "se_hi": 0.0008118961054043236
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 9,
+      "level": 1
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 9,
+      "level": 1
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  {
+   "key": [
+    "context",
+    "reproflake",
+    "Jev",
+    "bcts",
+    "auprc_NIO",
+    "context"
+   ],
+   "label": "Context reproflake, Jev context minus test only, auprc_NIO, BCTS",
+   "point": -0.27312086405095387,
+   "old": {
+    "point": -0.27312086405095387,
+    "lo": -0.3661301720641307,
+    "hi": -0.0001402607318654245,
+    "dropped": 534,
+    "se_lo": 0.001777101733381109,
+    "se_hi": 7.902114309051283e-05
+   },
+   "new": {
+    "point": -0.27312086405095387,
+    "lo": -0.41153837328329634,
+    "hi": -0.0001221161225397542,
+    "dropped": 534,
+    "se_lo": 0.0057538374741165355,
+    "se_hi": 0.00010316763875861537
+   },
+   "per_unit": [
+    {
+     "point": -0.27312086405095387,
+     "lo": -0.3661301720641307,
+     "hi": -0.0001402607318654245,
+     "dropped": 534,
+     "se_lo": 0.001777101733381109,
+     "se_hi": 7.902114309051283e-05
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "behind",
+     "at_10000": "behind",
+     "replicates": {
+      "behind": 8,
+      "level": 2
+     },
+     "possible": [
+      "behind",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "behind",
+     "at_10000": "behind",
+     "replicates": {
+      "behind": 7,
+      "level": 3
+     },
+     "possible": [
+      "behind",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 2,
+   "primary": true
+  },
+  {
+   "key": [
+    "context",
+    "idoft",
+    "Jev",
+    "platt",
+    "brier_skill",
+    "context"
+   ],
+   "label": "Context idoft, Jev context minus test only, brier_skill, Platt",
+   "point": 0.05422387191172995,
+   "old": {
+    "point": 0.05422387191172995,
+    "lo": 0.015635543720674012,
+    "hi": 0.11579365295645838,
+    "dropped": 0,
+    "se_lo": 0.0003428984464516338,
+    "se_hi": 0.0010022788007834071
+   },
+   "new": {
+    "point": 0.05422387191172995,
+    "lo": -0.0019681765057056374,
+    "hi": 0.1263684193073391,
+    "dropped": 0,
+    "se_lo": 0.0006667548310730353,
+    "se_hi": 0.0020353706354703793
+   },
+   "per_unit": [
+    {
+     "point": 0.05422387191172995,
+     "lo": 0.015635543720674012,
+     "hi": 0.11579365295645838,
+     "dropped": 0,
+     "se_lo": 0.0003428984464516338,
+     "se_hi": 0.0010022788007834071
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 10
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": true,
+     "reasons": []
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 9,
+      "ahead": 1
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 2,
+   "primary": true
+  },
+  {
+   "key": [
+    "category_transfer",
+    "main",
+    "flakebench",
+    "reproflake",
+    "Kev-4B",
+    "bcts",
+    "transfer_minus_floor"
+   ],
+   "label": "Transfer flakebench to reproflake (main), Kev-4B transfer minus floor, BCTS",
+   "point": 0.14035932241711285,
+   "old": {
+    "point": 0.14035932241711285,
+    "lo": 0.041564072137501164,
+    "hi": 0.24462002037961522,
+    "dropped": 0,
+    "se_lo": 0.0014056602040895816,
+    "se_hi": 0.0017144742884792341
+   },
+   "new": {
+    "point": 0.14035932241711285,
+    "lo": -0.006809170846823584,
+    "hi": 0.37564125909108254,
+    "dropped": 0,
+    "se_lo": 0.002446492993754379,
+    "se_hi": 0.0030343180735707687
+   },
+   "per_unit": [
+    {
+     "point": 0.10337906155872734,
+     "lo": 0.019206885472925105,
+     "hi": 0.23155033107955186,
+     "dropped": 0,
+     "se_lo": 0.0012011359112791553,
+     "se_hi": 0.0013419159339551345
+    },
+    {
+     "point": 0.13793299691060218,
+     "lo": 0.04294611987838732,
+     "hi": 0.2740620675693744,
+     "dropped": 0,
+     "se_lo": 0.0012947611683695182,
+     "se_hi": 0.002155178872761676
+    },
+    {
+     "point": 0.1797659087820091,
+     "lo": 0.029564703199153646,
+     "hi": 0.28220483072390085,
+     "dropped": 0,
+     "se_lo": 0.001500940920432986,
+     "se_hi": 0.0009698341173914327
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 10
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": true,
+     "reasons": []
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 8,
+      "ahead": 2
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": false
+  },
+  {
+   "key": [
+    "category_transfer",
+    "main",
+    "flakebench",
+    "reproflake",
+    "CE-only Laya-512",
+    "raw",
+    "transfer_minus_floor"
+   ],
+   "label": "Transfer flakebench to reproflake (main), CE-only Laya-512 transfer minus floor, raw",
+   "point": -0.09363609175999918,
+   "old": {
+    "point": -0.09363609175999918,
+    "lo": -0.15254348038879612,
+    "hi": -0.025102110755819442,
+    "dropped": 0,
+    "se_lo": 0.0007952951828491123,
+    "se_hi": 0.0007561508120528387
+   },
+   "new": {
+    "point": -0.09363609175999918,
+    "lo": -0.15910466903328987,
+    "hi": -0.021452256502340804,
+    "dropped": 0,
+    "se_lo": 0.0010628911848721,
+    "se_hi": 0.001066079720288854
+   },
+   "per_unit": [
+    {
+     "point": -0.10070977944571954,
+     "lo": -0.16260476826903533,
+     "hi": -0.02067354705318721,
+     "dropped": 0,
+     "se_lo": 0.000875774102673782,
+     "se_hi": 0.0014003593215419774
+    },
+    {
+     "point": -0.06842924926935198,
+     "lo": -0.1330545539110442,
+     "hi": -0.0019326311846114908,
+     "dropped": 0,
+     "se_lo": 0.0009055466393910472,
+     "se_hi": 0.0006331707325246128
+    },
+    {
+     "point": -0.11176924656492601,
+     "lo": -0.1826326539405807,
+     "hi": -0.02840685504246786,
+     "dropped": 0,
+     "se_lo": 0.0007152505953846311,
+     "se_hi": 0.0011163864248288635
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "behind",
+     "at_10000": "behind",
+     "replicates": {
+      "behind": 8,
+      "level": 2
+     },
+     "possible": [
+      "behind"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "behind",
+     "at_10000": "behind",
+     "replicates": {
+      "behind": 8,
+      "level": 2
+     },
+     "possible": [
+      "behind"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": true
+  },
+  {
+   "key": [
+    "category_transfer",
+    "main",
+    "flakebench",
+    "reproflake",
+    "RLCD Laya-512",
+    "bcts",
+    "in_dataset_minus_floor"
+   ],
+   "label": "Transfer flakebench to reproflake (main), RLCD Laya-512 in dataset minus floor, BCTS",
+   "point": 0.10720297366288312,
+   "old": {
+    "point": 0.10720297366288312,
+    "lo": 0.02486771231723189,
+    "hi": 0.21962000198334192,
+    "dropped": 0,
+    "se_lo": 0.0007532655426515933,
+    "se_hi": 0.0015859212661251398
+   },
+   "new": {
+    "point": 0.10720297366288312,
+    "lo": -0.008159219156662617,
+    "hi": 0.21182759022133546,
+    "dropped": 0,
+    "se_lo": 0.0006236790571029494,
+    "se_hi": 0.0014890132603929684
+   },
+   "per_unit": [
+    {
+     "point": 0.09224154734175921,
+     "lo": 0.004946184082634832,
+     "hi": 0.1851911519191834,
+     "dropped": 0,
+     "se_lo": 0.0010685695868609124,
+     "se_hi": 0.0013059643354974282
+    },
+    {
+     "point": 0.11871295924152059,
+     "lo": 0.007865171286913981,
+     "hi": 0.25696744485904854,
+     "dropped": 0,
+     "se_lo": 0.0010595473969081115,
+     "se_hi": 0.0025609329876053466
+    },
+    {
+     "point": 0.1106544144053695,
+     "lo": 0.023015560437634287,
+     "hi": 0.2585376085895581,
+     "dropped": 0,
+     "se_lo": 0.0009756273837013552,
+     "se_hi": 0.0018940589247797568
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 9,
+      "level": 1
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 10
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": true,
+     "reasons": []
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": false
+  },
+  {
+   "key": [
+    "category_transfer",
+    "main",
+    "reproflake",
+    "flakebench",
+    "CodeBERT CE",
+    "bcts",
+    "transfer_minus_floor"
+   ],
+   "label": "Transfer reproflake to flakebench (main), CodeBERT CE transfer minus floor, BCTS",
+   "point": -0.10283642733572271,
+   "old": {
+    "point": -0.10283642733572271,
+    "lo": -0.1621998252886746,
+    "hi": -0.0389755651356057,
+    "dropped": 0,
+    "se_lo": 0.0005910439773810505,
+    "se_hi": 0.0010351694574679549
+   },
+   "new": {
+    "point": -0.10283642733572271,
+    "lo": -0.19086934049411228,
+    "hi": 0.050050789833237,
+    "dropped": 0,
+    "se_lo": 0.001409906954907808,
+    "se_hi": 0.0017404232008550458
+   },
+   "per_unit": [
+    {
+     "point": -0.15511181246498362,
+     "lo": -0.19882335418850536,
+     "hi": -0.05803176812376104,
+     "dropped": 0,
+     "se_lo": 0.00046633205397539346,
+     "se_hi": 0.0016112767309392761
+    },
+    {
+     "point": -0.07301371600300208,
+     "lo": -0.13698805090676783,
+     "hi": 0.001141461653945912,
+     "dropped": 0,
+     "se_lo": 0.0008846483505499381,
+     "se_hi": 0.0015657692819888158
+    },
+    {
+     "point": -0.0803837535391824,
+     "lo": -0.18369924285083147,
+     "hi": -0.009543762188237383,
+     "dropped": 0,
+     "se_lo": 0.000743556191190084,
+     "se_hi": 0.001148156850206944
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 6,
+      "behind": 4
+     },
+     "possible": [
+      "behind",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 10
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": true,
+     "reasons": []
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": false
+  },
+  {
+   "key": [
+    "category_transfer",
+    "without_concurrency",
+    "flakebench",
+    "reproflake",
+    "RLCD Laya-512",
+    "bcts",
+    "in_dataset_minus_floor"
+   ],
+   "label": "Transfer flakebench to reproflake (without concurrency), RLCD Laya-512 in dataset minus floor, BCTS",
+   "point": 0.10720297366288312,
+   "old": {
+    "point": 0.10720297366288312,
+    "lo": 0.02486771231723189,
+    "hi": 0.21962000198334192,
+    "dropped": 0,
+    "se_lo": 0.0007532655426515933,
+    "se_hi": 0.0015859212661251398
+   },
+   "new": {
+    "point": 0.10720297366288312,
+    "lo": -0.008159219156662617,
+    "hi": 0.21182759022133546,
+    "dropped": 0,
+    "se_lo": 0.0006236790571029494,
+    "se_hi": 0.0014890132603929684
+   },
+   "per_unit": [
+    {
+     "point": 0.09224154734175921,
+     "lo": 0.004946184082634832,
+     "hi": 0.1851911519191834,
+     "dropped": 0,
+     "se_lo": 0.0010685695868609124,
+     "se_hi": 0.0013059643354974282
+    },
+    {
+     "point": 0.11871295924152059,
+     "lo": 0.007865171286913981,
+     "hi": 0.25696744485904854,
+     "dropped": 0,
+     "se_lo": 0.0010595473969081115,
+     "se_hi": 0.0025609329876053466
+    },
+    {
+     "point": 0.1106544144053695,
+     "lo": 0.023015560437634287,
+     "hi": 0.2585376085895581,
+     "dropped": 0,
+     "se_lo": 0.0009756273837013552,
+     "se_hi": 0.0018940589247797568
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 9,
+      "level": 1
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 10
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": true,
+     "reasons": []
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": false
+  },
+  {
+   "key": [
+    "category_transfer",
+    "without_concurrency",
+    "reproflake",
+    "flakebench",
+    "Kev-4B",
+    "raw",
+    "transfer_minus_in_dataset"
+   ],
+   "label": "Transfer reproflake to flakebench (without concurrency), Kev-4B transfer minus in dataset, raw",
+   "point": -0.3065213710465712,
+   "old": {
+    "point": -0.3065213710465712,
+    "lo": -0.4206067392063814,
+    "hi": -0.06928956400398126,
+    "dropped": 0,
+    "se_lo": 0.0010856844468501436,
+    "se_hi": 0.0033412887132123203
+   },
+   "new": {
+    "point": -0.3065213710465712,
+    "lo": -0.4312844096351877,
+    "hi": -0.0626151929829121,
+    "dropped": 0,
+    "se_lo": 0.0012137996404482376,
+    "se_hi": 0.003174268857796425
+   },
+   "per_unit": [
+    {
+     "point": -0.25016610815623885,
+     "lo": -0.3813930140834763,
+     "hi": 0.002997501775077193,
+     "dropped": 0,
+     "se_lo": 0.0018371175203528989,
+     "se_hi": 0.004178136735106142
+    },
+    {
+     "point": -0.36565209093583634,
+     "lo": -0.46774638310653954,
+     "hi": -0.1406873059001841,
+     "dropped": 0,
+     "se_lo": 0.0011356745363321485,
+     "se_hi": 0.0023478956407872453
+    },
+    {
+     "point": -0.3037459140476383,
+     "lo": -0.42467118629086326,
+     "hi": -0.05496150156279689,
+     "dropped": 0,
+     "se_lo": 0.0013728572184178722,
+     "se_hi": 0.003013108117050467
+    }
+   ],
+   "borderline": false,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 6,
+      "behind": 4
+     },
+     "possible": [
+      "behind",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 6,
+      "behind": 4
+     },
+     "possible": [
+      "behind",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": true
+  },
+  {
+   "key": [
+    "category_transfer",
+    "without_concurrency",
+    "reproflake",
+    "flakebench",
+    "CodeBERT CE",
+    "raw",
+    "transfer_minus_floor"
+   ],
+   "label": "Transfer reproflake to flakebench (without concurrency), CodeBERT CE transfer minus floor, raw",
+   "point": -0.16879545755479933,
+   "old": {
+    "point": -0.16879545755479933,
+    "lo": -0.2135047711135817,
+    "hi": -0.04473448250945447,
+    "dropped": 0,
+    "se_lo": 0.0004938099122157869,
+    "se_hi": 0.0019884744012166333
+   },
+   "new": {
+    "point": -0.16879545755479933,
+    "lo": -0.21423053840044373,
+    "hi": -0.0411995261104062,
+    "dropped": 0,
+    "se_lo": 0.00047880050829826604,
+    "se_hi": 0.001917065062222098
+   },
+   "per_unit": [
+    {
+     "point": -0.16699409926360084,
+     "lo": -0.21201369419874622,
+     "hi": -0.05372004379563911,
+     "dropped": 0,
+     "se_lo": 0.00045057047144173024,
+     "se_hi": 0.0017540314991174727
+    },
+    {
+     "point": -0.17278436185292553,
+     "lo": -0.2177906257008776,
+     "hi": -0.047494314189218484,
+     "dropped": 0,
+     "se_lo": 0.0004826652343153659,
+     "se_hi": 0.002225819348693245
+    },
+    {
+     "point": -0.16660791154787166,
+     "lo": -0.2164039949852002,
+     "hi": -0.011371555473209368,
+     "dropped": 0,
+     "se_lo": 0.0005693741389750095,
+     "se_hi": 0.0021391618099042
+    }
+   ],
+   "borderline": false,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "behind",
+     "at_10000": "behind",
+     "replicates": {
+      "behind": 9,
+      "level": 1
+     },
+     "possible": [
+      "behind"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "behind",
+     "at_10000": "behind",
+     "replicates": {
+      "behind": 9,
+      "level": 1
+     },
+     "possible": [
+      "behind"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": true
+  },
+  {
+   "key": [
+    "category_transfer",
+    "without_concurrency",
+    "reproflake",
+    "flakebench",
+    "CodeBERT CE",
+    "bcts",
+    "transfer_minus_in_dataset"
+   ],
+   "label": "Transfer reproflake to flakebench (without concurrency), CodeBERT CE transfer minus in dataset, BCTS",
+   "point": -0.16795859303205538,
+   "old": {
+    "point": -0.16795859303205538,
+    "lo": -0.34159240030902355,
+    "hi": -0.04560465502781851,
+    "dropped": 0,
+    "se_lo": 0.0025360425766878525,
+    "se_hi": 0.0015329938603421411
+   },
+   "new": {
+    "point": -0.16795859303205538,
+    "lo": -0.4060668033440834,
+    "hi": 0.0055360234554645005,
+    "dropped": 2,
+    "se_lo": 0.0030762378911858845,
+    "se_hi": 0.0034384707593435038
+   },
+   "per_unit": [
+    {
+     "point": -0.17617137296549065,
+     "lo": -0.27132075449788534,
+     "hi": -0.06458286741621239,
+     "dropped": 0,
+     "se_lo": 0.0012316435060697184,
+     "se_hi": 0.001675387826556185
+    },
+    {
+     "point": -0.14807827246602273,
+     "lo": -0.3622505460494588,
+     "hi": 0.0023903719330518724,
+     "dropped": 0,
+     "se_lo": 0.0029823491458884077,
+     "se_hi": 0.0021137590210509594
+    },
+    {
+     "point": -0.17962613366465285,
+     "lo": -0.43967605269545224,
+     "hi": -0.02167245126854107,
+     "dropped": 0,
+     "se_lo": 0.0025588914261397977,
+     "se_hi": 0.001610737061999018
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 6,
+      "behind": 4
+     },
+     "possible": [
+      "behind",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 9,
+      "behind": 1
+     },
+     "possible": [
+      "behind",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": false
+  },
+  {
+   "key": [
+    "category_transfer",
+    "without_concurrency",
+    "reproflake",
+    "flakebench",
+    "CE-only Laya-512",
+    "bcts",
+    "in_dataset_minus_floor"
+   ],
+   "label": "Transfer reproflake to flakebench (without concurrency), CE-only Laya-512 in dataset minus floor, BCTS",
+   "point": 0.1778431081370368,
+   "old": {
+    "point": 0.1778431081370368,
+    "lo": 0.07661950304828594,
+    "hi": 0.3210302655164191,
+    "dropped": 0,
+    "se_lo": 0.0009547642438216541,
+    "se_hi": 0.0013787736553447505
+   },
+   "new": {
+    "point": 0.1778431081370368,
+    "lo": 0.004739869366190521,
+    "hi": 0.3433668307492436,
+    "dropped": 2,
+    "se_lo": 0.002056734861016124,
+    "se_hi": 0.001639255991160632
+   },
+   "per_unit": [
+    {
+     "point": 0.17703493974054924,
+     "lo": 0.046188576132119324,
+     "hi": 0.4345061741216092,
+     "dropped": 0,
+     "se_lo": 0.0013666213934139804,
+     "se_hi": 0.0022557762170801743
+    },
+    {
+     "point": 0.20368562379656696,
+     "lo": 0.08353382998662055,
+     "hi": 0.3284930485978654,
+     "dropped": 0,
+     "se_lo": 0.0012328621387335537,
+     "se_hi": 0.0014861828948303235
+    },
+    {
+     "point": 0.1528087608739942,
+     "lo": -0.0008845439972452194,
+     "hi": 0.32389392623802227,
+     "dropped": 0,
+     "se_lo": 0.0021379890103950805,
+     "se_hi": 0.001907533052821514
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 5,
+      "ahead": 5
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 7,
+      "ahead": 3
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": false
+  },
+  {
+   "key": [
+    "category_transfer",
+    "without_concurrency",
+    "reproflake",
+    "flakebench",
+    "RLCD Laya-512",
+    "raw",
+    "in_dataset_minus_floor"
+   ],
+   "label": "Transfer reproflake to flakebench (without concurrency), RLCD Laya-512 in dataset minus floor, raw",
+   "point": 0.24658165248417374,
+   "old": {
+    "point": 0.24658165248417374,
+    "lo": 0.148957619967781,
+    "hi": 0.35039284040426183,
+    "dropped": 0,
+    "se_lo": 0.0011760302772234332,
+    "se_hi": 0.0013835502375234843
+   },
+   "new": {
+    "point": 0.24658165248417374,
+    "lo": 0.1027147481997147,
+    "hi": 0.4165886207396821,
+    "dropped": 0,
+    "se_lo": 0.002414634864109505,
+    "se_hi": 0.0017518228072402053
+   },
+   "per_unit": [
+    {
+     "point": 0.345625373919753,
+     "lo": 0.1595315928931688,
+     "hi": 0.49632772462409,
+     "dropped": 0,
+     "se_lo": 0.0019738314323277106,
+     "se_hi": 0.0014281905289350583
+    },
+    {
+     "point": 0.26763369408152227,
+     "lo": 0.10852708635978903,
+     "hi": 0.3946253406189314,
+     "dropped": 0,
+     "se_lo": 0.0016807568856417598,
+     "se_hi": 0.0010235437571863848
+    },
+    {
+     "point": 0.126485889451246,
+     "lo": -0.006899491076176092,
+     "hi": 0.2958876626780839,
+     "dropped": 0,
+     "se_lo": 0.0018431883345484124,
+     "se_hi": 0.0015872966180792147
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "level",
+     "replicates": {
+      "ahead": 1,
+      "level": 9
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000"
+     ]
+    },
+    "new": {
+     "published": "ahead",
+     "at_10000": "level",
+     "replicates": {
+      "ahead": 1,
+      "level": 9
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": true
+  },
+  {
+   "key": [
+    "category_transfer",
+    "without_concurrency",
+    "reproflake",
+    "flakebench",
+    "FlakyLens focal",
+    "bcts",
+    "transfer_minus_in_dataset"
+   ],
+   "label": "Transfer reproflake to flakebench (without concurrency), FlakyLens focal transfer minus in dataset, BCTS",
+   "point": -0.30391282002773584,
+   "old": {
+    "point": -0.30391282002773584,
+    "lo": -0.3828454214383569,
+    "hi": -0.21942525082933914,
+    "dropped": 0,
+    "se_lo": 0.0009271850680722116,
+    "se_hi": 0.0009659604221271545
+   },
+   "new": {
+    "point": -0.30391282002773584,
+    "lo": -0.47417997590860517,
+    "hi": -0.016966466096531393,
+    "dropped": 2,
+    "se_lo": 0.0021440545041555015,
+    "se_hi": 0.005082203586321693
+   },
+   "per_unit": [
+    {
+     "point": -0.22188706072603076,
+     "lo": -0.4174481630534761,
+     "hi": -0.08473634521155451,
+     "dropped": 0,
+     "se_lo": 0.001695827041876763,
+     "se_hi": 0.0015010053974130466
+    },
+    {
+     "point": -0.31674882466777093,
+     "lo": -0.40539391647207346,
+     "hi": -0.1802794273749083,
+     "dropped": 0,
+     "se_lo": 0.0013264134756111046,
+     "se_hi": 0.001318003424040648
+    },
+    {
+     "point": -0.37310257468940583,
+     "lo": -0.45993701702064294,
+     "hi": -0.24889456769780371,
+     "dropped": 0,
+     "se_lo": 0.0010226784698835756,
+     "se_hi": 0.0014535227599072331
+    }
+   ],
+   "borderline": false,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "behind",
+     "at_10000": "behind",
+     "replicates": {
+      "behind": 10
+     },
+     "possible": [
+      "behind"
+     ],
+     "stable": true,
+     "reasons": []
+    },
+    "new": {
+     "published": "behind",
+     "at_10000": "behind",
+     "replicates": {
+      "behind": 9,
+      "level": 1
+     },
+     "possible": [
+      "behind"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": false
+  }
+ ],
+ "examples": {
+  "Sensitivity, Clef BCTS vs floor [+0.001, ...]": {
+   "key": [
+    "sensitivities",
+    "idoft_three_way",
+    "Clef",
+    "bcts",
+    "minus_floor"
+   ],
+   "label": "ReproFlake iDoFT-sourced ID/OD/NIO, Clef minus floor, BCTS",
+   "point": 0.06046239578506152,
+   "old": {
+    "point": 0.06046239578506152,
+    "lo": -0.0012822270854710022,
+    "hi": 0.1728795582270497,
+    "dropped": 0,
+    "se_lo": 0.0004693166953944894,
+    "se_hi": 0.0008727309646850423
+   },
+   "new": {
+    "point": 0.06046239578506152,
+    "lo": -0.02547957005981085,
+    "hi": 0.15614731493090975,
+    "dropped": 0,
+    "se_lo": 0.0011813042608193325,
+    "se_hi": 0.0016527307721389273
+   },
+   "per_unit": [
+    {
+     "point": 0.06046239578506152,
+     "lo": -0.0012822270854710022,
+     "hi": 0.1728795582270497,
+     "dropped": 0,
+     "se_lo": 0.0004693166953944894,
+     "se_hi": 0.0008727309646850423
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "level",
+     "replicates": {
+      "ahead": 2,
+      "level": 8
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 10
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": true,
+     "reasons": []
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  "Jev vs floor [+0.007, ...]": {
+   "key": [
+    "sensitivities",
+    "idoft_three_way",
+    "Jev",
+    "bcts",
+    "minus_floor"
+   ],
+   "label": "ReproFlake iDoFT-sourced ID/OD/NIO, Jev minus floor, BCTS",
+   "point": 0.2398093470831268,
+   "old": {
+    "point": 0.2398093470831268,
+    "lo": 0.00913336549224887,
+    "hi": 0.3067524608926315,
+    "dropped": 0,
+    "se_lo": 0.0016207093959353935,
+    "se_hi": 0.0012718405865322358
+   },
+   "new": {
+    "point": 0.2398093470831268,
+    "lo": -0.015165060976059387,
+    "hi": 0.2798137332890846,
+    "dropped": 0,
+    "se_lo": 0.0009486004476850496,
+    "se_hi": 0.0013828043121872358
+   },
+   "per_unit": [
+    {
+     "point": 0.2398093470831268,
+     "lo": 0.00913336549224887,
+     "hi": 0.3067524608926315,
+     "dropped": 0,
+     "se_lo": 0.0016207093959353935,
+     "se_hi": 0.0012718405865322358
+    }
+   ],
+   "borderline": true,
+   "stable": true,
+   "stability": {
+    "old": {
+     "published": "ahead",
+     "at_10000": "ahead",
+     "replicates": {
+      "ahead": 10
+     },
+     "possible": [
+      "ahead"
+     ],
+     "stable": true,
+     "reasons": []
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 10
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": true,
+     "reasons": []
+    }
+   },
+   "kind": "runs",
+   "units": 2,
+   "primary": null
+  },
+  "Clef-flash -0.002": {
+   "key": [
+    "sensitivities",
+    "without_idoft_overlap",
+    "Clef-flash",
+    "bcts",
+    "minus_length"
+   ],
+   "label": "ReproFlake without IDoFT overlap, Clef-flash minus length, BCTS",
+   "point": 0.14961011064216245,
+   "old": {
+    "point": 0.14961011064216245,
+    "lo": 0.00118976033251744,
+    "hi": 0.3150493240341142,
+    "dropped": 0,
+    "se_lo": 0.0014683424297002867,
+    "se_hi": 0.002063871443097859
+   },
+   "new": {
+    "point": 0.14961011064216245,
+    "lo": -0.037513103749421066,
+    "hi": 0.2978689964068308,
+    "dropped": 0,
+    "se_lo": 0.0016404752185561755,
+    "se_hi": 0.0026754849401029457
+   },
+   "per_unit": [
+    {
+     "point": 0.14961011064216245,
+     "lo": 0.00118976033251744,
+     "hi": 0.3150493240341142,
+     "dropped": 0,
+     "se_lo": 0.0014683424297002867,
+     "se_hi": 0.002063871443097859
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "ahead",
+     "replicates": {
+      "level": 5,
+      "ahead": 5
+     },
+     "possible": [
+      "ahead",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "10,000 resamples differ from the published 1,000",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 10
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": true,
+     "reasons": []
+    }
+   },
+   "kind": "runs",
+   "units": 1,
+   "primary": null
+  },
+  "Usefulness +0.6": {
+   "key": [
+    "budget_seeds",
+    "Length + surface features",
+    "Kev-4B (binary head)",
+    "raw",
+    "top5_per_100"
+   ],
+   "label": "FlakeBench detection, Kev-4B (binary head) minus Length + surface features, top5_per_100",
+   "point": 7.226958993097847,
+   "old": {
+    "point": 7.226958993097847,
+    "lo": 1.2576668477866708,
+    "hi": 13.741483784295,
+    "dropped": 0,
+    "se_lo": 0.07325306267196652,
+    "se_hi": 0.08813737863420634
+   },
+   "new": {
+    "point": 7.226958993097847,
+    "lo": 1.0169299754296686,
+    "hi": 13.975569959873676,
+    "dropped": 0,
+    "se_lo": 0.07754532296627303,
+    "se_hi": 0.08367441151321131
+   },
+   "per_unit": [
+    {
+     "point": 8.76979293544458,
+     "lo": 2.491583121712601,
+     "hi": 15.62120202945173,
+     "dropped": 0,
+     "se_lo": 0.07951244496348675,
+     "se_hi": 0.1065621231260998
+    },
+    {
+     "point": 6.577344701583437,
+     "lo": 0.47450240898389645,
+     "hi": 13.229736173095915,
+     "dropped": 0,
+     "se_lo": 0.11923756922717832,
+     "se_hi": 0.1143274388379778
+    },
+    {
+     "point": 6.333739342265529,
+     "lo": -0.3019460342445301,
+     "hi": 13.273558539052631,
+     "dropped": 0,
+     "se_lo": 0.11417866061596982,
+     "se_hi": 0.09301783769169791
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 8,
+      "ahead": 2
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    },
+    "new": {
+     "published": "level",
+     "at_10000": "level",
+     "replicates": {
+      "level": 8,
+      "ahead": 2
+     },
+     "possible": [
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ"
+     ]
+    }
+   },
+   "kind": "seeds",
+   "units": 3,
+   "primary": null
+  },
+  "Context, Jev NIO -1.4e-4": {
+   "key": [
+    "context",
+    "reproflake",
+    "Jev",
+    "bcts",
+    "auprc_NIO",
+    "context"
+   ],
+   "label": "Context reproflake, Jev context minus test only, auprc_NIO, BCTS",
+   "point": -0.27312086405095387,
+   "old": {
+    "point": -0.27312086405095387,
+    "lo": -0.3661301720641307,
+    "hi": -0.0001402607318654245,
+    "dropped": 534,
+    "se_lo": 0.001777101733381109,
+    "se_hi": 7.902114309051283e-05
+   },
+   "new": {
+    "point": -0.27312086405095387,
+    "lo": -0.41153837328329634,
+    "hi": -0.0001221161225397542,
+    "dropped": 534,
+    "se_lo": 0.0057538374741165355,
+    "se_hi": 0.00010316763875861537
+   },
+   "per_unit": [
+    {
+     "point": -0.27312086405095387,
+     "lo": -0.3661301720641307,
+     "hi": -0.0001402607318654245,
+     "dropped": 534,
+     "se_lo": 0.001777101733381109,
+     "se_hi": 7.902114309051283e-05
+    }
+   ],
+   "borderline": true,
+   "stable": false,
+   "stability": {
+    "old": {
+     "published": "behind",
+     "at_10000": "behind",
+     "replicates": {
+      "behind": 8,
+      "level": 2
+     },
+     "possible": [
+      "behind",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    },
+    "new": {
+     "published": "behind",
+     "at_10000": "behind",
+     "replicates": {
+      "behind": 7,
+      "level": 3
+     },
+     "possible": [
+      "behind",
+      "level"
+     ],
+     "stable": false,
+     "reasons": [
+      "replicates differ",
+      "within 2 Monte Carlo SEs of zero"
+     ]
+    }
+   },
+   "kind": "runs",
+   "units": 2,
+   "primary": true
+  }
+ }
+}

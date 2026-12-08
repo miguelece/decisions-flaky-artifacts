@@ -1,0 +1,13 @@
+# The IDoFT -> FlakeBench transfer: FlakyLens on canonical IDoFT's four fresh folds (2026-10-19).
+# FlakyLens's loss: focal, gamma 2, alpha = balanced class weights (Bert_train_per_project.py:119-136), binary
+# (IDoFT records no category). Other hyperparameters follow the FlakyLens code: lr 1e-5, weight decay 0.01, batch 8,
+# 40 epochs, best epoch restored; Bert_train_per_project.py:155,432,438.
+# Departure (2026-10-14, kept for this run 2026-10-19): patience 5, not 20, as every CodeBERT run, so this
+# config differs from configs/codebert_ce_idoft.yaml only in the loss.
+name: codebert_focal_idoft
+model: codebert
+task: binary
+dataset: idoft
+seed: 42
+codebert: {loss: focal, weighted: true, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, platt, platt_em, known_prior]

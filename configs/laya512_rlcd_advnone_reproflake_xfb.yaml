@@ -1,0 +1,11 @@
+# The category transfer FlakeBench <-> ReproFlake: configs/laya512_rlcd_advnone_reproflake.yaml, also scoring flakebench's fold-k test tests in mapped categories
+# (src/pipeline.py::transfer_rows) as predictions_extra_flakebench.jsonl. Training is unchanged.
+name: laya512_rlcd_advnone_reproflake_xfb
+model: laya
+task: fourway
+dataset: reproflake
+seed: 42
+laya: {max_len: 512, head_max_len: 192, epochs: 3, micro_batch: 4, grad_accum: 4, rl_weight: 1.0, weighted: false,
+       adv_norm: none}
+calibration: [raw, ts, bcts]
+extra_test: flakebench

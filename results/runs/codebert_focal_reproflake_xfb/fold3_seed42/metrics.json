@@ -1,0 +1,169 @@
+{
+ "n_test": 213,
+ "by_category": {
+  "ID": 180,
+  "OD": 20,
+  "NIO": 1,
+  "TD": 12
+ },
+ "methods": {
+  "raw": {
+   "fourway": {
+    "macro_f1": {
+     "pooled": 0.429945367630321
+    },
+    "per_category_f1": {
+     "ID": 0.93717277486911,
+     "OD": 0.0,
+     "NIO": 0.0,
+     "TD": 0.782608695652174
+    },
+    "brier_multiclass": 0.19620290517134575,
+    "accuracy": 0.8826291079812206,
+    "signed_gap_top_label": -0.015319804982245833,
+    "ece_top_label": 0.06873067381883335,
+    "ece_classwise": 0.06284462811303165,
+    "ece_top_label_mass": 0.08328657787290766,
+    "ece_classwise_mass": 0.0679393843967731,
+    "per_category_auprc": {
+     "per_category": {
+      "ID": {
+       "auprc": 0.9706400474817566,
+       "base_rate": 0.8450704225352113,
+       "n_positive": 180
+      },
+      "OD": {
+       "auprc": 0.2659771579778046,
+       "base_rate": 0.09389671361502347,
+       "n_positive": 20
+      },
+      "NIO": {
+       "auprc": 0.01,
+       "base_rate": 0.004694835680751174,
+       "n_positive": 1
+      },
+      "TD": {
+       "auprc": 0.9373057498057499,
+       "base_rate": 0.056338028169014086,
+       "n_positive": 12
+      }
+     },
+     "mean": 0.5459807388163278
+    },
+    "macro_f1_three_way": 0.5851181976836427
+   },
+   "calibration_params": {}
+  },
+  "ts": {
+   "fourway": {
+    "macro_f1": {
+     "pooled": 0.429945367630321
+    },
+    "per_category_f1": {
+     "ID": 0.93717277486911,
+     "OD": 0.0,
+     "NIO": 0.0,
+     "TD": 0.782608695652174
+    },
+    "brier_multiclass": 0.21044313345679466,
+    "accuracy": 0.8826291079812206,
+    "signed_gap_top_label": -0.09509220742684699,
+    "ece_top_label": 0.13539087377138753,
+    "ece_classwise": 0.08724711041667632,
+    "ece_top_label_mass": 0.12252353105444187,
+    "ece_classwise_mass": 0.09316124355890586,
+    "per_category_auprc": {
+     "per_category": {
+      "ID": {
+       "auprc": 0.9711809684174899,
+       "base_rate": 0.8450704225352113,
+       "n_positive": 180
+      },
+      "OD": {
+       "auprc": 0.25499292495764775,
+       "base_rate": 0.09389671361502347,
+       "n_positive": 20
+      },
+      "NIO": {
+       "auprc": 0.008333333333333333,
+       "base_rate": 0.004694835680751174,
+       "n_positive": 1
+      },
+      "TD": {
+       "auprc": 0.9414724164724165,
+       "base_rate": 0.056338028169014086,
+       "n_positive": 12
+      }
+     },
+     "mean": 0.5439949107952219
+    },
+    "macro_f1_three_way": 0.5851181976836427
+   },
+   "calibration_params": {
+    "temperature": 1.285648710561826
+   }
+  },
+  "bcts": {
+   "fourway": {
+    "macro_f1": {
+     "pooled": 0.3713285209645216
+    },
+    "per_category_f1": {
+     "ID": 0.9347258485639687,
+     "OD": 0.08,
+     "NIO": 0.0,
+     "TD": 0.47058823529411764
+    },
+    "brier_multiclass": 0.19680759687047847,
+    "accuracy": 0.863849765258216,
+    "signed_gap_top_label": -0.05075556408151938,
+    "ece_top_label": 0.09658790991407275,
+    "ece_classwise": 0.05744513493194435,
+    "ece_top_label_mass": 0.11027806803572505,
+    "ece_classwise_mass": 0.06436789591405867,
+    "per_category_auprc": {
+     "per_category": {
+      "ID": {
+       "auprc": 0.966060673368645,
+       "base_rate": 0.8450704225352113,
+       "n_positive": 180
+      },
+      "OD": {
+       "auprc": 0.2661314934809743,
+       "base_rate": 0.09389671361502347,
+       "n_positive": 20
+      },
+      "NIO": {
+       "auprc": 0.021739130434782608,
+       "base_rate": 0.004694835680751174,
+       "n_positive": 1
+      },
+      "TD": {
+       "auprc": 0.8943824693824695,
+       "base_rate": 0.056338028169014086,
+       "n_positive": 12
+      }
+     },
+     "mean": 0.5370784416667179
+    },
+    "macro_f1_three_way": 0.4959203367210758
+   },
+   "calibration_params": {
+    "temperature": 0.8980598915853996,
+    "bias": [
+     0.0,
+     2.2862690745740966,
+     -0.1601514327621144,
+     -0.5505137326035034
+    ]
+   }
+  }
+ },
+ "truncation": {
+  "all": 0.20187793427230047,
+  "ID": 0.19444444444444445,
+  "OD": 0.1,
+  "NIO": 0.0,
+  "TD": 0.5
+ }
+}

@@ -1,0 +1,9 @@
+# ReproFlake: CodeBERT, unweighted cross-entropy, four-way head on ReproFlake (ID, OD, NIO, TD).
+# configs/codebert_ce_sixway.yaml's settings (patience 5, project decision 2026-10-14); no class weighting.
+name: codebert_ce_reproflake
+model: codebert
+task: fourway
+dataset: reproflake
+seed: 42
+codebert: {loss: ce, weighted: false, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, bcts]

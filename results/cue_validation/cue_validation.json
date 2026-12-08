@@ -1,0 +1,474 @@
+{
+ "freeze": {
+  "tag": "cues-v1",
+  "commit": "57354512bc31ac0483475d24d18742eb52ff742f"
+ },
+ "names": [
+  "sleep or wait",
+  "clock or date",
+  "hash-based or unordered iteration",
+  "shared static state",
+  "threads",
+  "network or file I/O",
+  "nothing visible in the test"
+ ],
+ "pairs": [
+  [
+   "async wait",
+   "sleep or wait"
+  ],
+  [
+   "time",
+   "clock or date"
+  ],
+  [
+   "unordered collections",
+   "hash-based or unordered iteration"
+  ],
+  [
+   "concurrency",
+   "threads"
+  ]
+ ],
+ "n_read_flaky": 37,
+ "arms": {
+  "unread": {
+   "n": 239,
+   "projects": 89,
+   "labels": {
+    "async wait": 66,
+    "concurrency": 25,
+    "test order dependency": 81,
+    "time": 32,
+    "unordered collections": 35
+   },
+   "counts": {
+    "async wait": {
+     "tests": 66,
+     "sleep or wait": 49,
+     "clock or date": 4,
+     "hash-based or unordered iteration": 9,
+     "shared static state": 2,
+     "threads": 18,
+     "network or file I/O": 10,
+     "nothing visible in the test": 9
+    },
+    "concurrency": {
+     "tests": 25,
+     "sleep or wait": 16,
+     "clock or date": 0,
+     "hash-based or unordered iteration": 5,
+     "shared static state": 0,
+     "threads": 13,
+     "network or file I/O": 3,
+     "nothing visible in the test": 4
+    },
+    "test order dependency": {
+     "tests": 81,
+     "sleep or wait": 7,
+     "clock or date": 6,
+     "hash-based or unordered iteration": 3,
+     "shared static state": 8,
+     "threads": 3,
+     "network or file I/O": 12,
+     "nothing visible in the test": 47
+    },
+    "time": {
+     "tests": 32,
+     "sleep or wait": 6,
+     "clock or date": 18,
+     "hash-based or unordered iteration": 3,
+     "shared static state": 0,
+     "threads": 3,
+     "network or file I/O": 2,
+     "nothing visible in the test": 10
+    },
+    "unordered collections": {
+     "tests": 35,
+     "sleep or wait": 1,
+     "clock or date": 0,
+     "hash-based or unordered iteration": 20,
+     "shared static state": 0,
+     "threads": 0,
+     "network or file I/O": 2,
+     "nothing visible in the test": 14
+    }
+   },
+   "stats": {
+    "sleep or wait|precision": {
+     "point": 0.620253164556962,
+     "lo": 0.46292735042735045,
+     "hi": 0.7656808035714285,
+     "dropped": 0
+    },
+    "sleep or wait|recall": {
+     "point": 0.7424242424242424,
+     "lo": 0.6332894736842105,
+     "hi": 0.8470687936191426,
+     "dropped": 0
+    },
+    "sleep or wait|label_share": {
+     "point": 0.27615062761506276,
+     "lo": 0.16321776437847865,
+     "hi": 0.4103653020767173,
+     "dropped": 0
+    },
+    "sleep or wait|precision_minus_share": {
+     "point": 0.34410253694189924,
+     "lo": 0.2288789780015461,
+     "hi": 0.45570057124261243,
+     "dropped": 0
+    },
+    "sleep or wait|tag_share": {
+     "point": 0.3305439330543933,
+     "lo": 0.22251266011319631,
+     "hi": 0.45635351966873705,
+     "dropped": 0
+    },
+    "clock or date|precision": {
+     "point": 0.6428571428571429,
+     "lo": 0.3823179271708683,
+     "hi": 0.9232142857142857,
+     "dropped": 0
+    },
+    "clock or date|recall": {
+     "point": 0.5625,
+     "lo": 0.3998214285714286,
+     "hi": 0.7368993135011441,
+     "dropped": 0
+    },
+    "clock or date|label_share": {
+     "point": 0.13389121338912133,
+     "lo": 0.07744053437601824,
+     "hi": 0.21243523316062177,
+     "dropped": 0
+    },
+    "clock or date|precision_minus_share": {
+     "point": 0.5089659294680215,
+     "lo": 0.2728392621490201,
+     "hi": 0.7721857026922126,
+     "dropped": 0
+    },
+    "clock or date|tag_share": {
+     "point": 0.11715481171548117,
+     "lo": 0.06715174129353234,
+     "hi": 0.1746080139372822,
+     "dropped": 0
+    },
+    "hash-based or unordered iteration|precision": {
+     "point": 0.5,
+     "lo": 0.2777482269503546,
+     "hi": 0.7368421052631579,
+     "dropped": 0
+    },
+    "hash-based or unordered iteration|recall": {
+     "point": 0.5714285714285714,
+     "lo": 0.35992857142857143,
+     "hi": 0.7647549019607842,
+     "dropped": 0
+    },
+    "hash-based or unordered iteration|label_share": {
+     "point": 0.14644351464435146,
+     "lo": 0.07835871025526199,
+     "hi": 0.25,
+     "dropped": 0
+    },
+    "hash-based or unordered iteration|precision_minus_share": {
+     "point": 0.35355648535564854,
+     "lo": 0.16122126080187724,
+     "hi": 0.563272298285137,
+     "dropped": 0
+    },
+    "hash-based or unordered iteration|tag_share": {
+     "point": 0.16736401673640167,
+     "lo": 0.08998509933774834,
+     "hi": 0.2767046303211352,
+     "dropped": 0
+    },
+    "threads|precision": {
+     "point": 0.35135135135135137,
+     "lo": 0.08333333333333333,
+     "hi": 0.5676640926640926,
+     "dropped": 0
+    },
+    "threads|recall": {
+     "point": 0.52,
+     "lo": 0.15384615384615385,
+     "hi": 0.75,
+     "dropped": 0
+    },
+    "threads|label_share": {
+     "point": 0.10460251046025104,
+     "lo": 0.04708714795168195,
+     "hi": 0.1847893779978338,
+     "dropped": 0
+    },
+    "threads|precision_minus_share": {
+     "point": 0.24674884089110033,
+     "lo": 0.02932423269869998,
+     "hi": 0.4098248094665061,
+     "dropped": 0
+    },
+    "threads|tag_share": {
+     "point": 0.15481171548117154,
+     "lo": 0.08445420007920008,
+     "hi": 0.24139745916515426,
+     "dropped": 0
+    },
+    "nothing|async wait": {
+     "point": 0.13636363636363635,
+     "lo": 0.05449760765550239,
+     "hi": 0.22918074324324322,
+     "dropped": 0
+    },
+    "nothing|concurrency": {
+     "point": 0.16,
+     "lo": 0.0,
+     "hi": 0.45472027972027956,
+     "dropped": 0
+    },
+    "nothing|test order dependency": {
+     "point": 0.5802469135802469,
+     "lo": 0.27024428274428275,
+     "hi": 0.7737423071418349,
+     "dropped": 0
+    },
+    "nothing|time": {
+     "point": 0.3125,
+     "lo": 0.14285714285714285,
+     "hi": 0.4706656346749225,
+     "dropped": 0
+    },
+    "nothing|unordered collections": {
+     "point": 0.4,
+     "lo": 0.20927810077519382,
+     "hi": 0.6153846153846154,
+     "dropped": 0
+    }
+   }
+  },
+  "all": {
+   "n": 276,
+   "projects": 97,
+   "labels": {
+    "async wait": 76,
+    "concurrency": 37,
+    "unordered collections": 40,
+    "test order dependency": 90,
+    "time": 33
+   },
+   "counts": {
+    "async wait": {
+     "tests": 76,
+     "sleep or wait": 59,
+     "clock or date": 4,
+     "hash-based or unordered iteration": 10,
+     "shared static state": 2,
+     "threads": 20,
+     "network or file I/O": 14,
+     "nothing visible in the test": 9
+    },
+    "concurrency": {
+     "tests": 37,
+     "sleep or wait": 24,
+     "clock or date": 3,
+     "hash-based or unordered iteration": 6,
+     "shared static state": 0,
+     "threads": 19,
+     "network or file I/O": 7,
+     "nothing visible in the test": 6
+    },
+    "test order dependency": {
+     "tests": 90,
+     "sleep or wait": 9,
+     "clock or date": 6,
+     "hash-based or unordered iteration": 4,
+     "shared static state": 8,
+     "threads": 3,
+     "network or file I/O": 13,
+     "nothing visible in the test": 52
+    },
+    "time": {
+     "tests": 33,
+     "sleep or wait": 6,
+     "clock or date": 19,
+     "hash-based or unordered iteration": 3,
+     "shared static state": 0,
+     "threads": 3,
+     "network or file I/O": 2,
+     "nothing visible in the test": 10
+    },
+    "unordered collections": {
+     "tests": 40,
+     "sleep or wait": 2,
+     "clock or date": 0,
+     "hash-based or unordered iteration": 23,
+     "shared static state": 0,
+     "threads": 1,
+     "network or file I/O": 2,
+     "nothing visible in the test": 15
+    }
+   },
+   "stats": {
+    "sleep or wait|precision": {
+     "point": 0.59,
+     "lo": 0.43327981651376146,
+     "hi": 0.7419650784255697,
+     "dropped": 0
+    },
+    "sleep or wait|recall": {
+     "point": 0.7763157894736842,
+     "lo": 0.6712242066932548,
+     "hi": 0.8627673796791444,
+     "dropped": 0
+    },
+    "sleep or wait|label_share": {
+     "point": 0.2753623188405797,
+     "lo": 0.16513538790415963,
+     "hi": 0.4142329871875474,
+     "dropped": 0
+    },
+    "sleep or wait|precision_minus_share": {
+     "point": 0.31463768115942026,
+     "lo": 0.21377936574145218,
+     "hi": 0.41332964871765987,
+     "dropped": 0
+    },
+    "sleep or wait|tag_share": {
+     "point": 0.36231884057971014,
+     "lo": 0.2628315346625206,
+     "hi": 0.4814962372731297,
+     "dropped": 0
+    },
+    "clock or date|precision": {
+     "point": 0.59375,
+     "lo": 0.3448275862068966,
+     "hi": 0.8711935483870966,
+     "dropped": 0
+    },
+    "clock or date|recall": {
+     "point": 0.5757575757575758,
+     "lo": 0.3953136011275546,
+     "hi": 0.7318928950159065,
+     "dropped": 0
+    },
+    "clock or date|label_share": {
+     "point": 0.11956521739130435,
+     "lo": 0.07323771899690829,
+     "hi": 0.19093931930138824,
+     "dropped": 0
+    },
+    "clock or date|precision_minus_share": {
+     "point": 0.4741847826086957,
+     "lo": 0.24999798841326037,
+     "hi": 0.7276098808317653,
+     "dropped": 0
+    },
+    "clock or date|tag_share": {
+     "point": 0.11594202898550725,
+     "lo": 0.0706630034255087,
+     "hi": 0.16668604651162788,
+     "dropped": 0
+    },
+    "hash-based or unordered iteration|precision": {
+     "point": 0.5,
+     "lo": 0.2727272727272727,
+     "hi": 0.7308333333333332,
+     "dropped": 0
+    },
+    "hash-based or unordered iteration|recall": {
+     "point": 0.575,
+     "lo": 0.3870347394540943,
+     "hi": 0.7454545454545455,
+     "dropped": 0
+    },
+    "hash-based or unordered iteration|label_share": {
+     "point": 0.14492753623188406,
+     "lo": 0.08107018308631213,
+     "hi": 0.2513679089255196,
+     "dropped": 0
+    },
+    "hash-based or unordered iteration|precision_minus_share": {
+     "point": 0.35507246376811596,
+     "lo": 0.16727500420130043,
+     "hi": 0.5457900075670598,
+     "dropped": 0
+    },
+    "hash-based or unordered iteration|tag_share": {
+     "point": 0.16666666666666666,
+     "lo": 0.1015197366085691,
+     "hi": 0.26154296875,
+     "dropped": 0
+    },
+    "threads|precision": {
+     "point": 0.41304347826086957,
+     "lo": 0.1875,
+     "hi": 0.6029839261285909,
+     "dropped": 0
+    },
+    "threads|recall": {
+     "point": 0.5135135135135135,
+     "lo": 0.27765151515151515,
+     "hi": 0.6765231092436975,
+     "dropped": 0
+    },
+    "threads|label_share": {
+     "point": 0.13405797101449277,
+     "lo": 0.07283808426912372,
+     "hi": 0.21866531655335356,
+     "dropped": 0
+    },
+    "threads|precision_minus_share": {
+     "point": 0.27898550724637683,
+     "lo": 0.10099093614718616,
+     "hi": 0.43062900801957377,
+     "dropped": 0
+    },
+    "threads|tag_share": {
+     "point": 0.16666666666666666,
+     "lo": 0.09632247401156975,
+     "hi": 0.25989344965675054,
+     "dropped": 0
+    },
+    "nothing|async wait": {
+     "point": 0.11842105263157894,
+     "lo": 0.04997950819672132,
+     "hi": 0.2097633527234267,
+     "dropped": 0
+    },
+    "nothing|concurrency": {
+     "point": 0.16216216216216217,
+     "lo": 0.04079591836734694,
+     "hi": 0.4,
+     "dropped": 0
+    },
+    "nothing|test order dependency": {
+     "point": 0.5777777777777777,
+     "lo": 0.3022674418604651,
+     "hi": 0.7647058823529411,
+     "dropped": 0
+    },
+    "nothing|time": {
+     "point": 0.30303030303030304,
+     "lo": 0.1499537037037037,
+     "hi": 0.4473911070780399,
+     "dropped": 0
+    },
+    "nothing|unordered collections": {
+     "point": 0.375,
+     "lo": 0.19641981792717086,
+     "hi": 0.5714285714285714,
+     "dropped": 0
+    }
+   }
+  }
+ },
+ "a28_kappa": {
+  "point": -0.009162212813215956,
+  "lo": -0.09649935170968986,
+  "hi": 0.09302506090408368,
+  "dropped": 0
+ },
+ "a28_n": 1023,
+ "paragraph": "Cues are a fixed, deterministic list of text patterns in six categories (sleep or wait, clock or date, hash-based or unordered iteration, shared static state, threads, and network or file I/O), run over exactly the code each model reads; a test that matches none is tagged \"nothing visible in the test\". The list (docs/cues.md, frozen at tag cues-v1) was extended after reading some examples, so it is a choice made after seeing data. On the 239 FlakeBench flaky tests not among those examples, it agrees with FlakeBench's own categories as follows: sleep or wait against async wait: precision 0.62, recall 0.74; clock or date against time: precision 0.64, recall 0.56; hash-based or unordered iteration against unordered collections: precision 0.50, recall 0.57; threads against concurrency: precision 0.35, recall 0.52; each precision is above its label's share of flaky tests, by +0.25 to +0.51 (every 95% interval above zero). Against IDoFT's split of root causes (in the test itself or in another test) its agreement is at chance (Cohen's kappa -0.009 [-0.096, +0.093]). We therefore use cues only to describe test code, never as the cause of a test's flakiness or as a model's reason for its score."
+}

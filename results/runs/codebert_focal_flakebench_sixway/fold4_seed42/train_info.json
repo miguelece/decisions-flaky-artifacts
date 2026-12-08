@@ -1,0 +1,98 @@
+{
+ "best_epoch": 3,
+ "best_val_loss": 1.8442100286483765,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 1.935030726596678,
+   "val_loss": 2.7408697605133057,
+   "seconds": 57.994102855000165
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.4365048090322785,
+   "val_loss": 1.9486721754074097,
+   "seconds": 57.947116272999665
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.8699289416697366,
+   "val_loss": 1.8442100286483765,
+   "seconds": 57.38306461499997
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.532787707152436,
+   "val_loss": 2.3370120525360107,
+   "seconds": 58.218277365000176
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.20309048193807439,
+   "val_loss": 3.1753880977630615,
+   "seconds": 57.63813355300044
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.09755797529275845,
+   "val_loss": 3.7167139053344727,
+   "seconds": 57.57933943500029
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.03092419952613175,
+   "val_loss": 3.779484748840332,
+   "seconds": 57.583486343000004
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.016130017887999552,
+   "val_loss": 5.250242710113525,
+   "seconds": 57.82869280900013
+  }
+ ],
+ "class_weights": [
+  0.1725875735282898,
+  30.228395462036133,
+  38.86507797241211,
+  58.2976188659668,
+  34.00694274902344,
+  9.953251838684082
+ ],
+ "weighted": true,
+ "loss": "focal",
+ "num_labels": 6,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_focal_flakebench_sixway",
+  "model": "codebert",
+  "task": "sixway",
+  "dataset": "flakebench",
+  "seed": 42,
+  "codebert": {
+   "loss": "focal",
+   "weighted": true,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts",
+   "bcts_em"
+  ],
+  "keep_comments": false,
+  "save_weights": false,
+  "extra_test": null,
+  "train_subsample": null
+ },
+ "fold": 4,
+ "wall_seconds": 502.9225239010002,
+ "peak_GiB": 3.2113218307495117,
+ "torch": "2.14.1+cu130"
+}

@@ -1,0 +1,85 @@
+{
+ "best_epoch": 1,
+ "best_val_ce": 0.4871600568294525,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.4140268219554001,
+   "val_ce": 0.4871600568294525,
+   "sigma": 0.4,
+   "rl_weight": 0.0,
+   "seconds": 120.26418322399968,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.8713340759277344,
+   "val_mean_p_flaky_on_flaky": 0.9833030700683594,
+   "val_mean_p_flaky_on_nonflaky": 0.9509378671646118
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.2733667771956168,
+   "val_ce": 0.5187927484512329,
+   "sigma": 0.25,
+   "rl_weight": 0.0,
+   "seconds": 123.51075456499984,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.8257421255111694,
+   "val_mean_p_flaky_on_flaky": 0.9173042178153992,
+   "val_mean_p_flaky_on_nonflaky": 0.8466669321060181
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.21388195806276095,
+   "val_ce": 0.7282541990280151,
+   "sigma": 0.09999999999999998,
+   "rl_weight": 0.0,
+   "seconds": 119.51866342699986,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.8776753544807434,
+   "val_mean_p_flaky_on_flaky": 0.9848798513412476,
+   "val_mean_p_flaky_on_nonflaky": 0.9096077680587769
+  }
+ ],
+ "class_weights": null,
+ "train_prior": [
+  0.16547725245316683,
+  0.8345227475468332
+ ],
+ "selection": "lowest unweighted validation cross-entropy over epochs",
+ "rl_class_weights": null,
+ "loss_terms": "soft CE only",
+ "max_len": 512,
+ "head_max_len": 192,
+ "epochs": 3,
+ "micro_batch": 4,
+ "grad_accum": 4,
+ "rl_weight": 0.0,
+ "weighted": false,
+ "config": {
+  "name": "laya512_ce_idoft",
+  "model": "laya",
+  "task": "binary",
+  "dataset": "idoft",
+  "seed": 42,
+  "laya": {
+   "max_len": 512,
+   "head_max_len": 192,
+   "epochs": 3,
+   "micro_batch": 4,
+   "grad_accum": 4,
+   "rl_weight": 0.0,
+   "weighted": false
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "platt",
+   "platt_em",
+   "known_prior"
+  ],
+  "keep_comments": false
+ },
+ "fold": 1,
+ "wall_seconds": 410.01756479100004,
+ "peak_GiB": 7.810951232910156,
+ "torch": "2.14.1+cu130"
+}

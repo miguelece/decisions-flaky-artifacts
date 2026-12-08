@@ -1,0 +1,5751 @@
+{
+ "clips": [
+  "1e-06",
+  "0.001",
+  "0.005",
+  "0.01"
+ ],
+ "published_clip": "0.005",
+ "check_tol": 1e-09,
+ "n_checked": 666,
+ "a_clip_record": {
+  "history": [
+   {
+    "scorer": "scripts/hosted_zeroshot_score.py",
+    "commit": "fbe6c38",
+    "date": "2026-10-15T11:28:56-05:00",
+    "before": null,
+    "after": 0.005
+   },
+   {
+    "scorer": "scripts/reproflake_scores.py",
+    "commit": "35d289b",
+    "date": "2026-10-26T16:22:35-05:00",
+    "before": null,
+    "after": 1e-06
+   },
+   {
+    "scorer": "scripts/reproflake_scores.py",
+    "commit": "2274814",
+    "date": "2026-10-26T17:00:30-05:00",
+    "before": 1e-06,
+    "after": 0.005
+   },
+   {
+    "scorer": "scripts/category_transfer_score.py",
+    "commit": "6ec6a01",
+    "date": "2026-10-29T09:48:08-05:00",
+    "before": null,
+    "after": 0.005
+   }
+  ],
+  "artifacts": [
+   {
+    "what": "Preliminary E13 (X6)",
+    "artifact": "results/hosted_zeroshot/zeroshot.json",
+    "writer": "scripts/hosted_zeroshot_score.py",
+    "commit": "0b4dc97",
+    "date": "2026-11-12T00:49:18-06:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005
+    }
+   },
+   {
+    "what": "Preliminary T2 (six-way vs binary P(flaky))",
+    "artifact": "results/hosted_score/hosted_score.json",
+    "writer": "scripts/hosted_score.py",
+    "commit": "311bdbf",
+    "date": "2026-10-15T18:20:32-05:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005
+    }
+   },
+   {
+    "what": "Preliminary T3 (category metrics)",
+    "artifact": "results/category_metrics/category_metrics.json",
+    "writer": "scripts/category_metrics.py",
+    "commit": "10ca75c",
+    "date": "2026-10-15T18:46:04-05:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005
+    }
+   },
+   {
+    "what": "Preliminary T7 (prevalence)",
+    "artifact": "results/prevalence/prevalence.json",
+    "writer": "scripts/prevalence.py",
+    "commit": "8243158",
+    "date": "2026-11-02T12:39:02-06:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005
+    }
+   },
+   {
+    "what": "Preliminary T9 (decisions)",
+    "artifact": "results/decisions/decisions.json",
+    "writer": "scripts/decisions.py",
+    "commit": "8243158",
+    "date": "2026-11-02T12:39:02-06:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005
+    }
+   },
+   {
+    "what": "Preliminary T7 (ReproFlake, E17)",
+    "artifact": "results/reproflake/scores/scores.json",
+    "writer": "scripts/reproflake_scores.py",
+    "commit": "d5c5212",
+    "date": "2026-10-26T17:32:01-05:00",
+    "clips": {
+     "scripts/reproflake_scores.py": 0.005
+    }
+   },
+   {
+    "what": "F4 (per category)",
+    "artifact": "results/per_category/per_category.json",
+    "writer": "scripts/per_category.py",
+    "commit": "bd8afb5",
+    "date": "2026-10-26T22:33:32-05:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005,
+     "scripts/reproflake_scores.py": 0.005
+    }
+   },
+   {
+    "what": "F6 (usefulness)",
+    "artifact": "results/usefulness/usefulness.json",
+    "writer": "scripts/usefulness.py",
+    "commit": "6a4ae0d",
+    "date": "2026-11-02T08:59:11-06:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005,
+     "scripts/reproflake_scores.py": 0.005
+    }
+   },
+   {
+    "what": "S (statistics)",
+    "artifact": "results/statistics/statistics.json",
+    "writer": "scripts/writeup_statistics.py",
+    "commit": "d784f2a",
+    "date": "2026-10-30T05:21:10-05:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005,
+     "scripts/reproflake_scores.py": 0.005
+    }
+   },
+   {
+    "what": "F7 (IDoFT)",
+    "artifact": "results/context/score_idoft.json",
+    "writer": "scripts/context_score.py",
+    "commit": "2d6f9a9",
+    "date": "2026-10-28T23:18:16-05:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005,
+     "scripts/reproflake_scores.py": 0.005
+    }
+   },
+   {
+    "what": "F7 (ReproFlake)",
+    "artifact": "results/context/score_reproflake.json",
+    "writer": "scripts/context_score.py",
+    "commit": "1c39ac5",
+    "date": "2026-10-28T01:58:32-05:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005,
+     "scripts/reproflake_scores.py": 0.005
+    }
+   },
+   {
+    "what": "G (figures)",
+    "artifact": "results/figures/figures.json",
+    "writer": "scripts/figures.py",
+    "commit": "8243158",
+    "date": "2026-11-02T12:39:02-06:00",
+    "clips": {
+     "scripts/reproflake_scores.py": 0.005
+    }
+   },
+   {
+    "what": "T (transfer)",
+    "artifact": "results/category_transfer/transfer.json",
+    "writer": "scripts/category_transfer_score.py",
+    "commit": "6607d81",
+    "date": "2026-10-30T03:02:29-05:00",
+    "clips": {
+     "scripts/category_transfer_score.py": 0.005
+    }
+   },
+   {
+    "what": "A2 (ReproFlake ID/OD/TD)",
+    "artifact": "results/reproflake_idodtd/reproflake_idodtd.json",
+    "writer": "scripts/reproflake_idodtd.py",
+    "commit": "82115c7",
+    "date": "2026-11-02T08:29:28-06:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005,
+     "scripts/reproflake_scores.py": 0.005
+    }
+   },
+   {
+    "what": "A13 (two-level intervals)",
+    "artifact": "results/two_level/two_level.json",
+    "writer": "scripts/two_level.py",
+    "commit": "4d652f5",
+    "date": "2026-11-03T02:39:42-06:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005,
+     "scripts/reproflake_scores.py": 0.005,
+     "scripts/category_transfer_score.py": 0.005
+    }
+   },
+   {
+    "what": "A18 (risk-coverage)",
+    "artifact": "results/risk_coverage/risk_coverage.json",
+    "writer": "scripts/risk_coverage.py",
+    "commit": "7e96ff2",
+    "date": "2026-11-10T19:05:25-06:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005
+    }
+   },
+   {
+    "what": "J (Jev repeat)",
+    "artifact": "results/jev_repeat/repeat.json",
+    "writer": "scripts/jev_repeat.py",
+    "commit": "96e8216",
+    "date": "2026-11-02T00:57:15-06:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005
+    }
+   },
+   {
+    "what": "C1 (combined model)",
+    "artifact": "results/combined_baseline/combined_baseline.json",
+    "writer": "scripts/combined_baseline.py",
+    "commit": "ac8d4ee",
+    "date": "2026-11-10T18:25:58-06:00",
+    "clips": {
+     "scripts/hosted_zeroshot_score.py": 0.005
+    }
+   }
+  ]
+ },
+ "b_sweep": {
+  "1e-06": {
+   "rows": {
+    "detection": {
+     "flakebench": {
+      "raw": {
+       "aurc": 0.09529285267501653,
+       "risk_full_coverage": 0.1711327649208283,
+       "aurc_oracle": 0.015568712796440325,
+       "aurc_random": 0.17113276492082827,
+       "coverage_at_0.005": 0.0030450669914738123,
+       "oracle_coverage_at_0.005": 0.8330085261875761,
+       "random_coverage_at_0.005": 0.0,
+       "coverage_at_0.01": 0.0030450669914738123,
+       "oracle_coverage_at_0.01": 0.8371498172959805,
+       "random_coverage_at_0.01": 0.0,
+       "coverage_at_0.02": 0.0030450669914738123,
+       "oracle_coverage_at_0.02": 0.8456760048721071,
+       "random_coverage_at_0.02": 0.0,
+       "auprc_pooled": 0.13007089691198276,
+       "auprc_fold": 0.13741415073678437,
+       "brier": 0.13434123020706454,
+       "brier_skill": -3.1353179173199823,
+       "ece_width": 0.1972923264311815,
+       "ece_mass": 0.19769914738124236
+      },
+      "platt": {
+       "aurc": 0.009625445279006335,
+       "risk_full_coverage": 0.037271619975639436,
+       "aurc_oracle": 0.0007056505893241915,
+       "aurc_random": 0.037271619975639436,
+       "coverage_at_0.005": 0.33751522533495737,
+       "oracle_coverage_at_0.005": 0.9674786845310597,
+       "random_coverage_at_0.005": 0.0,
+       "coverage_at_0.01": 0.6481120584652862,
+       "oracle_coverage_at_0.01": 0.9723507917174178,
+       "random_coverage_at_0.01": 0.0,
+       "coverage_at_0.02": 0.8900121802679659,
+       "oracle_coverage_at_0.02": 0.9823386114494519,
+       "random_coverage_at_0.02": 0.0,
+       "auprc_pooled": 0.1262095540114753,
+       "auprc_fold": 0.13741415073678437,
+       "brier": 0.033654010000680454,
+       "brier_skill": -0.03594429149541378,
+       "ece_width": 0.012433696342536691,
+       "ece_mass": 0.008867659669880913
+      }
+     },
+     "idoft": {
+      "raw": {
+       "aurc": 0.804872716165955,
+       "risk_full_coverage": 0.7473598700243704,
+       "aurc_oracle": 0.39988146754709397,
+       "aurc_random": 0.7473598700243704,
+       "coverage_at_0.05": 0.0,
+       "oracle_coverage_at_0.05": 0.2659084754941782,
+       "random_coverage_at_0.05": 0.0,
+       "coverage_at_0.1": 0.0,
+       "oracle_coverage_at_0.1": 0.28053073382074195,
+       "random_coverage_at_0.1": 0.0,
+       "auprc_pooled": 0.8903395329636749,
+       "auprc_fold": 0.8888930261494656,
+       "brier": 0.47838637963715136,
+       "brier_skill": -2.697836611551367,
+       "ece_width": 0.5796344435418359,
+       "ece_mass": 0.5796344435418358
+      },
+      "platt": {
+       "aurc": 0.12039479715239051,
+       "risk_full_coverage": 0.16003249390739238,
+       "aurc_oracle": 0.013570485712031972,
+       "aurc_random": 0.16003249390739244,
+       "coverage_at_0.05": 0.033577037638776064,
+       "oracle_coverage_at_0.05": 0.884105063633902,
+       "random_coverage_at_0.05": 0.0,
+       "coverage_at_0.1": 0.17005144868670458,
+       "oracle_coverage_at_0.1": 0.9331167072840509,
+       "random_coverage_at_0.1": 0.0,
+       "auprc_pooled": 0.8799567200458813,
+       "auprc_fold": 0.8888930261494656,
+       "brier": 0.13654930706288487,
+       "brier_skill": -0.055500424828341055,
+       "ece_width": 0.05880160140096035,
+       "ece_mass": 0.06371003126045556
+      }
+     }
+    },
+    "flakebench": {
+     "raw": {
+      "flaky_only_macro_f1": 0.6590630926739305,
+      "top1": 0.6963768115942028,
+      "top2": 0.8682971014492754
+     },
+     "bcts": {
+      "flaky_only_macro_f1": 0.5776084373143197,
+      "top1": 0.6014492753623188,
+      "top2": 0.8297101449275363
+     },
+     "bcts_default": {
+      "flaky_only_macro_f1": 0.5230717947571154,
+      "top1": 0.5652173913043478,
+      "top2": 0.75
+     }
+    },
+    "reproflake": {
+     "raw": {
+      "macro_f1": 0.37431569473822995,
+      "macro_f1_three_way": 0.5264919282365097,
+      "accuracy": 0.6025504782146652,
+      "per_category_auprc": {
+       "ID": 0.9099589606582312,
+       "OD": 0.2864305849747836,
+       "NIO": 0.3173420589939737,
+       "TD": 0.5041819157627137
+      },
+      "base_rate": {
+       "ID": 0.7194473963868225,
+       "OD": 0.13071200850159406,
+       "NIO": 0.11158342189160468,
+       "TD": 0.03825717321997875
+      },
+      "brier_multiclass": 0.5101135881057683,
+      "brier_skill": 0.0033164122748340352,
+      "resolution": 0.09285597162161398,
+      "ece_classwise": 0.11649660943778878,
+      "idoft_three_way_macro_f1": 0.3337670222916125,
+      "a2_four_way": 0.37431569473822995,
+      "a2_idodtd": 0.5264919282365097,
+      "top1": 0.6025504782146652,
+      "top2": 0.8026921714488133
+     },
+     "bcts": {
+      "macro_f1": 0.5053293193160189,
+      "macro_f1_three_way": 0.5405321951872303,
+      "accuracy": 0.7662061636556854,
+      "per_category_auprc": {
+       "ID": 0.8963121914639861,
+       "OD": 0.20688891145508437,
+       "NIO": 0.5922810630390898,
+       "TD": 0.42939275927603693
+      },
+      "base_rate": {
+       "ID": 0.7194473963868225,
+       "OD": 0.13071200850159406,
+       "NIO": 0.11158342189160468,
+       "TD": 0.03825717321997875
+      },
+      "brier_multiclass": 0.3777154151865783,
+      "brier_skill": 0.2620021032076434,
+      "resolution": 0.12471461115709506,
+      "ece_classwise": 0.07802177943327902,
+      "idoft_three_way_macro_f1": 0.5066580888711228,
+      "a2_four_way": 0.5053293193160189,
+      "a2_idodtd": 0.5405321951872303,
+      "top1": 0.7656748140276302,
+      "top2": 0.9091392136025505
+     }
+    }
+   },
+   "verdicts": {
+    "a2_ranks": {
+     "raw/four_way": {
+      "jev": 4,
+      "order": [
+       "Clef-flash",
+       "Clef",
+       "Kev-4B",
+       "Jev"
+      ]
+     },
+     "raw/idodtd": {
+      "jev": 4,
+      "order": [
+       "Clef",
+       "Kev-4B",
+       "Clef-flash",
+       "Jev"
+      ]
+     },
+     "bcts/four_way": {
+      "jev": 1,
+      "order": [
+       "Jev",
+       "Clef-flash",
+       "Kev-4B",
+       "Clef"
+      ]
+     },
+     "bcts/idodtd": {
+      "jev": 3,
+      "order": [
+       "Kev-4B",
+       "Clef",
+       "Jev",
+       "Clef-flash"
+      ]
+     }
+    },
+    "s1_ranks": {
+     "raw": {
+      "jev": 2,
+      "order": [
+       "Clef",
+       "Jev",
+       "Kev-4B",
+       "Clef-flash"
+      ]
+     },
+     "bcts": {
+      "jev": 1,
+      "order": [
+       "Jev",
+       "Kev-4B",
+       "Clef",
+       "FlakyLens focal"
+      ]
+     }
+    },
+    "kev_pairs": {
+     "raw": {
+      "four_way": {
+       "diff": {
+        "point": 0.01975613393594028,
+        "lo": -0.039126873124504837,
+        "hi": 0.11523784768193794,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      },
+      "idodtd": {
+       "diff": {
+        "point": 0.02098770594173227,
+        "lo": -0.0666152395352462,
+        "hi": 0.12140683348814829,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      }
+     },
+     "bcts": {
+      "four_way": {
+       "diff": {
+        "point": -0.08782296335464657,
+        "lo": -0.1817036178140785,
+        "hi": 0.13112019301759267,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      },
+      "idodtd": {
+       "diff": {
+        "point": 0.03807421750123774,
+        "lo": -0.07785839721817044,
+        "hi": 0.12338202408771413,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      }
+     }
+    },
+    "f6_vs_clef": {
+     "FlakeBench/raw/top1": {
+      "jev": 0.6963768115942028,
+      "clef": 0.7137681159420289
+     },
+     "FlakeBench/raw/top2": {
+      "jev": 0.8682971014492754,
+      "clef": 0.8768115942028986
+     },
+     "FlakeBench/bcts/top1": {
+      "jev": 0.6014492753623188,
+      "clef": 0.5615942028985508
+     },
+     "FlakeBench/bcts/top2": {
+      "jev": 0.8297101449275363,
+      "clef": 0.7644927536231884
+     },
+     "ReproFlake/raw/top1": {
+      "jev": 0.6025504782146652,
+      "clef": 0.594048884165781
+     },
+     "ReproFlake/raw/top2": {
+      "jev": 0.8026921714488133,
+      "clef": 0.8076514346439958
+     },
+     "ReproFlake/bcts/top1": {
+      "jev": 0.7656748140276302,
+      "clef": 0.7098831030818279
+     },
+     "ReproFlake/bcts/top2": {
+      "jev": 0.9091392136025505,
+      "clef": 0.9415515409139213
+     }
+    },
+    "a18_coverage_rank": {
+     "flakebench": {
+      "risk": 0.01,
+      "jev": 0.6481120584652862,
+      "rank": 1,
+      "of": 7
+     },
+     "idoft": {
+      "risk": 0.05,
+      "jev": 0.033577037638776064,
+      "rank": 6,
+      "of": 8
+     }
+    },
+    "platt_brier_skill_positive": {
+     "flakebench": false,
+     "idoft": false
+    },
+    "a3": {
+     "fb_macro_f1": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": -0.0007237023464815584,
+        "lo": -0.05510747197006421,
+        "hi": 0.08770277445276568,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.024283272307976445,
+        "lo": -0.034933373446885595,
+        "hi": 0.10987062319232972,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.16375168965425463,
+        "lo": 0.0782823750601881,
+        "hi": 0.26690711406522466,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.025006974654458003,
+        "lo": -0.033091312523091686,
+        "hi": 0.09229055159657111,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.1644753920007362,
+        "lo": 0.08461565870012665,
+        "hi": 0.24597322559837323,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Jev ahead"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.13946841734627818,
+        "lo": 0.06678497237650757,
+        "hi": 0.21602980976287342,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Clef ahead"
+      }
+     ],
+     "fb_top1": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": -0.007246376811594235,
+        "lo": -0.07845359106815525,
+        "hi": 0.0843906161893095,
+        "dropped": 0
+       },
+       "p_holm": 0.9430569430569431,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.032608695652173836,
+        "lo": -0.044120672960542194,
+        "hi": 0.12190592334494779,
+        "dropped": 0
+       },
+       "p_holm": 0.7972027972027972,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.14855072463768115,
+        "lo": 0.039065065681444855,
+        "hi": 0.27648144983671297,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.03985507246376807,
+        "lo": -0.020754531557108467,
+        "hi": 0.10403811479515176,
+        "dropped": 0
+       },
+       "p_holm": 0.7972027972027972,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.1557971014492754,
+        "lo": 0.06943247126436779,
+        "hi": 0.2393474842767295,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Jev ahead"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.11594202898550732,
+        "lo": 0.05585165330790443,
+        "hi": 0.20183706774876495,
+        "dropped": 0
+       },
+       "p_holm": 0.01998001998001998,
+       "verdict": "Clef ahead"
+      }
+     ],
+     "rf_idodtd": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": 0.03807421750123774,
+        "lo": -0.07785839721817044,
+        "hi": 0.12338202408771413,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.029549947997328352,
+        "lo": -0.05661599479792866,
+        "hi": 0.09922900276355998,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.04804552534211359,
+        "lo": -0.012036916496661389,
+        "hi": 0.11716426985322796,
+        "dropped": 0
+       },
+       "p_holm": 0.6473526473526473,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": -0.008524269503909387,
+        "lo": -0.05362505030326076,
+        "hi": 0.05557219193049998,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.009971307840875854,
+        "lo": -0.08163371140478586,
+        "hi": 0.13861396830871542,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.01849557734478524,
+        "lo": -0.053046664538014675,
+        "hi": 0.11783310330690093,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      }
+     ],
+     "rf_four_way": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": -0.08782296335464657,
+        "lo": -0.1817036178140785,
+        "hi": 0.13112019301759267,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.014853708631501317,
+        "lo": -0.04975168120758654,
+        "hi": 0.09290980342926665,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": -0.03479627561757509,
+        "lo": -0.08486805049131027,
+        "hi": 0.120410403687096,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.10267667198614788,
+        "lo": -0.06308211902402946,
+        "hi": 0.15713163583945294,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.053026687737071476,
+        "lo": -0.05406341652958763,
+        "hi": 0.133692729156884,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": -0.049649984249076407,
+        "lo": -0.10159837022970286,
+        "hi": 0.08006048550228684,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      }
+     ],
+     "fb_det_auprc": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": 0.05876703249458509,
+        "lo": 0.022201447018604076,
+        "hi": 0.10677857270909955,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.04230448037578238,
+        "lo": 0.0029425718461124654,
+        "hi": 0.09698988754542662,
+        "dropped": 0
+       },
+       "p_holm": 0.14385614385614387,
+       "verdict": "Kev-4B ahead before Holm only"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.07908874678950169,
+        "lo": 0.040926624230789646,
+        "hi": 0.13618008492590875,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": -0.01646255211880271,
+        "lo": -0.044590992952734804,
+        "hi": 0.02322834306157701,
+        "dropped": 0
+       },
+       "p_holm": 0.4255744255744256,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.020321714294916596,
+        "lo": -0.010941254003662339,
+        "hi": 0.06872605757267608,
+        "dropped": 0
+       },
+       "p_holm": 0.3356643356643357,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.036784266413719305,
+        "lo": 0.0012810215705823611,
+        "hi": 0.07540462570670955,
+        "dropped": 0
+       },
+       "p_holm": 0.14985014985014986,
+       "verdict": "Clef ahead before Holm only"
+      }
+     ]
+    },
+    "a23": [
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Jev, BCTS, FlakeBench",
+      "point": -0.0007237023464815584,
+      "ci90": [
+       -0.04496962194161773,
+       0.07183551858895261
+      ],
+      "sesoi": 0.12,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.024283272307976445,
+      "ci90": [
+       -0.025316423622616917,
+       0.09689807293678683
+      ],
+      "sesoi": 0.12,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "top_models",
+      "what": "Jev \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.025006974654458003,
+      "ci90": [
+       -0.022458647437017254,
+       0.0804087366709178
+      ],
+      "sesoi": 0.12,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "hosted_top1",
+      "what": "Kev-4B \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.032608695652173836,
+      "ci90": [
+       -0.0320734558942106,
+       0.10499441217673255
+      ],
+      "sesoi": 0.11,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "hosted_top1",
+      "what": "Kev-4B \u2212 Jev, BCTS, FlakeBench",
+      "point": -0.007246376811594235,
+      "ci90": [
+       -0.06842380825421852,
+       0.0679051377807954
+      ],
+      "sesoi": 0.11,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Jev, BCTS, ReproFlake",
+      "point": 0.03807421750123774,
+      "ci90": [
+       -0.05899720162895793,
+       0.10989864229592895
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Clef, BCTS, ReproFlake",
+      "point": 0.029549947997328352,
+      "ci90": [
+       -0.0466994332644831,
+       0.09051553158105685
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Jev \u2212 Clef, BCTS, ReproFlake",
+      "point": -0.008524269503909387,
+      "ci90": [
+       -0.045195874870074745,
+       0.041216543426383014
+      ],
+      "sesoi": 0.05,
+      "verdict": "equivalent"
+     }
+    ],
+    "c1": {
+     "primary": [
+      {
+       "model": "Kev-4B (binary head)",
+       "diff": {
+        "point": 0.04076976472199059,
+        "lo": 0.010669073103126106,
+        "hi": 0.0891564040233253,
+        "dropped": 0
+       },
+       "p_holm": 0.03196803196803197,
+       "verdict": "gain"
+      },
+      {
+       "model": "Kev-4B (six-way head)",
+       "diff": {
+        "point": 0.04740485355806026,
+        "lo": 0.021742620224946947,
+        "hi": 0.09955423196652936,
+        "dropped": 0
+       },
+       "p_holm": 0.03196803196803197,
+       "verdict": "gain"
+      },
+      {
+       "model": "CodeBERT CE",
+       "diff": {
+        "point": 0.03046402916225911,
+        "lo": -0.0017819196726149376,
+        "hi": 0.06979163968166882,
+        "dropped": 0
+       },
+       "p_holm": 0.07192807192807193,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Jev",
+       "diff": {
+        "point": 0.027870134111036532,
+        "lo": 0.00622610908978443,
+        "hi": 0.07607035476369345,
+        "dropped": 0
+       },
+       "p_holm": 0.07192807192807193,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Clef",
+       "diff": {
+        "point": 0.05880200833958224,
+        "lo": 0.024741337385205304,
+        "hi": 0.10764222416357688,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef-flash",
+       "diff": {
+        "point": 0.04378215372218605,
+        "lo": 0.01710087376700664,
+        "hi": 0.09112863507498435,
+        "dropped": 0
+       },
+       "p_holm": 0.02997002997002997,
+       "verdict": "gain"
+      }
+     ],
+     "relabelled": [
+      {
+       "model": "Kev-4B (binary head)",
+       "diff": {
+        "point": 0.02848674730878964,
+        "lo": 0.0014795705167629538,
+        "hi": 0.07298931371149202,
+        "dropped": 0
+       },
+       "p_holm": 0.0919080919080919,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Kev-4B (six-way head)",
+       "diff": {
+        "point": 0.04512528238261857,
+        "lo": 0.02124732349163945,
+        "hi": 0.091731321678714,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "gain"
+      },
+      {
+       "model": "CodeBERT CE",
+       "diff": {
+        "point": 0.01688228811498883,
+        "lo": -0.009036777308247377,
+        "hi": 0.05201734559300001,
+        "dropped": 0
+       },
+       "p_holm": 0.2137862137862138,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Jev",
+       "diff": {
+        "point": 0.021391672412882923,
+        "lo": 0.005073011227348326,
+        "hi": 0.06348698767045033,
+        "dropped": 0
+       },
+       "p_holm": 0.05994005994005994,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Clef",
+       "diff": {
+        "point": 0.04423109079635151,
+        "lo": 0.01613412201793883,
+        "hi": 0.09115545337351996,
+        "dropped": 0
+       },
+       "p_holm": 0.01998001998001998,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef-flash",
+       "diff": {
+        "point": 0.0345642980331321,
+        "lo": 0.011395858251692634,
+        "hi": 0.08116590481023996,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "gain"
+      }
+     ]
+    }
+   }
+  },
+  "0.001": {
+   "rows": {
+    "detection": {
+     "flakebench": {
+      "raw": {
+       "aurc": 0.09529285267501653,
+       "risk_full_coverage": 0.1711327649208283,
+       "aurc_oracle": 0.015568712796440325,
+       "aurc_random": 0.17113276492082827,
+       "coverage_at_0.005": 0.0030450669914738123,
+       "oracle_coverage_at_0.005": 0.8330085261875761,
+       "random_coverage_at_0.005": 0.0,
+       "coverage_at_0.01": 0.0030450669914738123,
+       "oracle_coverage_at_0.01": 0.8371498172959805,
+       "random_coverage_at_0.01": 0.0,
+       "coverage_at_0.02": 0.0030450669914738123,
+       "oracle_coverage_at_0.02": 0.8456760048721071,
+       "random_coverage_at_0.02": 0.0,
+       "auprc_pooled": 0.13007089691198276,
+       "auprc_fold": 0.13741415073678437,
+       "brier": 0.13434123020706454,
+       "brier_skill": -3.1353179173199823,
+       "ece_width": 0.1972923264311815,
+       "ece_mass": 0.19769914738124236
+      },
+      "platt": {
+       "aurc": 0.009921040054445347,
+       "risk_full_coverage": 0.037271619975639436,
+       "aurc_oracle": 0.0007056505893241915,
+       "aurc_random": 0.037271619975639436,
+       "coverage_at_0.005": 0.35115712545676003,
+       "oracle_coverage_at_0.005": 0.9674786845310597,
+       "random_coverage_at_0.005": 0.0,
+       "coverage_at_0.01": 0.6289890377588307,
+       "oracle_coverage_at_0.01": 0.9723507917174178,
+       "random_coverage_at_0.01": 0.0,
+       "coverage_at_0.02": 0.8799025578562728,
+       "oracle_coverage_at_0.02": 0.9823386114494519,
+       "random_coverage_at_0.02": 0.0,
+       "auprc_pooled": 0.12511867288207396,
+       "auprc_fold": 0.13740920960467218,
+       "brier": 0.03231489193643077,
+       "brier_skill": 0.005276701612682344,
+       "ece_width": 0.013184389299743261,
+       "ece_mass": 0.011601887582070435
+      }
+     },
+     "idoft": {
+      "raw": {
+       "aurc": 0.804872716165955,
+       "risk_full_coverage": 0.7473598700243704,
+       "aurc_oracle": 0.39988146754709397,
+       "aurc_random": 0.7473598700243704,
+       "coverage_at_0.05": 0.0,
+       "oracle_coverage_at_0.05": 0.2659084754941782,
+       "random_coverage_at_0.05": 0.0,
+       "coverage_at_0.1": 0.0,
+       "oracle_coverage_at_0.1": 0.28053073382074195,
+       "random_coverage_at_0.1": 0.0,
+       "auprc_pooled": 0.8903395329636749,
+       "auprc_fold": 0.8888930261494656,
+       "brier": 0.47838637963715136,
+       "brier_skill": -2.697836611551367,
+       "ece_width": 0.5796344435418359,
+       "ece_mass": 0.5796344435418358
+      },
+      "platt": {
+       "aurc": 0.12039479715239051,
+       "risk_full_coverage": 0.16003249390739238,
+       "aurc_oracle": 0.013570485712031972,
+       "aurc_random": 0.16003249390739244,
+       "coverage_at_0.05": 0.033577037638776064,
+       "oracle_coverage_at_0.05": 0.884105063633902,
+       "random_coverage_at_0.05": 0.0,
+       "coverage_at_0.1": 0.17005144868670458,
+       "oracle_coverage_at_0.1": 0.9331167072840509,
+       "random_coverage_at_0.1": 0.0,
+       "auprc_pooled": 0.8799567200458813,
+       "auprc_fold": 0.8888930261494656,
+       "brier": 0.13654930706288487,
+       "brier_skill": -0.055500424828341055,
+       "ece_width": 0.05880160140096035,
+       "ece_mass": 0.06371003126045556
+      }
+     }
+    },
+    "flakebench": {
+     "raw": {
+      "flaky_only_macro_f1": 0.6590630926739305,
+      "top1": 0.6963768115942028,
+      "top2": 0.8682971014492754
+     },
+     "bcts": {
+      "flaky_only_macro_f1": 0.6016003529318672,
+      "top1": 0.6376811594202898,
+      "top2": 0.8333333333333334
+     },
+     "bcts_default": {
+      "flaky_only_macro_f1": 0.548507591124224,
+      "top1": 0.5905797101449275,
+      "top2": 0.7427536231884058
+     }
+    },
+    "reproflake": {
+     "raw": {
+      "macro_f1": 0.37431569473822995,
+      "macro_f1_three_way": 0.5264919282365097,
+      "accuracy": 0.6025504782146652,
+      "per_category_auprc": {
+       "ID": 0.9099553661866946,
+       "OD": 0.28641909450584035,
+       "NIO": 0.3176972346840842,
+       "TD": 0.5041819157627137
+      },
+      "base_rate": {
+       "ID": 0.7194473963868225,
+       "OD": 0.13071200850159406,
+       "NIO": 0.11158342189160468,
+       "TD": 0.03825717321997875
+      },
+      "brier_multiclass": 0.5100341079367947,
+      "brier_skill": 0.0034717043152985294,
+      "resolution": 0.09285597162161398,
+      "ece_classwise": 0.11668544826546114,
+      "idoft_three_way_macro_f1": 0.3337670222916125,
+      "a2_four_way": 0.37431569473822995,
+      "a2_idodtd": 0.5264919282365097,
+      "top1": 0.6025504782146652,
+      "top2": 0.8026921714488133
+     },
+     "bcts": {
+      "macro_f1": 0.5372147049260065,
+      "macro_f1_three_way": 0.5817637262050238,
+      "accuracy": 0.7438894792773645,
+      "per_category_auprc": {
+       "ID": 0.8921277614972545,
+       "OD": 0.24770175530546817,
+       "NIO": 0.6130211152003827,
+       "TD": 0.44728596002972437
+      },
+      "base_rate": {
+       "ID": 0.7194473963868225,
+       "OD": 0.13071200850159406,
+       "NIO": 0.11158342189160468,
+       "TD": 0.03825717321997875
+      },
+      "brier_multiclass": 0.38801408944848015,
+      "brier_skill": 0.24188007577786852,
+      "resolution": 0.11199724484749253,
+      "ece_classwise": 0.07643643048873947,
+      "idoft_three_way_macro_f1": 0.5202340555242825,
+      "a2_four_way": 0.5372147049260065,
+      "a2_idodtd": 0.5817637262050238,
+      "top1": 0.7444208289054197,
+      "top2": 0.9038257173219979
+     }
+    }
+   },
+   "verdicts": {
+    "a2_ranks": {
+     "raw/four_way": {
+      "jev": 4,
+      "order": [
+       "Clef-flash",
+       "Clef",
+       "Kev-4B",
+       "Jev"
+      ]
+     },
+     "raw/idodtd": {
+      "jev": 4,
+      "order": [
+       "Clef",
+       "Kev-4B",
+       "Clef-flash",
+       "Jev"
+      ]
+     },
+     "bcts/four_way": {
+      "jev": 1,
+      "order": [
+       "Jev",
+       "Clef-flash",
+       "Kev-4B",
+       "Clef"
+      ]
+     },
+     "bcts/idodtd": {
+      "jev": 1,
+      "order": [
+       "Jev",
+       "Kev-4B",
+       "Clef",
+       "Clef-flash"
+      ]
+     }
+    },
+    "s1_ranks": {
+     "raw": {
+      "jev": 2,
+      "order": [
+       "Clef",
+       "Jev",
+       "Kev-4B",
+       "Clef-flash"
+      ]
+     },
+     "bcts": {
+      "jev": 1,
+      "order": [
+       "Jev",
+       "Kev-4B",
+       "Clef",
+       "FlakyLens focal"
+      ]
+     }
+    },
+    "kev_pairs": {
+     "raw": {
+      "four_way": {
+       "diff": {
+        "point": 0.01975613393594028,
+        "lo": -0.039126873124504837,
+        "hi": 0.11523784768193794,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      },
+      "idodtd": {
+       "diff": {
+        "point": 0.02098770594173227,
+        "lo": -0.0666152395352462,
+        "hi": 0.12140683348814829,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      }
+     },
+     "bcts": {
+      "four_way": {
+       "diff": {
+        "point": -0.11970834896463423,
+        "lo": -0.1693670658499044,
+        "hi": 0.0940012159974922,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      },
+      "idodtd": {
+       "diff": {
+        "point": -0.003157313516555793,
+        "lo": -0.05956735058553826,
+        "hi": 0.07689430272021312,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      }
+     }
+    },
+    "f6_vs_clef": {
+     "FlakeBench/raw/top1": {
+      "jev": 0.6963768115942028,
+      "clef": 0.7137681159420289
+     },
+     "FlakeBench/raw/top2": {
+      "jev": 0.8682971014492754,
+      "clef": 0.8768115942028986
+     },
+     "FlakeBench/bcts/top1": {
+      "jev": 0.6376811594202898,
+      "clef": 0.5615942028985508
+     },
+     "FlakeBench/bcts/top2": {
+      "jev": 0.8333333333333334,
+      "clef": 0.7644927536231884
+     },
+     "ReproFlake/raw/top1": {
+      "jev": 0.6025504782146652,
+      "clef": 0.594048884165781
+     },
+     "ReproFlake/raw/top2": {
+      "jev": 0.8026921714488133,
+      "clef": 0.8076514346439958
+     },
+     "ReproFlake/bcts/top1": {
+      "jev": 0.7444208289054197,
+      "clef": 0.7098831030818279
+     },
+     "ReproFlake/bcts/top2": {
+      "jev": 0.9038257173219979,
+      "clef": 0.9415515409139213
+     }
+    },
+    "a18_coverage_rank": {
+     "flakebench": {
+      "risk": 0.01,
+      "jev": 0.6289890377588307,
+      "rank": 1,
+      "of": 7
+     },
+     "idoft": {
+      "risk": 0.05,
+      "jev": 0.033577037638776064,
+      "rank": 6,
+      "of": 8
+     }
+    },
+    "platt_brier_skill_positive": {
+     "flakebench": true,
+     "idoft": false
+    },
+    "a3": {
+     "fb_macro_f1": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": -0.024715617964029102,
+        "lo": -0.08825515967196278,
+        "hi": 0.07722125199585606,
+        "dropped": 0
+       },
+       "p_holm": 0.983016983016983,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.024283272307976445,
+        "lo": -0.034933373446885595,
+        "hi": 0.10987062319232972,
+        "dropped": 0
+       },
+       "p_holm": 0.983016983016983,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.16375168965425463,
+        "lo": 0.0782823750601881,
+        "hi": 0.26690711406522466,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.048998890272005546,
+        "lo": -0.03557895454816386,
+        "hi": 0.12994189807740253,
+        "dropped": 0
+       },
+       "p_holm": 0.983016983016983,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.18846730761828373,
+        "lo": 0.08868869049435026,
+        "hi": 0.2735690482312978,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Jev ahead"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.13946841734627818,
+        "lo": 0.06678497237650757,
+        "hi": 0.21602980976287342,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Clef ahead"
+      }
+     ],
+     "fb_top1": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": -0.04347826086956519,
+        "lo": -0.16222477551268052,
+        "hi": 0.07806096681096678,
+        "dropped": 0
+       },
+       "p_holm": 0.7672327672327672,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.032608695652173836,
+        "lo": -0.044120672960542194,
+        "hi": 0.12190592334494779,
+        "dropped": 0
+       },
+       "p_holm": 0.7672327672327672,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.14855072463768115,
+        "lo": 0.039065065681444855,
+        "hi": 0.27648144983671297,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.07608695652173902,
+        "lo": -0.029648767308341817,
+        "hi": 0.18639784946236562,
+        "dropped": 0
+       },
+       "p_holm": 0.7672327672327672,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.19202898550724634,
+        "lo": 0.06613890026622976,
+        "hi": 0.30434782608695654,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Jev ahead"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.11594202898550732,
+        "lo": 0.05585165330790443,
+        "hi": 0.20183706774876495,
+        "dropped": 0
+       },
+       "p_holm": 0.01998001998001998,
+       "verdict": "Clef ahead"
+      }
+     ],
+     "rf_idodtd": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": -0.003157313516555793,
+        "lo": -0.05956735058553826,
+        "hi": 0.07689430272021312,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.029549947997328352,
+        "lo": -0.05661599479792866,
+        "hi": 0.09922900276355998,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.04804552534211359,
+        "lo": -0.012036916496661389,
+        "hi": 0.11716426985322796,
+        "dropped": 0
+       },
+       "p_holm": 0.6473526473526473,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.032707261513884145,
+        "lo": -0.055564338496864055,
+        "hi": 0.08570576893333447,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.051202838858669386,
+        "lo": -0.014052973565283506,
+        "hi": 0.10556955413245116,
+        "dropped": 0
+       },
+       "p_holm": 0.6473526473526473,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.01849557734478524,
+        "lo": -0.053046664538014675,
+        "hi": 0.11783310330690093,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      }
+     ],
+     "rf_four_way": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": -0.11970834896463423,
+        "lo": -0.1693670658499044,
+        "hi": 0.0940012159974922,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.014853708631501317,
+        "lo": -0.04975168120758654,
+        "hi": 0.09290980342926665,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": -0.03479627561757509,
+        "lo": -0.08486805049131027,
+        "hi": 0.120410403687096,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.13456205759613554,
+        "lo": -0.04697442720533376,
+        "hi": 0.1839334126790659,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.08491207334705914,
+        "lo": -0.0008516167940789964,
+        "hi": 0.12829743935606586,
+        "dropped": 0
+       },
+       "p_holm": 0.3356643356643357,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": -0.049649984249076407,
+        "lo": -0.10159837022970286,
+        "hi": 0.08006048550228684,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      }
+     ],
+     "fb_det_auprc": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": 0.052534435568890994,
+        "lo": 0.02002324724844158,
+        "hi": 0.09453451998441237,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.04230448037578238,
+        "lo": 0.0029425718461124654,
+        "hi": 0.09698988754542662,
+        "dropped": 0
+       },
+       "p_holm": 0.14385614385614387,
+       "verdict": "Kev-4B ahead before Holm only"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.07908874678950169,
+        "lo": 0.040926624230789646,
+        "hi": 0.13618008492590875,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": -0.010229955193108611,
+        "lo": -0.036896570940920095,
+        "hi": 0.028231842387161508,
+        "dropped": 0
+       },
+       "p_holm": 0.6913086913086913,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.026554311220610693,
+        "lo": -0.0025519961084839995,
+        "hi": 0.06939882804777854,
+        "dropped": 0
+       },
+       "p_holm": 0.14985014985014986,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.036784266413719305,
+        "lo": 0.0012810215705823611,
+        "hi": 0.07540462570670955,
+        "dropped": 0
+       },
+       "p_holm": 0.14985014985014986,
+       "verdict": "Clef ahead before Holm only"
+      }
+     ]
+    },
+    "a23": [
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Jev, BCTS, FlakeBench",
+      "point": -0.024715617964029102,
+      "ci90": [
+       -0.07749332905993704,
+       0.06467770542056829
+      ],
+      "sesoi": 0.12,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.024283272307976445,
+      "ci90": [
+       -0.025316423622616917,
+       0.09689807293678683
+      ],
+      "sesoi": 0.12,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "top_models",
+      "what": "Jev \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.048998890272005546,
+      "ci90": [
+       -0.023156660458495164,
+       0.12251925346090581
+      ],
+      "sesoi": 0.12,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "hosted_top1",
+      "what": "Kev-4B \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.032608695652173836,
+      "ci90": [
+       -0.0320734558942106,
+       0.10499441217673255
+      ],
+      "sesoi": 0.11,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "hosted_top1",
+      "what": "Kev-4B \u2212 Jev, BCTS, FlakeBench",
+      "point": -0.04347826086956519,
+      "ci90": [
+       -0.1405645448246156,
+       0.06918861697490503
+      ],
+      "sesoi": 0.11,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Jev, BCTS, ReproFlake",
+      "point": -0.003157313516555793,
+      "ci90": [
+       -0.05100178922607713,
+       0.06001612054035256
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Clef, BCTS, ReproFlake",
+      "point": 0.029549947997328352,
+      "ci90": [
+       -0.0466994332644831,
+       0.09051553158105685
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Jev \u2212 Clef, BCTS, ReproFlake",
+      "point": 0.032707261513884145,
+      "ci90": [
+       -0.04042091263596734,
+       0.0792321170496819
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     }
+    ],
+    "c1": {
+     "primary": [
+      {
+       "model": "Kev-4B (binary head)",
+       "diff": {
+        "point": 0.04076976472199059,
+        "lo": 0.010669073103126106,
+        "hi": 0.0891564040233253,
+        "dropped": 0
+       },
+       "p_holm": 0.02997002997002997,
+       "verdict": "gain"
+      },
+      {
+       "model": "Kev-4B (six-way head)",
+       "diff": {
+        "point": 0.04740485355806026,
+        "lo": 0.021742620224946947,
+        "hi": 0.09955423196652936,
+        "dropped": 0
+       },
+       "p_holm": 0.02997002997002997,
+       "verdict": "gain"
+      },
+      {
+       "model": "CodeBERT CE",
+       "diff": {
+        "point": 0.03046402916225911,
+        "lo": -0.0017819196726149376,
+        "hi": 0.06979163968166882,
+        "dropped": 0
+       },
+       "p_holm": 0.06593406593406594,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Jev",
+       "diff": {
+        "point": 0.05038985600972784,
+        "lo": 0.02124415321617897,
+        "hi": 0.09834744453921837,
+        "dropped": 0
+       },
+       "p_holm": 0.02997002997002997,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef",
+       "diff": {
+        "point": 0.05880200833958224,
+        "lo": 0.024741337385205304,
+        "hi": 0.10764222416357688,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef-flash",
+       "diff": {
+        "point": 0.04378215372218605,
+        "lo": 0.01710087376700664,
+        "hi": 0.09112863507498435,
+        "dropped": 0
+       },
+       "p_holm": 0.02997002997002997,
+       "verdict": "gain"
+      }
+     ],
+     "relabelled": [
+      {
+       "model": "Kev-4B (binary head)",
+       "diff": {
+        "point": 0.02848674730878964,
+        "lo": 0.0014795705167629538,
+        "hi": 0.07298931371149202,
+        "dropped": 0
+       },
+       "p_holm": 0.0919080919080919,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Kev-4B (six-way head)",
+       "diff": {
+        "point": 0.04512528238261857,
+        "lo": 0.02124732349163945,
+        "hi": 0.091731321678714,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "gain"
+      },
+      {
+       "model": "CodeBERT CE",
+       "diff": {
+        "point": 0.01688228811498883,
+        "lo": -0.009036777308247377,
+        "hi": 0.05201734559300001,
+        "dropped": 0
+       },
+       "p_holm": 0.2137862137862138,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Jev",
+       "diff": {
+        "point": 0.03935014050527061,
+        "lo": 0.015425046969258099,
+        "hi": 0.08407650780045542,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef",
+       "diff": {
+        "point": 0.04423109079635151,
+        "lo": 0.01613412201793883,
+        "hi": 0.09115545337351996,
+        "dropped": 0
+       },
+       "p_holm": 0.015984015984015984,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef-flash",
+       "diff": {
+        "point": 0.0345642980331321,
+        "lo": 0.011395858251692634,
+        "hi": 0.08116590481023996,
+        "dropped": 0
+       },
+       "p_holm": 0.017982017982017984,
+       "verdict": "gain"
+      }
+     ]
+    }
+   }
+  },
+  "0.005": {
+   "rows": {
+    "detection": {
+     "flakebench": {
+      "raw": {
+       "aurc": 0.09529285267501653,
+       "risk_full_coverage": 0.1711327649208283,
+       "aurc_oracle": 0.015568712796440325,
+       "aurc_random": 0.17113276492082827,
+       "coverage_at_0.005": 0.0030450669914738123,
+       "oracle_coverage_at_0.005": 0.8330085261875761,
+       "random_coverage_at_0.005": 0.0,
+       "coverage_at_0.01": 0.0030450669914738123,
+       "oracle_coverage_at_0.01": 0.8371498172959805,
+       "random_coverage_at_0.01": 0.0,
+       "coverage_at_0.02": 0.0030450669914738123,
+       "oracle_coverage_at_0.02": 0.8456760048721071,
+       "random_coverage_at_0.02": 0.0,
+       "auprc_pooled": 0.13007089691198276,
+       "auprc_fold": 0.13741415073678437,
+       "brier": 0.13434123020706454,
+       "brier_skill": -3.1353179173199823,
+       "ece_width": 0.1972923264311815,
+       "ece_mass": 0.19769914738124236
+      },
+      "platt": {
+       "aurc": 0.010302844649586813,
+       "risk_full_coverage": 0.03361753958587088,
+       "aurc_oracle": 0.0005735574650973321,
+       "aurc_random": 0.033617539585870874,
+       "coverage_at_0.005": 0.3468940316686967,
+       "oracle_coverage_at_0.005": 0.9711327649208282,
+       "random_coverage_at_0.005": 0.0,
+       "coverage_at_0.01": 0.6275274056029233,
+       "oracle_coverage_at_0.01": 0.9761266747868453,
+       "random_coverage_at_0.01": 0.0,
+       "coverage_at_0.02": 0.8805115712545676,
+       "oracle_coverage_at_0.02": 0.9859926918392204,
+       "random_coverage_at_0.02": 0.0,
+       "auprc_pooled": 0.12583408033236432,
+       "auprc_fold": 0.13741415073678437,
+       "brier": 0.03172296164279939,
+       "brier_skill": 0.02349761521668481,
+       "ece_width": 0.012755522131605121,
+       "ece_mass": 0.011010251649794108
+      }
+     },
+     "idoft": {
+      "raw": {
+       "aurc": 0.804872716165955,
+       "risk_full_coverage": 0.7473598700243704,
+       "aurc_oracle": 0.39988146754709397,
+       "aurc_random": 0.7473598700243704,
+       "coverage_at_0.05": 0.0,
+       "oracle_coverage_at_0.05": 0.2659084754941782,
+       "random_coverage_at_0.05": 0.0,
+       "coverage_at_0.1": 0.0,
+       "oracle_coverage_at_0.1": 0.28053073382074195,
+       "random_coverage_at_0.1": 0.0,
+       "auprc_pooled": 0.8903395329636749,
+       "auprc_fold": 0.8888930261494656,
+       "brier": 0.47838637963715136,
+       "brier_skill": -2.697836611551367,
+       "ece_width": 0.5796344435418359,
+       "ece_mass": 0.5796344435418358
+      },
+      "platt": {
+       "aurc": 0.12039479715239051,
+       "risk_full_coverage": 0.16003249390739238,
+       "aurc_oracle": 0.013570485712031972,
+       "aurc_random": 0.16003249390739244,
+       "coverage_at_0.05": 0.033577037638776064,
+       "oracle_coverage_at_0.05": 0.884105063633902,
+       "random_coverage_at_0.05": 0.0,
+       "coverage_at_0.1": 0.17005144868670458,
+       "oracle_coverage_at_0.1": 0.9331167072840509,
+       "random_coverage_at_0.1": 0.0,
+       "auprc_pooled": 0.8799567200458813,
+       "auprc_fold": 0.8888930261494656,
+       "brier": 0.13654930706288487,
+       "brier_skill": -0.055500424828341055,
+       "ece_width": 0.05880160140096035,
+       "ece_mass": 0.06371003126045556
+      }
+     }
+    },
+    "flakebench": {
+     "raw": {
+      "flaky_only_macro_f1": 0.6590630926739305,
+      "top1": 0.6963768115942028,
+      "top2": 0.8682971014492754
+     },
+     "bcts": {
+      "flaky_only_macro_f1": 0.5758994685636284,
+      "top1": 0.6123188405797102,
+      "top2": 0.8152173913043478
+     },
+     "bcts_default": {
+      "flaky_only_macro_f1": 0.5306895717292434,
+      "top1": 0.5760869565217391,
+      "top2": 0.717391304347826
+     }
+    },
+    "reproflake": {
+     "raw": {
+      "macro_f1": 0.37431569473822995,
+      "macro_f1_three_way": 0.5264919282365097,
+      "accuracy": 0.6025504782146652,
+      "per_category_auprc": {
+       "ID": 0.9099494249338843,
+       "OD": 0.28643568149437043,
+       "NIO": 0.31696925402787857,
+       "TD": 0.5041819157627137
+      },
+      "base_rate": {
+       "ID": 0.7194473963868225,
+       "OD": 0.13071200850159406,
+       "NIO": 0.11158342189160468,
+       "TD": 0.03825717321997875
+      },
+      "brier_multiclass": 0.5097544527947094,
+      "brier_skill": 0.004018107502428592,
+      "resolution": 0.09251076234192,
+      "ece_classwise": 0.11714989986370689,
+      "idoft_three_way_macro_f1": 0.3337670222916125,
+      "a2_four_way": 0.37431569473822995,
+      "a2_idodtd": 0.5264919282365097,
+      "top1": 0.6025504782146652,
+      "top2": 0.8026921714488133
+     },
+     "bcts": {
+      "macro_f1": 0.5404850694538859,
+      "macro_f1_three_way": 0.5784884630531772,
+      "accuracy": 0.7321997874601488,
+      "per_category_auprc": {
+       "ID": 0.8877450926221576,
+       "OD": 0.2575563345908767,
+       "NIO": 0.6089332078856884,
+       "TD": 0.45964859626067467
+      },
+      "base_rate": {
+       "ID": 0.7194473963868225,
+       "OD": 0.13071200850159406,
+       "NIO": 0.11158342189160468,
+       "TD": 0.03825717321997875
+      },
+      "brier_multiclass": 0.39492038807443397,
+      "brier_skill": 0.22838622920542673,
+      "resolution": 0.11148129938225945,
+      "ece_classwise": 0.0808591442152397,
+      "idoft_three_way_macro_f1": 0.5253407171215391,
+      "a2_four_way": 0.5404850694538859,
+      "a2_idodtd": 0.5784884630531772,
+      "top1": 0.732731137088204,
+      "top2": 0.8772582359192349
+     }
+    }
+   },
+   "verdicts": {
+    "a2_ranks": {
+     "raw/four_way": {
+      "jev": 4,
+      "order": [
+       "Clef-flash",
+       "Clef",
+       "Kev-4B",
+       "Jev"
+      ]
+     },
+     "raw/idodtd": {
+      "jev": 4,
+      "order": [
+       "Clef",
+       "Kev-4B",
+       "Clef-flash",
+       "Jev"
+      ]
+     },
+     "bcts/four_way": {
+      "jev": 1,
+      "order": [
+       "Jev",
+       "Clef-flash",
+       "Kev-4B",
+       "Clef"
+      ]
+     },
+     "bcts/idodtd": {
+      "jev": 2,
+      "order": [
+       "Kev-4B",
+       "Jev",
+       "Clef",
+       "Clef-flash"
+      ]
+     }
+    },
+    "s1_ranks": {
+     "raw": {
+      "jev": 2,
+      "order": [
+       "Clef",
+       "Jev",
+       "Kev-4B",
+       "Clef-flash"
+      ]
+     },
+     "bcts": {
+      "jev": 2,
+      "order": [
+       "Kev-4B",
+       "Jev",
+       "Clef",
+       "FlakyLens focal"
+      ]
+     }
+    },
+    "kev_pairs": {
+     "raw": {
+      "four_way": {
+       "diff": {
+        "point": 0.01975613393594028,
+        "lo": -0.039126873124504837,
+        "hi": 0.11523784768193794,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      },
+      "idodtd": {
+       "diff": {
+        "point": 0.02098770594173227,
+        "lo": -0.0666152395352462,
+        "hi": 0.12140683348814829,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      }
+     },
+     "bcts": {
+      "four_way": {
+       "diff": {
+        "point": -0.12297871349251355,
+        "lo": -0.16570371822060273,
+        "hi": 0.08497203576799016,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      },
+      "idodtd": {
+       "diff": {
+        "point": 0.00011794963529077052,
+        "lo": -0.044067717921609066,
+        "hi": 0.09068312282510144,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      }
+     }
+    },
+    "f6_vs_clef": {
+     "FlakeBench/raw/top1": {
+      "jev": 0.6963768115942028,
+      "clef": 0.7137681159420289
+     },
+     "FlakeBench/raw/top2": {
+      "jev": 0.8682971014492754,
+      "clef": 0.8768115942028986
+     },
+     "FlakeBench/bcts/top1": {
+      "jev": 0.6123188405797102,
+      "clef": 0.5615942028985508
+     },
+     "FlakeBench/bcts/top2": {
+      "jev": 0.8152173913043478,
+      "clef": 0.7644927536231884
+     },
+     "ReproFlake/raw/top1": {
+      "jev": 0.6025504782146652,
+      "clef": 0.594048884165781
+     },
+     "ReproFlake/raw/top2": {
+      "jev": 0.8026921714488133,
+      "clef": 0.8076514346439958
+     },
+     "ReproFlake/bcts/top1": {
+      "jev": 0.732731137088204,
+      "clef": 0.7098831030818279
+     },
+     "ReproFlake/bcts/top2": {
+      "jev": 0.8772582359192349,
+      "clef": 0.9415515409139213
+     }
+    },
+    "a18_coverage_rank": {
+     "flakebench": {
+      "risk": 0.01,
+      "jev": 0.6275274056029233,
+      "rank": 1,
+      "of": 7
+     },
+     "idoft": {
+      "risk": 0.05,
+      "jev": 0.033577037638776064,
+      "rank": 6,
+      "of": 8
+     }
+    },
+    "platt_brier_skill_positive": {
+     "flakebench": true,
+     "idoft": false
+    },
+    "a3": {
+     "fb_macro_f1": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": 0.000985266404209706,
+        "lo": -0.05795905376257353,
+        "hi": 0.08917718867451299,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.024283272307976445,
+        "lo": -0.034933373446885595,
+        "hi": 0.10987062319232972,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.16375168965425463,
+        "lo": 0.0782823750601881,
+        "hi": 0.26690711406522466,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.02329800590376674,
+        "lo": -0.05203738804328957,
+        "hi": 0.10030664608747279,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.16276642325004492,
+        "lo": 0.07245273689473924,
+        "hi": 0.24317502866563215,
+        "dropped": 0
+       },
+       "p_holm": 0.015984015984015984,
+       "verdict": "Jev ahead"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.13946841734627818,
+        "lo": 0.06678497237650757,
+        "hi": 0.21602980976287342,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Clef ahead"
+      }
+     ],
+     "fb_top1": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": -0.018115942028985588,
+        "lo": -0.11954779486484655,
+        "hi": 0.08994708994709,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.032608695652173836,
+        "lo": -0.044120672960542194,
+        "hi": 0.12190592334494779,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.14855072463768115,
+        "lo": 0.039065065681444855,
+        "hi": 0.27648144983671297,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.050724637681159424,
+        "lo": -0.042268611670020176,
+        "hi": 0.1423214285714286,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.16666666666666674,
+        "lo": 0.05171638152646041,
+        "hi": 0.2650645593125189,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "Jev ahead"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.11594202898550732,
+        "lo": 0.05585165330790443,
+        "hi": 0.20183706774876495,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "Clef ahead"
+      }
+     ],
+     "rf_idodtd": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": 0.00011794963529077052,
+        "lo": -0.044067717921609066,
+        "hi": 0.09068312282510144,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.029549947997328352,
+        "lo": -0.05661599479792866,
+        "hi": 0.09922900276355998,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.04804552534211359,
+        "lo": -0.012036916496661389,
+        "hi": 0.11716426985322796,
+        "dropped": 0
+       },
+       "p_holm": 0.6473526473526473,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.02943199836203758,
+        "lo": -0.07765159909605013,
+        "hi": 0.0970204736882096,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.04792757570682282,
+        "lo": -0.012235986671142231,
+        "hi": 0.09066284851261944,
+        "dropped": 0
+       },
+       "p_holm": 0.6473526473526473,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.01849557734478524,
+        "lo": -0.053046664538014675,
+        "hi": 0.11783310330690093,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      }
+     ],
+     "rf_four_way": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": -0.12297871349251355,
+        "lo": -0.16570371822060273,
+        "hi": 0.08497203576799016,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.014853708631501317,
+        "lo": -0.04975168120758654,
+        "hi": 0.09290980342926665,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": -0.03479627561757509,
+        "lo": -0.08486805049131027,
+        "hi": 0.120410403687096,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.13783242212401486,
+        "lo": -0.04291321971710589,
+        "hi": 0.18824763064413153,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.08818243787493846,
+        "lo": 0.016350790512162452,
+        "hi": 0.12282440282050971,
+        "dropped": 0
+       },
+       "p_holm": 0.05994005994005994,
+       "verdict": "Jev ahead before Holm only"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": -0.049649984249076407,
+        "lo": -0.10159837022970286,
+        "hi": 0.08006048550228684,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      }
+     ],
+     "fb_det_auprc": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": 0.048266607045072754,
+        "lo": 0.015172290131784595,
+        "hi": 0.09086830461594886,
+        "dropped": 0
+       },
+       "p_holm": 0.04995004995004995,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.04230448037578238,
+        "lo": 0.0029425718461124654,
+        "hi": 0.09698988754542662,
+        "dropped": 0
+       },
+       "p_holm": 0.14385614385614387,
+       "verdict": "Kev-4B ahead before Holm only"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.07908874678950169,
+        "lo": 0.040926624230789646,
+        "hi": 0.13618008492590875,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": -0.005962126669290371,
+        "lo": -0.03159863942762882,
+        "hi": 0.030291318062418086,
+        "dropped": 0
+       },
+       "p_holm": 0.8851148851148851,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.030822139744428934,
+        "lo": 0.0021726570294968287,
+        "hi": 0.07179294989005348,
+        "dropped": 0
+       },
+       "p_holm": 0.14385614385614387,
+       "verdict": "Jev ahead before Holm only"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.036784266413719305,
+        "lo": 0.0012810215705823611,
+        "hi": 0.07540462570670955,
+        "dropped": 0
+       },
+       "p_holm": 0.14385614385614387,
+       "verdict": "Clef ahead before Holm only"
+      }
+     ]
+    },
+    "a23": [
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Jev, BCTS, FlakeBench",
+      "point": 0.000985266404209706,
+      "ci90": [
+       -0.0486664675406858,
+       0.07786075951839545
+      ],
+      "sesoi": 0.12,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.024283272307976445,
+      "ci90": [
+       -0.025316423622616917,
+       0.09689807293678683
+      ],
+      "sesoi": 0.12,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "top_models",
+      "what": "Jev \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.02329800590376674,
+      "ci90": [
+       -0.040978244870933725,
+       0.09090219462517783
+      ],
+      "sesoi": 0.12,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "hosted_top1",
+      "what": "Kev-4B \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.032608695652173836,
+      "ci90": [
+       -0.0320734558942106,
+       0.10499441217673255
+      ],
+      "sesoi": 0.11,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "hosted_top1",
+      "what": "Kev-4B \u2212 Jev, BCTS, FlakeBench",
+      "point": -0.018115942028985588,
+      "ci90": [
+       -0.10170956916646577,
+       0.0820663650075414
+      ],
+      "sesoi": 0.11,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Jev, BCTS, ReproFlake",
+      "point": 0.00011794963529077052,
+      "ci90": [
+       -0.04017574668536922,
+       0.07036488002913843
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Clef, BCTS, ReproFlake",
+      "point": 0.029549947997328352,
+      "ci90": [
+       -0.0466994332644831,
+       0.09051553158105685
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Jev \u2212 Clef, BCTS, ReproFlake",
+      "point": 0.02943199836203758,
+      "ci90": [
+       -0.06531452520808037,
+       0.08672791973580703
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     }
+    ],
+    "c1": {
+     "primary": [
+      {
+       "model": "Kev-4B (binary head)",
+       "diff": {
+        "point": 0.04076976472199059,
+        "lo": 0.010669073103126106,
+        "hi": 0.0891564040233253,
+        "dropped": 0
+       },
+       "p_holm": 0.02997002997002997,
+       "verdict": "gain"
+      },
+      {
+       "model": "Kev-4B (six-way head)",
+       "diff": {
+        "point": 0.04740485355806026,
+        "lo": 0.021742620224946947,
+        "hi": 0.09955423196652936,
+        "dropped": 0
+       },
+       "p_holm": 0.02997002997002997,
+       "verdict": "gain"
+      },
+      {
+       "model": "CodeBERT CE",
+       "diff": {
+        "point": 0.03046402916225911,
+        "lo": -0.0017819196726149376,
+        "hi": 0.06979163968166882,
+        "dropped": 0
+       },
+       "p_holm": 0.06593406593406594,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Jev",
+       "diff": {
+        "point": 0.05509252744885473,
+        "lo": 0.022338070992349177,
+        "hi": 0.10447647490083203,
+        "dropped": 0
+       },
+       "p_holm": 0.02997002997002997,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef",
+       "diff": {
+        "point": 0.05880200833958224,
+        "lo": 0.024741337385205304,
+        "hi": 0.10764222416357688,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef-flash",
+       "diff": {
+        "point": 0.04378215372218605,
+        "lo": 0.01710087376700664,
+        "hi": 0.09112863507498435,
+        "dropped": 0
+       },
+       "p_holm": 0.02997002997002997,
+       "verdict": "gain"
+      }
+     ],
+     "relabelled": [
+      {
+       "model": "Kev-4B (binary head)",
+       "diff": {
+        "point": 0.02848674730878964,
+        "lo": 0.0014795705167629538,
+        "hi": 0.07298931371149202,
+        "dropped": 0
+       },
+       "p_holm": 0.0919080919080919,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Kev-4B (six-way head)",
+       "diff": {
+        "point": 0.04512528238261857,
+        "lo": 0.02124732349163945,
+        "hi": 0.091731321678714,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "gain"
+      },
+      {
+       "model": "CodeBERT CE",
+       "diff": {
+        "point": 0.01688228811498883,
+        "lo": -0.009036777308247377,
+        "hi": 0.05201734559300001,
+        "dropped": 0
+       },
+       "p_holm": 0.2137862137862138,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Jev",
+       "diff": {
+        "point": 0.04102617078911042,
+        "lo": 0.018051496188720702,
+        "hi": 0.08869726485146728,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef",
+       "diff": {
+        "point": 0.04423109079635151,
+        "lo": 0.01613412201793883,
+        "hi": 0.09115545337351996,
+        "dropped": 0
+       },
+       "p_holm": 0.015984015984015984,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef-flash",
+       "diff": {
+        "point": 0.0345642980331321,
+        "lo": 0.011395858251692634,
+        "hi": 0.08116590481023996,
+        "dropped": 0
+       },
+       "p_holm": 0.017982017982017984,
+       "verdict": "gain"
+      }
+     ]
+    }
+   }
+  },
+  "0.01": {
+   "rows": {
+    "detection": {
+     "flakebench": {
+      "raw": {
+       "aurc": 0.09529285267501653,
+       "risk_full_coverage": 0.1711327649208283,
+       "aurc_oracle": 0.015568712796440325,
+       "aurc_random": 0.17113276492082827,
+       "coverage_at_0.005": 0.0030450669914738123,
+       "oracle_coverage_at_0.005": 0.8330085261875761,
+       "random_coverage_at_0.005": 0.0,
+       "coverage_at_0.01": 0.0030450669914738123,
+       "oracle_coverage_at_0.01": 0.8371498172959805,
+       "random_coverage_at_0.01": 0.0,
+       "coverage_at_0.02": 0.0030450669914738123,
+       "oracle_coverage_at_0.02": 0.8456760048721071,
+       "random_coverage_at_0.02": 0.0,
+       "auprc_pooled": 0.13007089691198276,
+       "auprc_fold": 0.13741415073678437,
+       "brier": 0.13434123020706454,
+       "brier_skill": -3.1353179173199823,
+       "ece_width": 0.1972923264311815,
+       "ece_mass": 0.19769914738124236
+      },
+      "platt": {
+       "aurc": 0.01199145900468124,
+       "risk_full_coverage": 0.03361753958587088,
+       "aurc_oracle": 0.0005735574650973321,
+       "aurc_random": 0.033617539585870874,
+       "coverage_at_0.005": 0.2848964677222899,
+       "oracle_coverage_at_0.005": 0.9711327649208282,
+       "random_coverage_at_0.005": 0.0,
+       "coverage_at_0.01": 0.6304506699147381,
+       "oracle_coverage_at_0.01": 0.9761266747868453,
+       "random_coverage_at_0.01": 0.0,
+       "coverage_at_0.02": 0.879537149817296,
+       "oracle_coverage_at_0.02": 0.9859926918392204,
+       "random_coverage_at_0.02": 0.0,
+       "auprc_pooled": 0.1251763370446317,
+       "auprc_fold": 0.1370934124215247,
+       "brier": 0.031524372529833436,
+       "brier_skill": 0.029610623976296546,
+       "ece_width": 0.011799995943737457,
+       "ece_mass": 0.012581188713759645
+      }
+     },
+     "idoft": {
+      "raw": {
+       "aurc": 0.804872716165955,
+       "risk_full_coverage": 0.7473598700243704,
+       "aurc_oracle": 0.39988146754709397,
+       "aurc_random": 0.7473598700243704,
+       "coverage_at_0.05": 0.0,
+       "oracle_coverage_at_0.05": 0.2659084754941782,
+       "random_coverage_at_0.05": 0.0,
+       "coverage_at_0.1": 0.0,
+       "oracle_coverage_at_0.1": 0.28053073382074195,
+       "random_coverage_at_0.1": 0.0,
+       "auprc_pooled": 0.8903395329636749,
+       "auprc_fold": 0.8888930261494656,
+       "brier": 0.47838637963715136,
+       "brier_skill": -2.697836611551367,
+       "ece_width": 0.5796344435418359,
+       "ece_mass": 0.5796344435418358
+      },
+      "platt": {
+       "aurc": 0.12039479715239051,
+       "risk_full_coverage": 0.16003249390739238,
+       "aurc_oracle": 0.013570485712031972,
+       "aurc_random": 0.16003249390739244,
+       "coverage_at_0.05": 0.033577037638776064,
+       "oracle_coverage_at_0.05": 0.884105063633902,
+       "random_coverage_at_0.05": 0.0,
+       "coverage_at_0.1": 0.17005144868670458,
+       "oracle_coverage_at_0.1": 0.9331167072840509,
+       "random_coverage_at_0.1": 0.0,
+       "auprc_pooled": 0.8799567200458813,
+       "auprc_fold": 0.8888930261494656,
+       "brier": 0.13654930706288487,
+       "brier_skill": -0.055500424828341055,
+       "ece_width": 0.05880160140096035,
+       "ece_mass": 0.06371003126045556
+      }
+     }
+    },
+    "flakebench": {
+     "raw": {
+      "flaky_only_macro_f1": 0.6590630926739305,
+      "top1": 0.6963768115942028,
+      "top2": 0.8682971014492754
+     },
+     "bcts": {
+      "flaky_only_macro_f1": 0.512740266984588,
+      "top1": 0.5362318840579711,
+      "top2": 0.7971014492753623
+     },
+     "bcts_default": {
+      "flaky_only_macro_f1": 0.5227660691113435,
+      "top1": 0.5688405797101449,
+      "top2": 0.6956521739130435
+     }
+    },
+    "reproflake": {
+     "raw": {
+      "macro_f1": 0.37431569473822995,
+      "macro_f1_three_way": 0.5264919282365097,
+      "accuracy": 0.6025504782146652,
+      "per_category_auprc": {
+       "ID": 0.90991905827961,
+       "OD": 0.2864329357727058,
+       "NIO": 0.31760143363892146,
+       "TD": 0.50415716867792
+      },
+      "base_rate": {
+       "ID": 0.7194473963868225,
+       "OD": 0.13071200850159406,
+       "NIO": 0.11158342189160468,
+       "TD": 0.03825717321997875
+      },
+      "brier_multiclass": 0.5094882772265672,
+      "brier_skill": 0.004538173672800405,
+      "resolution": 0.0933094816692688,
+      "ece_classwise": 0.11831189675536719,
+      "idoft_three_way_macro_f1": 0.334593333575641,
+      "a2_four_way": 0.37431569473822995,
+      "a2_idodtd": 0.5264919282365097,
+      "top1": 0.6025504782146652,
+      "top2": 0.8034006376195537
+     },
+     "bcts": {
+      "macro_f1": 0.5198244208876508,
+      "macro_f1_three_way": 0.5578148816188895,
+      "accuracy": 0.7173219978746015,
+      "per_category_auprc": {
+       "ID": 0.8835350501683453,
+       "OD": 0.2611415862901595,
+       "NIO": 0.6039030886941772,
+       "TD": 0.46456117452978585
+      },
+      "base_rate": {
+       "ID": 0.7194473963868225,
+       "OD": 0.13071200850159406,
+       "NIO": 0.11158342189160468,
+       "TD": 0.03825717321997875
+      },
+      "brier_multiclass": 0.39894605085826523,
+      "brier_skill": 0.2205207025464334,
+      "resolution": 0.11481734386022727,
+      "ece_classwise": 0.08237184037224528,
+      "idoft_three_way_macro_f1": 0.511706316938875,
+      "a2_four_way": 0.5198244208876508,
+      "a2_idodtd": 0.5578148816188895,
+      "top1": 0.7173219978746015,
+      "top2": 0.8724760892667375
+     }
+    }
+   },
+   "verdicts": {
+    "a2_ranks": {
+     "raw/four_way": {
+      "jev": 4,
+      "order": [
+       "Clef-flash",
+       "Clef",
+       "Kev-4B",
+       "Jev"
+      ]
+     },
+     "raw/idodtd": {
+      "jev": 4,
+      "order": [
+       "Clef",
+       "Kev-4B",
+       "Clef-flash",
+       "Jev"
+      ]
+     },
+     "bcts/four_way": {
+      "jev": 1,
+      "order": [
+       "Jev",
+       "Clef-flash",
+       "Kev-4B",
+       "Clef"
+      ]
+     },
+     "bcts/idodtd": {
+      "jev": 2,
+      "order": [
+       "Kev-4B",
+       "Jev",
+       "Clef",
+       "Clef-flash"
+      ]
+     }
+    },
+    "s1_ranks": {
+     "raw": {
+      "jev": 2,
+      "order": [
+       "Clef",
+       "Jev",
+       "Kev-4B",
+       "Clef-flash"
+      ]
+     },
+     "bcts": {
+      "jev": 3,
+      "order": [
+       "Kev-4B",
+       "Clef",
+       "Jev",
+       "FlakyLens focal"
+      ]
+     }
+    },
+    "kev_pairs": {
+     "raw": {
+      "four_way": {
+       "diff": {
+        "point": 0.01975613393594028,
+        "lo": -0.039126873124504837,
+        "hi": 0.11523784768193794,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      },
+      "idodtd": {
+       "diff": {
+        "point": 0.02098770594173227,
+        "lo": -0.0666152395352462,
+        "hi": 0.12140683348814829,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      }
+     },
+     "bcts": {
+      "four_way": {
+       "diff": {
+        "point": -0.10231806492627848,
+        "lo": -0.14219916657196993,
+        "hi": 0.09954131339889215,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      },
+      "idodtd": {
+       "diff": {
+        "point": 0.02079153106957854,
+        "lo": -0.027736837022766046,
+        "hi": 0.10644706556484063,
+        "dropped": 0
+       },
+       "k_ahead": 0,
+       "k_behind": 0
+      }
+     }
+    },
+    "f6_vs_clef": {
+     "FlakeBench/raw/top1": {
+      "jev": 0.6963768115942028,
+      "clef": 0.7137681159420289
+     },
+     "FlakeBench/raw/top2": {
+      "jev": 0.8682971014492754,
+      "clef": 0.8768115942028986
+     },
+     "FlakeBench/bcts/top1": {
+      "jev": 0.5362318840579711,
+      "clef": 0.5615942028985508
+     },
+     "FlakeBench/bcts/top2": {
+      "jev": 0.7971014492753623,
+      "clef": 0.7644927536231884
+     },
+     "ReproFlake/raw/top1": {
+      "jev": 0.6025504782146652,
+      "clef": 0.594048884165781
+     },
+     "ReproFlake/raw/top2": {
+      "jev": 0.8034006376195537,
+      "clef": 0.8076514346439958
+     },
+     "ReproFlake/bcts/top1": {
+      "jev": 0.7173219978746015,
+      "clef": 0.7098831030818279
+     },
+     "ReproFlake/bcts/top2": {
+      "jev": 0.8724760892667375,
+      "clef": 0.9415515409139213
+     }
+    },
+    "a18_coverage_rank": {
+     "flakebench": {
+      "risk": 0.01,
+      "jev": 0.6304506699147381,
+      "rank": 1,
+      "of": 7
+     },
+     "idoft": {
+      "risk": 0.05,
+      "jev": 0.033577037638776064,
+      "rank": 6,
+      "of": 8
+     }
+    },
+    "platt_brier_skill_positive": {
+     "flakebench": true,
+     "idoft": false
+    },
+    "a3": {
+     "fb_macro_f1": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": 0.06414446798325013,
+        "lo": -0.013232834930286966,
+        "hi": 0.17183012074180207,
+        "dropped": 0
+       },
+       "p_holm": 0.3056943056943057,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.024283272307976445,
+        "lo": -0.034933373446885595,
+        "hi": 0.10987062319232972,
+        "dropped": 0
+       },
+       "p_holm": 0.7072927072927073,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.16375168965425463,
+        "lo": 0.0782823750601881,
+        "hi": 0.26690711406522466,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": -0.039861195675273686,
+        "lo": -0.13104022866292211,
+        "hi": 0.047790469734414996,
+        "dropped": 0
+       },
+       "p_holm": 0.7072927072927073,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.0996072216710045,
+        "lo": 0.01083145463196023,
+        "hi": 0.17515105953861987,
+        "dropped": 0
+       },
+       "p_holm": 0.11988011988011989,
+       "verdict": "Jev ahead before Holm only"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.13946841734627818,
+        "lo": 0.06678497237650757,
+        "hi": 0.21602980976287342,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Clef ahead"
+      }
+     ],
+     "fb_top1": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": 0.05797101449275355,
+        "lo": -0.06962625382147096,
+        "hi": 0.21173476505139505,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.032608695652173836,
+        "lo": -0.044120672960542194,
+        "hi": 0.12190592334494779,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.14855072463768115,
+        "lo": 0.039065065681444855,
+        "hi": 0.27648144983671297,
+        "dropped": 0
+       },
+       "p_holm": 0.02997002997002997,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": -0.025362318840579712,
+        "lo": -0.15024710625568988,
+        "hi": 0.08511880122526694,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.0905797101449276,
+        "lo": -0.010598696972252665,
+        "hi": 0.18655815329979286,
+        "dropped": 0
+       },
+       "p_holm": 0.3996003996003996,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.11594202898550732,
+        "lo": 0.05585165330790443,
+        "hi": 0.20183706774876495,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "Clef ahead"
+      }
+     ],
+     "rf_idodtd": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": 0.02079153106957854,
+        "lo": -0.027736837022766046,
+        "hi": 0.10644706556484063,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.029549947997328352,
+        "lo": -0.05661599479792866,
+        "hi": 0.09922900276355998,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.04804552534211359,
+        "lo": -0.012036916496661389,
+        "hi": 0.11716426985322796,
+        "dropped": 0
+       },
+       "p_holm": 0.6473526473526473,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.008758416927749813,
+        "lo": -0.10136492804338451,
+        "hi": 0.08504375950655399,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.027253994272535054,
+        "lo": -0.02803288653089772,
+        "hi": 0.07110488104264233,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.01849557734478524,
+        "lo": -0.053046664538014675,
+        "hi": 0.11783310330690093,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      }
+     ],
+     "rf_four_way": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": -0.10231806492627848,
+        "lo": -0.14219916657196993,
+        "hi": 0.09954131339889215,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.014853708631501317,
+        "lo": -0.04975168120758654,
+        "hi": 0.09290980342926665,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": -0.03479627561757509,
+        "lo": -0.08486805049131027,
+        "hi": 0.120410403687096,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.1171717735577798,
+        "lo": -0.059770477964232065,
+        "hi": 0.17281678189570263,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.0675217893087034,
+        "lo": 0.0017193452130279858,
+        "hi": 0.1027865775384854,
+        "dropped": 0
+       },
+       "p_holm": 0.23976023976023975,
+       "verdict": "Jev ahead before Holm only"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": -0.049649984249076407,
+        "lo": -0.10159837022970286,
+        "hi": 0.08006048550228684,
+        "dropped": 0
+       },
+       "p_holm": 1.0,
+       "verdict": "no difference shown"
+      }
+     ],
+     "fb_det_auprc": [
+      {
+       "pair": "Kev-4B \u2212 Jev",
+       "diff": {
+        "point": 0.04080095468361322,
+        "lo": 0.007297592722289924,
+        "hi": 0.08396828766857778,
+        "dropped": 0
+       },
+       "p_holm": 0.11988011988011987,
+       "verdict": "Kev-4B ahead before Holm only"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef",
+       "diff": {
+        "point": 0.04230448037578238,
+        "lo": 0.0029425718461124654,
+        "hi": 0.09698988754542662,
+        "dropped": 0
+       },
+       "p_holm": 0.11988011988011987,
+       "verdict": "Kev-4B ahead before Holm only"
+      },
+      {
+       "pair": "Kev-4B \u2212 Clef-flash",
+       "diff": {
+        "point": 0.07908874678950169,
+        "lo": 0.040926624230789646,
+        "hi": 0.13618008492590875,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "Kev-4B ahead"
+      },
+      {
+       "pair": "Jev \u2212 Clef",
+       "diff": {
+        "point": 0.0015035256921691609,
+        "lo": -0.02660256035607386,
+        "hi": 0.041260970993256825,
+        "dropped": 0
+       },
+       "p_holm": 0.7752247752247752,
+       "verdict": "no difference shown"
+      },
+      {
+       "pair": "Jev \u2212 Clef-flash",
+       "diff": {
+        "point": 0.038287792105888466,
+        "lo": 0.007717720304945733,
+        "hi": 0.08030072407830068,
+        "dropped": 0
+       },
+       "p_holm": 0.11988011988011987,
+       "verdict": "Jev ahead before Holm only"
+      },
+      {
+       "pair": "Clef \u2212 Clef-flash",
+       "diff": {
+        "point": 0.036784266413719305,
+        "lo": 0.0012810215705823611,
+        "hi": 0.07540462570670955,
+        "dropped": 0
+       },
+       "p_holm": 0.11988011988011987,
+       "verdict": "Clef ahead before Holm only"
+      }
+     ]
+    },
+    "a23": [
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Jev, BCTS, FlakeBench",
+      "point": 0.06414446798325013,
+      "ci90": [
+       7.68978478314704e-05,
+       0.15807493604611383
+      ],
+      "sesoi": 0.12,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.024283272307976445,
+      "ci90": [
+       -0.025316423622616917,
+       0.09689807293678683
+      ],
+      "sesoi": 0.12,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "top_models",
+      "what": "Jev \u2212 Clef, BCTS, FlakeBench",
+      "point": -0.039861195675273686,
+      "ci90": [
+       -0.11491786203950906,
+       0.03775658681523524
+      ],
+      "sesoi": 0.12,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "hosted_top1",
+      "what": "Kev-4B \u2212 Clef, BCTS, FlakeBench",
+      "point": 0.032608695652173836,
+      "ci90": [
+       -0.0320734558942106,
+       0.10499441217673255
+      ],
+      "sesoi": 0.11,
+      "verdict": "equivalent"
+     },
+     {
+      "id": "hosted_top1",
+      "what": "Kev-4B \u2212 Jev, BCTS, FlakeBench",
+      "point": 0.05797101449275355,
+      "ci90": [
+       -0.05047779894913107,
+       0.19635672439045396
+      ],
+      "sesoi": 0.11,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Jev, BCTS, ReproFlake",
+      "point": 0.02079153106957854,
+      "ci90": [
+       -0.022328541810880023,
+       0.09013026492615013
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Kev-4B \u2212 Clef, BCTS, ReproFlake",
+      "point": 0.029549947997328352,
+      "ci90": [
+       -0.0466994332644831,
+       0.09051553158105685
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     },
+     {
+      "id": "top_models",
+      "what": "Jev \u2212 Clef, BCTS, ReproFlake",
+      "point": 0.008758416927749813,
+      "ci90": [
+       -0.08952840772028861,
+       0.07561348836809755
+      ],
+      "sesoi": 0.05,
+      "verdict": "inconclusive"
+     }
+    ],
+    "c1": {
+     "primary": [
+      {
+       "model": "Kev-4B (binary head)",
+       "diff": {
+        "point": 0.04076976472199059,
+        "lo": 0.010669073103126106,
+        "hi": 0.0891564040233253,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "gain"
+      },
+      {
+       "model": "Kev-4B (six-way head)",
+       "diff": {
+        "point": 0.04740485355806026,
+        "lo": 0.021742620224946947,
+        "hi": 0.09955423196652936,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "gain"
+      },
+      {
+       "model": "CodeBERT CE",
+       "diff": {
+        "point": 0.03046402916225911,
+        "lo": -0.0017819196726149376,
+        "hi": 0.06979163968166882,
+        "dropped": 0
+       },
+       "p_holm": 0.06593406593406594,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Jev",
+       "diff": {
+        "point": 0.05513238652505714,
+        "lo": 0.023165570877590802,
+        "hi": 0.10502134628074936,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef",
+       "diff": {
+        "point": 0.05880200833958224,
+        "lo": 0.024741337385205304,
+        "hi": 0.10764222416357688,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef-flash",
+       "diff": {
+        "point": 0.04378215372218605,
+        "lo": 0.01710087376700664,
+        "hi": 0.09112863507498435,
+        "dropped": 0
+       },
+       "p_holm": 0.023976023976023976,
+       "verdict": "gain"
+      }
+     ],
+     "relabelled": [
+      {
+       "model": "Kev-4B (binary head)",
+       "diff": {
+        "point": 0.02848674730878964,
+        "lo": 0.0014795705167629538,
+        "hi": 0.07298931371149202,
+        "dropped": 0
+       },
+       "p_holm": 0.0919080919080919,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Kev-4B (six-way head)",
+       "diff": {
+        "point": 0.04512528238261857,
+        "lo": 0.02124732349163945,
+        "hi": 0.091731321678714,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "gain"
+      },
+      {
+       "model": "CodeBERT CE",
+       "diff": {
+        "point": 0.01688228811498883,
+        "lo": -0.009036777308247377,
+        "hi": 0.05201734559300001,
+        "dropped": 0
+       },
+       "p_holm": 0.2137862137862138,
+       "verdict": "level, inconclusive"
+      },
+      {
+       "model": "Jev",
+       "diff": {
+        "point": 0.04721439281641293,
+        "lo": 0.019138305481932263,
+        "hi": 0.09115542089432534,
+        "dropped": 0
+       },
+       "p_holm": 0.011988011988011988,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef",
+       "diff": {
+        "point": 0.04423109079635151,
+        "lo": 0.01613412201793883,
+        "hi": 0.09115545337351996,
+        "dropped": 0
+       },
+       "p_holm": 0.015984015984015984,
+       "verdict": "gain"
+      },
+      {
+       "model": "Clef-flash",
+       "diff": {
+        "point": 0.0345642980331321,
+        "lo": 0.011395858251692634,
+        "hi": 0.08116590481023996,
+        "dropped": 0
+       },
+       "p_holm": 0.017982017982017984,
+       "verdict": "gain"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "c1": {
+  "1e-06": {
+   "primary": [
+    {
+     "model": "Kev-4B (binary head)",
+     "diff": {
+      "point": 0.04076976472199059,
+      "lo": 0.010669073103126106,
+      "hi": 0.0891564040233253,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04076976472199059,
+      "lo": 0.016344245543250827,
+      "hi": 0.08091397801069104,
+      "dropped": 0
+     },
+     "p": 0.007992007992007992,
+     "p_holm": 0.03196803196803197,
+     "verdict": "gain",
+     "combined": 0.16676816217771687,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.050436267928720024,
+       "lo": 0.015161748191693018,
+       "hi": 0.09954095002739305
+      },
+      {
+       "seed": "43",
+       "point": 0.03200984705336116,
+       "lo": 0.00641310010500623,
+       "hi": 0.07943678979620607
+      },
+      {
+       "seed": "44",
+       "point": 0.039863179183890596,
+       "lo": 0.009856532046076165,
+       "hi": 0.088049450735838
+      }
+     ]
+    },
+    {
+     "model": "Kev-4B (six-way head)",
+     "diff": {
+      "point": 0.04740485355806026,
+      "lo": 0.021742620224946947,
+      "hi": 0.09955423196652936,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04740485355806026,
+      "lo": 0.025939139548850083,
+      "hi": 0.09026533040425137,
+      "dropped": 0
+     },
+     "p": 0.007992007992007992,
+     "p_holm": 0.03196803196803197,
+     "verdict": "gain",
+     "combined": 0.17340325101378654,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.045163932557488906,
+       "lo": 0.01881775515257385,
+       "hi": 0.09073957407444357
+      },
+      {
+       "seed": "43",
+       "point": 0.049271165353874824,
+       "lo": 0.02015214187229919,
+       "hi": 0.10104910486176406
+      },
+      {
+       "seed": "44",
+       "point": 0.047779462762817054,
+       "lo": 0.019766213741926077,
+       "hi": 0.11116178104985514
+      }
+     ]
+    },
+    {
+     "model": "CodeBERT CE",
+     "diff": {
+      "point": 0.03046402916225911,
+      "lo": -0.0017819196726149376,
+      "hi": 0.06979163968166882,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.03046402916225911,
+      "lo": 0.00244381424002187,
+      "hi": 0.06393018068737667,
+      "dropped": 0
+     },
+     "p": 0.06593406593406594,
+     "p_holm": 0.07192807192807193,
+     "verdict": "level, inconclusive",
+     "combined": 0.1564624266179854,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 1,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.028498700006487077,
+       "lo": -0.0014546430515257134,
+       "hi": 0.045747712735200945
+      },
+      {
+       "seed": "43",
+       "point": 0.037029522479020055,
+       "lo": 0.0006690806569685614,
+       "hi": 0.0889488311909146
+      },
+      {
+       "seed": "44",
+       "point": 0.025863865001270192,
+       "lo": -0.010283075723606512,
+       "hi": 0.08660204566907503
+      }
+     ]
+    },
+    {
+     "model": "Jev",
+     "diff": {
+      "point": 0.027870134111036532,
+      "lo": 0.00622610908978443,
+      "hi": 0.07607035476369345,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.027870134111036532,
+      "lo": 0.01404778119711143,
+      "hi": 0.0692710660449958,
+      "dropped": 0
+     },
+     "p": 0.03596403596403597,
+     "p_holm": 0.07192807192807193,
+     "verdict": "level, inconclusive",
+     "combined": 0.1538685315667628,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef",
+     "diff": {
+      "point": 0.05880200833958224,
+      "lo": 0.024741337385205304,
+      "hi": 0.10764222416357688,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.05880200833958224,
+      "lo": 0.029983558224050022,
+      "hi": 0.09948938346202436,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.023976023976023976,
+     "verdict": "gain",
+     "combined": 0.18480040579530851,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef-flash",
+     "diff": {
+      "point": 0.04378215372218605,
+      "lo": 0.01710087376700664,
+      "hi": 0.09112863507498435,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04378215372218605,
+      "lo": 0.020504401521887382,
+      "hi": 0.0817216995249515,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "p_holm": 0.02997002997002997,
+     "verdict": "gain",
+     "combined": 0.16978055117791233,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    }
+   ],
+   "relabelled": [
+    {
+     "model": "Kev-4B (binary head)",
+     "diff": {
+      "point": 0.02848674730878964,
+      "lo": 0.0014795705167629538,
+      "hi": 0.07298931371149202,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.02848674730878964,
+      "lo": 0.00671167372850097,
+      "hi": 0.06511543675577071,
+      "dropped": 0
+     },
+     "p": 0.04595404595404595,
+     "p_holm": 0.0919080919080919,
+     "verdict": "level, inconclusive",
+     "combined": 0.16605377508773161,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 2,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.03643076078944166,
+       "lo": 0.006878894418280314,
+       "hi": 0.08181023134278376
+      },
+      {
+       "seed": "43",
+       "point": 0.02313163967340351,
+       "lo": -0.0029252424293513255,
+       "hi": 0.06675246106976146
+      },
+      {
+       "seed": "44",
+       "point": 0.025897841463523752,
+       "lo": 0.0009377754011734723,
+       "hi": 0.07275726096269342
+      }
+     ]
+    },
+    {
+     "model": "Kev-4B (six-way head)",
+     "diff": {
+      "point": 0.04512528238261857,
+      "lo": 0.02124732349163945,
+      "hi": 0.091731321678714,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04512528238261857,
+      "lo": 0.024200088042137195,
+      "hi": 0.0857212879413693,
+      "dropped": 0
+     },
+     "p": 0.001998001998001998,
+     "p_holm": 0.011988011988011988,
+     "verdict": "gain",
+     "combined": 0.18269231016156054,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.039971112977971346,
+       "lo": 0.015689138308368877,
+       "hi": 0.08859440984101456
+      },
+      {
+       "seed": "43",
+       "point": 0.049595928622281404,
+       "lo": 0.02194272256674616,
+       "hi": 0.09400026479448266
+      },
+      {
+       "seed": "44",
+       "point": 0.04580880554760297,
+       "lo": 0.021047552047536396,
+       "hi": 0.10230151863251646
+      }
+     ]
+    },
+    {
+     "model": "CodeBERT CE",
+     "diff": {
+      "point": 0.01688228811498883,
+      "lo": -0.009036777308247377,
+      "hi": 0.05201734559300001,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.01688228811498883,
+      "lo": -0.004889401579397613,
+      "hi": 0.04333159701667363,
+      "dropped": 0
+     },
+     "p": 0.2137862137862138,
+     "p_holm": 0.2137862137862138,
+     "verdict": "level, inconclusive",
+     "combined": 0.15444931589393082,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.014944895801904279,
+       "lo": -0.0056452451591946454,
+       "hi": 0.0329730192111501
+      },
+      {
+       "seed": "43",
+       "point": 0.020195523378541524,
+       "lo": -0.009430551010246152,
+       "hi": 0.05904488828126923
+      },
+      {
+       "seed": "44",
+       "point": 0.015506445164520682,
+       "lo": -0.01686376336176208,
+       "hi": 0.06449760146074066
+      }
+     ]
+    },
+    {
+     "model": "Jev",
+     "diff": {
+      "point": 0.021391672412882923,
+      "lo": 0.005073011227348326,
+      "hi": 0.06348698767045033,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.021391672412882923,
+      "lo": 0.009537977258773728,
+      "hi": 0.05756901026763887,
+      "dropped": 0
+     },
+     "p": 0.01998001998001998,
+     "p_holm": 0.05994005994005994,
+     "verdict": "level, inconclusive",
+     "combined": 0.1589587001918249,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef",
+     "diff": {
+      "point": 0.04423109079635151,
+      "lo": 0.01613412201793883,
+      "hi": 0.09115545337351996,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04423109079635151,
+      "lo": 0.019923658399676813,
+      "hi": 0.08281456412986096,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.01998001998001998,
+     "verdict": "gain",
+     "combined": 0.1817981185752935,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef-flash",
+     "diff": {
+      "point": 0.0345642980331321,
+      "lo": 0.011395858251692634,
+      "hi": 0.08116590481023996,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.0345642980331321,
+      "lo": 0.01580595486773101,
+      "hi": 0.07220314485396856,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "p_holm": 0.023976023976023976,
+     "verdict": "gain",
+     "combined": 0.17213132581207408,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    }
+   ]
+  },
+  "0.001": {
+   "primary": [
+    {
+     "model": "Kev-4B (binary head)",
+     "diff": {
+      "point": 0.04076976472199059,
+      "lo": 0.010669073103126106,
+      "hi": 0.0891564040233253,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04076976472199059,
+      "lo": 0.016344245543250827,
+      "hi": 0.08091397801069104,
+      "dropped": 0
+     },
+     "p": 0.007992007992007992,
+     "p_holm": 0.02997002997002997,
+     "verdict": "gain",
+     "combined": 0.16676816217771687,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.050436267928720024,
+       "lo": 0.015161748191693018,
+       "hi": 0.09954095002739305
+      },
+      {
+       "seed": "43",
+       "point": 0.03200984705336116,
+       "lo": 0.00641310010500623,
+       "hi": 0.07943678979620607
+      },
+      {
+       "seed": "44",
+       "point": 0.039863179183890596,
+       "lo": 0.009856532046076165,
+       "hi": 0.088049450735838
+      }
+     ]
+    },
+    {
+     "model": "Kev-4B (six-way head)",
+     "diff": {
+      "point": 0.04740485355806026,
+      "lo": 0.021742620224946947,
+      "hi": 0.09955423196652936,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04740485355806026,
+      "lo": 0.025939139548850083,
+      "hi": 0.09026533040425137,
+      "dropped": 0
+     },
+     "p": 0.007992007992007992,
+     "p_holm": 0.02997002997002997,
+     "verdict": "gain",
+     "combined": 0.17340325101378654,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.045163932557488906,
+       "lo": 0.01881775515257385,
+       "hi": 0.09073957407444357
+      },
+      {
+       "seed": "43",
+       "point": 0.049271165353874824,
+       "lo": 0.02015214187229919,
+       "hi": 0.10104910486176406
+      },
+      {
+       "seed": "44",
+       "point": 0.047779462762817054,
+       "lo": 0.019766213741926077,
+       "hi": 0.11116178104985514
+      }
+     ]
+    },
+    {
+     "model": "CodeBERT CE",
+     "diff": {
+      "point": 0.03046402916225911,
+      "lo": -0.0017819196726149376,
+      "hi": 0.06979163968166882,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.03046402916225911,
+      "lo": 0.00244381424002187,
+      "hi": 0.06393018068737667,
+      "dropped": 0
+     },
+     "p": 0.06593406593406594,
+     "p_holm": 0.06593406593406594,
+     "verdict": "level, inconclusive",
+     "combined": 0.1564624266179854,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 1,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.028498700006487077,
+       "lo": -0.0014546430515257134,
+       "hi": 0.045747712735200945
+      },
+      {
+       "seed": "43",
+       "point": 0.037029522479020055,
+       "lo": 0.0006690806569685614,
+       "hi": 0.0889488311909146
+      },
+      {
+       "seed": "44",
+       "point": 0.025863865001270192,
+       "lo": -0.010283075723606512,
+       "hi": 0.08660204566907503
+      }
+     ]
+    },
+    {
+     "model": "Jev",
+     "diff": {
+      "point": 0.05038985600972784,
+      "lo": 0.02124415321617897,
+      "hi": 0.09834744453921837,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.05038985600972784,
+      "lo": 0.025591289443647008,
+      "hi": 0.09205201864816123,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "p_holm": 0.02997002997002997,
+     "verdict": "gain",
+     "combined": 0.17638825346545411,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef",
+     "diff": {
+      "point": 0.05880200833958224,
+      "lo": 0.024741337385205304,
+      "hi": 0.10764222416357688,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.05880200833958224,
+      "lo": 0.029983558224050022,
+      "hi": 0.09948938346202436,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.023976023976023976,
+     "verdict": "gain",
+     "combined": 0.18480040579530851,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef-flash",
+     "diff": {
+      "point": 0.04378215372218605,
+      "lo": 0.01710087376700664,
+      "hi": 0.09112863507498435,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04378215372218605,
+      "lo": 0.020504401521887382,
+      "hi": 0.0817216995249515,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "p_holm": 0.02997002997002997,
+     "verdict": "gain",
+     "combined": 0.16978055117791233,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    }
+   ],
+   "relabelled": [
+    {
+     "model": "Kev-4B (binary head)",
+     "diff": {
+      "point": 0.02848674730878964,
+      "lo": 0.0014795705167629538,
+      "hi": 0.07298931371149202,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.02848674730878964,
+      "lo": 0.00671167372850097,
+      "hi": 0.06511543675577071,
+      "dropped": 0
+     },
+     "p": 0.04595404595404595,
+     "p_holm": 0.0919080919080919,
+     "verdict": "level, inconclusive",
+     "combined": 0.16605377508773161,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 2,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.03643076078944166,
+       "lo": 0.006878894418280314,
+       "hi": 0.08181023134278376
+      },
+      {
+       "seed": "43",
+       "point": 0.02313163967340351,
+       "lo": -0.0029252424293513255,
+       "hi": 0.06675246106976146
+      },
+      {
+       "seed": "44",
+       "point": 0.025897841463523752,
+       "lo": 0.0009377754011734723,
+       "hi": 0.07275726096269342
+      }
+     ]
+    },
+    {
+     "model": "Kev-4B (six-way head)",
+     "diff": {
+      "point": 0.04512528238261857,
+      "lo": 0.02124732349163945,
+      "hi": 0.091731321678714,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04512528238261857,
+      "lo": 0.024200088042137195,
+      "hi": 0.0857212879413693,
+      "dropped": 0
+     },
+     "p": 0.001998001998001998,
+     "p_holm": 0.011988011988011988,
+     "verdict": "gain",
+     "combined": 0.18269231016156054,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.039971112977971346,
+       "lo": 0.015689138308368877,
+       "hi": 0.08859440984101456
+      },
+      {
+       "seed": "43",
+       "point": 0.049595928622281404,
+       "lo": 0.02194272256674616,
+       "hi": 0.09400026479448266
+      },
+      {
+       "seed": "44",
+       "point": 0.04580880554760297,
+       "lo": 0.021047552047536396,
+       "hi": 0.10230151863251646
+      }
+     ]
+    },
+    {
+     "model": "CodeBERT CE",
+     "diff": {
+      "point": 0.01688228811498883,
+      "lo": -0.009036777308247377,
+      "hi": 0.05201734559300001,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.01688228811498883,
+      "lo": -0.004889401579397613,
+      "hi": 0.04333159701667363,
+      "dropped": 0
+     },
+     "p": 0.2137862137862138,
+     "p_holm": 0.2137862137862138,
+     "verdict": "level, inconclusive",
+     "combined": 0.15444931589393082,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.014944895801904279,
+       "lo": -0.0056452451591946454,
+       "hi": 0.0329730192111501
+      },
+      {
+       "seed": "43",
+       "point": 0.020195523378541524,
+       "lo": -0.009430551010246152,
+       "hi": 0.05904488828126923
+      },
+      {
+       "seed": "44",
+       "point": 0.015506445164520682,
+       "lo": -0.01686376336176208,
+       "hi": 0.06449760146074066
+      }
+     ]
+    },
+    {
+     "model": "Jev",
+     "diff": {
+      "point": 0.03935014050527061,
+      "lo": 0.015425046969258099,
+      "hi": 0.08407650780045542,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.03935014050527061,
+      "lo": 0.020141264403143632,
+      "hi": 0.07597784621463197,
+      "dropped": 0
+     },
+     "p": 0.001998001998001998,
+     "p_holm": 0.011988011988011988,
+     "verdict": "gain",
+     "combined": 0.17691716828421258,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef",
+     "diff": {
+      "point": 0.04423109079635151,
+      "lo": 0.01613412201793883,
+      "hi": 0.09115545337351996,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04423109079635151,
+      "lo": 0.019923658399676813,
+      "hi": 0.08281456412986096,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.015984015984015984,
+     "verdict": "gain",
+     "combined": 0.1817981185752935,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef-flash",
+     "diff": {
+      "point": 0.0345642980331321,
+      "lo": 0.011395858251692634,
+      "hi": 0.08116590481023996,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.0345642980331321,
+      "lo": 0.01580595486773101,
+      "hi": 0.07220314485396856,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "p_holm": 0.017982017982017984,
+     "verdict": "gain",
+     "combined": 0.17213132581207408,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    }
+   ]
+  },
+  "0.005": {
+   "primary": [
+    {
+     "model": "Kev-4B (binary head)",
+     "diff": {
+      "point": 0.04076976472199059,
+      "lo": 0.010669073103126106,
+      "hi": 0.0891564040233253,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04076976472199059,
+      "lo": 0.016344245543250827,
+      "hi": 0.08091397801069104,
+      "dropped": 0
+     },
+     "p": 0.007992007992007992,
+     "p_holm": 0.02997002997002997,
+     "verdict": "gain",
+     "combined": 0.16676816217771687,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.050436267928720024,
+       "lo": 0.015161748191693018,
+       "hi": 0.09954095002739305
+      },
+      {
+       "seed": "43",
+       "point": 0.03200984705336116,
+       "lo": 0.00641310010500623,
+       "hi": 0.07943678979620607
+      },
+      {
+       "seed": "44",
+       "point": 0.039863179183890596,
+       "lo": 0.009856532046076165,
+       "hi": 0.088049450735838
+      }
+     ]
+    },
+    {
+     "model": "Kev-4B (six-way head)",
+     "diff": {
+      "point": 0.04740485355806026,
+      "lo": 0.021742620224946947,
+      "hi": 0.09955423196652936,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04740485355806026,
+      "lo": 0.025939139548850083,
+      "hi": 0.09026533040425137,
+      "dropped": 0
+     },
+     "p": 0.007992007992007992,
+     "p_holm": 0.02997002997002997,
+     "verdict": "gain",
+     "combined": 0.17340325101378654,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.045163932557488906,
+       "lo": 0.01881775515257385,
+       "hi": 0.09073957407444357
+      },
+      {
+       "seed": "43",
+       "point": 0.049271165353874824,
+       "lo": 0.02015214187229919,
+       "hi": 0.10104910486176406
+      },
+      {
+       "seed": "44",
+       "point": 0.047779462762817054,
+       "lo": 0.019766213741926077,
+       "hi": 0.11116178104985514
+      }
+     ]
+    },
+    {
+     "model": "CodeBERT CE",
+     "diff": {
+      "point": 0.03046402916225911,
+      "lo": -0.0017819196726149376,
+      "hi": 0.06979163968166882,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.03046402916225911,
+      "lo": 0.00244381424002187,
+      "hi": 0.06393018068737667,
+      "dropped": 0
+     },
+     "p": 0.06593406593406594,
+     "p_holm": 0.06593406593406594,
+     "verdict": "level, inconclusive",
+     "combined": 0.1564624266179854,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 1,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.028498700006487077,
+       "lo": -0.0014546430515257134,
+       "hi": 0.045747712735200945
+      },
+      {
+       "seed": "43",
+       "point": 0.037029522479020055,
+       "lo": 0.0006690806569685614,
+       "hi": 0.0889488311909146
+      },
+      {
+       "seed": "44",
+       "point": 0.025863865001270192,
+       "lo": -0.010283075723606512,
+       "hi": 0.08660204566907503
+      }
+     ]
+    },
+    {
+     "model": "Jev",
+     "diff": {
+      "point": 0.05509252744885473,
+      "lo": 0.022338070992349177,
+      "hi": 0.10447647490083203,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.05509252744885473,
+      "lo": 0.02689654177877115,
+      "hi": 0.09541145613548602,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "p_holm": 0.02997002997002997,
+     "verdict": "gain",
+     "combined": 0.181090924904581,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef",
+     "diff": {
+      "point": 0.05880200833958224,
+      "lo": 0.024741337385205304,
+      "hi": 0.10764222416357688,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.05880200833958224,
+      "lo": 0.029983558224050022,
+      "hi": 0.09948938346202436,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.023976023976023976,
+     "verdict": "gain",
+     "combined": 0.18480040579530851,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef-flash",
+     "diff": {
+      "point": 0.04378215372218605,
+      "lo": 0.01710087376700664,
+      "hi": 0.09112863507498435,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04378215372218605,
+      "lo": 0.020504401521887382,
+      "hi": 0.0817216995249515,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "p_holm": 0.02997002997002997,
+     "verdict": "gain",
+     "combined": 0.16978055117791233,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    }
+   ],
+   "relabelled": [
+    {
+     "model": "Kev-4B (binary head)",
+     "diff": {
+      "point": 0.02848674730878964,
+      "lo": 0.0014795705167629538,
+      "hi": 0.07298931371149202,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.02848674730878964,
+      "lo": 0.00671167372850097,
+      "hi": 0.06511543675577071,
+      "dropped": 0
+     },
+     "p": 0.04595404595404595,
+     "p_holm": 0.0919080919080919,
+     "verdict": "level, inconclusive",
+     "combined": 0.16605377508773161,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 2,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.03643076078944166,
+       "lo": 0.006878894418280314,
+       "hi": 0.08181023134278376
+      },
+      {
+       "seed": "43",
+       "point": 0.02313163967340351,
+       "lo": -0.0029252424293513255,
+       "hi": 0.06675246106976146
+      },
+      {
+       "seed": "44",
+       "point": 0.025897841463523752,
+       "lo": 0.0009377754011734723,
+       "hi": 0.07275726096269342
+      }
+     ]
+    },
+    {
+     "model": "Kev-4B (six-way head)",
+     "diff": {
+      "point": 0.04512528238261857,
+      "lo": 0.02124732349163945,
+      "hi": 0.091731321678714,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04512528238261857,
+      "lo": 0.024200088042137195,
+      "hi": 0.0857212879413693,
+      "dropped": 0
+     },
+     "p": 0.001998001998001998,
+     "p_holm": 0.011988011988011988,
+     "verdict": "gain",
+     "combined": 0.18269231016156054,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.039971112977971346,
+       "lo": 0.015689138308368877,
+       "hi": 0.08859440984101456
+      },
+      {
+       "seed": "43",
+       "point": 0.049595928622281404,
+       "lo": 0.02194272256674616,
+       "hi": 0.09400026479448266
+      },
+      {
+       "seed": "44",
+       "point": 0.04580880554760297,
+       "lo": 0.021047552047536396,
+       "hi": 0.10230151863251646
+      }
+     ]
+    },
+    {
+     "model": "CodeBERT CE",
+     "diff": {
+      "point": 0.01688228811498883,
+      "lo": -0.009036777308247377,
+      "hi": 0.05201734559300001,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.01688228811498883,
+      "lo": -0.004889401579397613,
+      "hi": 0.04333159701667363,
+      "dropped": 0
+     },
+     "p": 0.2137862137862138,
+     "p_holm": 0.2137862137862138,
+     "verdict": "level, inconclusive",
+     "combined": 0.15444931589393082,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.014944895801904279,
+       "lo": -0.0056452451591946454,
+       "hi": 0.0329730192111501
+      },
+      {
+       "seed": "43",
+       "point": 0.020195523378541524,
+       "lo": -0.009430551010246152,
+       "hi": 0.05904488828126923
+      },
+      {
+       "seed": "44",
+       "point": 0.015506445164520682,
+       "lo": -0.01686376336176208,
+       "hi": 0.06449760146074066
+      }
+     ]
+    },
+    {
+     "model": "Jev",
+     "diff": {
+      "point": 0.04102617078911042,
+      "lo": 0.018051496188720702,
+      "hi": 0.08869726485146728,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04102617078911042,
+      "lo": 0.02178802998940688,
+      "hi": 0.08111292408606392,
+      "dropped": 0
+     },
+     "p": 0.001998001998001998,
+     "p_holm": 0.011988011988011988,
+     "verdict": "gain",
+     "combined": 0.1785931985680524,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef",
+     "diff": {
+      "point": 0.04423109079635151,
+      "lo": 0.01613412201793883,
+      "hi": 0.09115545337351996,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04423109079635151,
+      "lo": 0.019923658399676813,
+      "hi": 0.08281456412986096,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.015984015984015984,
+     "verdict": "gain",
+     "combined": 0.1817981185752935,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef-flash",
+     "diff": {
+      "point": 0.0345642980331321,
+      "lo": 0.011395858251692634,
+      "hi": 0.08116590481023996,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.0345642980331321,
+      "lo": 0.01580595486773101,
+      "hi": 0.07220314485396856,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "p_holm": 0.017982017982017984,
+     "verdict": "gain",
+     "combined": 0.17213132581207408,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    }
+   ]
+  },
+  "0.01": {
+   "primary": [
+    {
+     "model": "Kev-4B (binary head)",
+     "diff": {
+      "point": 0.04076976472199059,
+      "lo": 0.010669073103126106,
+      "hi": 0.0891564040233253,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04076976472199059,
+      "lo": 0.016344245543250827,
+      "hi": 0.08091397801069104,
+      "dropped": 0
+     },
+     "p": 0.007992007992007992,
+     "p_holm": 0.023976023976023976,
+     "verdict": "gain",
+     "combined": 0.16676816217771687,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.050436267928720024,
+       "lo": 0.015161748191693018,
+       "hi": 0.09954095002739305
+      },
+      {
+       "seed": "43",
+       "point": 0.03200984705336116,
+       "lo": 0.00641310010500623,
+       "hi": 0.07943678979620607
+      },
+      {
+       "seed": "44",
+       "point": 0.039863179183890596,
+       "lo": 0.009856532046076165,
+       "hi": 0.088049450735838
+      }
+     ]
+    },
+    {
+     "model": "Kev-4B (six-way head)",
+     "diff": {
+      "point": 0.04740485355806026,
+      "lo": 0.021742620224946947,
+      "hi": 0.09955423196652936,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04740485355806026,
+      "lo": 0.025939139548850083,
+      "hi": 0.09026533040425137,
+      "dropped": 0
+     },
+     "p": 0.007992007992007992,
+     "p_holm": 0.023976023976023976,
+     "verdict": "gain",
+     "combined": 0.17340325101378654,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.045163932557488906,
+       "lo": 0.01881775515257385,
+       "hi": 0.09073957407444357
+      },
+      {
+       "seed": "43",
+       "point": 0.049271165353874824,
+       "lo": 0.02015214187229919,
+       "hi": 0.10104910486176406
+      },
+      {
+       "seed": "44",
+       "point": 0.047779462762817054,
+       "lo": 0.019766213741926077,
+       "hi": 0.11116178104985514
+      }
+     ]
+    },
+    {
+     "model": "CodeBERT CE",
+     "diff": {
+      "point": 0.03046402916225911,
+      "lo": -0.0017819196726149376,
+      "hi": 0.06979163968166882,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.03046402916225911,
+      "lo": 0.00244381424002187,
+      "hi": 0.06393018068737667,
+      "dropped": 0
+     },
+     "p": 0.06593406593406594,
+     "p_holm": 0.06593406593406594,
+     "verdict": "level, inconclusive",
+     "combined": 0.1564624266179854,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 1,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.028498700006487077,
+       "lo": -0.0014546430515257134,
+       "hi": 0.045747712735200945
+      },
+      {
+       "seed": "43",
+       "point": 0.037029522479020055,
+       "lo": 0.0006690806569685614,
+       "hi": 0.0889488311909146
+      },
+      {
+       "seed": "44",
+       "point": 0.025863865001270192,
+       "lo": -0.010283075723606512,
+       "hi": 0.08660204566907503
+      }
+     ]
+    },
+    {
+     "model": "Jev",
+     "diff": {
+      "point": 0.05513238652505714,
+      "lo": 0.023165570877590802,
+      "hi": 0.10502134628074936,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.05513238652505714,
+      "lo": 0.026657448211707457,
+      "hi": 0.09528641924920138,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.023976023976023976,
+     "verdict": "gain",
+     "combined": 0.18113078398078342,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef",
+     "diff": {
+      "point": 0.05880200833958224,
+      "lo": 0.024741337385205304,
+      "hi": 0.10764222416357688,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.05880200833958224,
+      "lo": 0.029983558224050022,
+      "hi": 0.09948938346202436,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.023976023976023976,
+     "verdict": "gain",
+     "combined": 0.18480040579530851,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef-flash",
+     "diff": {
+      "point": 0.04378215372218605,
+      "lo": 0.01710087376700664,
+      "hi": 0.09112863507498435,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04378215372218605,
+      "lo": 0.020504401521887382,
+      "hi": 0.0817216995249515,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "p_holm": 0.023976023976023976,
+     "verdict": "gain",
+     "combined": 0.16978055117791233,
+     "refitted_baseline": 0.12599839745572627,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    }
+   ],
+   "relabelled": [
+    {
+     "model": "Kev-4B (binary head)",
+     "diff": {
+      "point": 0.02848674730878964,
+      "lo": 0.0014795705167629538,
+      "hi": 0.07298931371149202,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.02848674730878964,
+      "lo": 0.00671167372850097,
+      "hi": 0.06511543675577071,
+      "dropped": 0
+     },
+     "p": 0.04595404595404595,
+     "p_holm": 0.0919080919080919,
+     "verdict": "level, inconclusive",
+     "combined": 0.16605377508773161,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 2,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.03643076078944166,
+       "lo": 0.006878894418280314,
+       "hi": 0.08181023134278376
+      },
+      {
+       "seed": "43",
+       "point": 0.02313163967340351,
+       "lo": -0.0029252424293513255,
+       "hi": 0.06675246106976146
+      },
+      {
+       "seed": "44",
+       "point": 0.025897841463523752,
+       "lo": 0.0009377754011734723,
+       "hi": 0.07275726096269342
+      }
+     ]
+    },
+    {
+     "model": "Kev-4B (six-way head)",
+     "diff": {
+      "point": 0.04512528238261857,
+      "lo": 0.02124732349163945,
+      "hi": 0.091731321678714,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04512528238261857,
+      "lo": 0.024200088042137195,
+      "hi": 0.0857212879413693,
+      "dropped": 0
+     },
+     "p": 0.001998001998001998,
+     "p_holm": 0.011988011988011988,
+     "verdict": "gain",
+     "combined": 0.18269231016156054,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 3,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.039971112977971346,
+       "lo": 0.015689138308368877,
+       "hi": 0.08859440984101456
+      },
+      {
+       "seed": "43",
+       "point": 0.049595928622281404,
+       "lo": 0.02194272256674616,
+       "hi": 0.09400026479448266
+      },
+      {
+       "seed": "44",
+       "point": 0.04580880554760297,
+       "lo": 0.021047552047536396,
+       "hi": 0.10230151863251646
+      }
+     ]
+    },
+    {
+     "model": "CodeBERT CE",
+     "diff": {
+      "point": 0.01688228811498883,
+      "lo": -0.009036777308247377,
+      "hi": 0.05201734559300001,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.01688228811498883,
+      "lo": -0.004889401579397613,
+      "hi": 0.04333159701667363,
+      "dropped": 0
+     },
+     "p": 0.2137862137862138,
+     "p_holm": 0.2137862137862138,
+     "verdict": "level, inconclusive",
+     "combined": 0.15444931589393082,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": [
+      {
+       "seed": "42",
+       "point": 0.014944895801904279,
+       "lo": -0.0056452451591946454,
+       "hi": 0.0329730192111501
+      },
+      {
+       "seed": "43",
+       "point": 0.020195523378541524,
+       "lo": -0.009430551010246152,
+       "hi": 0.05904488828126923
+      },
+      {
+       "seed": "44",
+       "point": 0.015506445164520682,
+       "lo": -0.01686376336176208,
+       "hi": 0.06449760146074066
+      }
+     ]
+    },
+    {
+     "model": "Jev",
+     "diff": {
+      "point": 0.04721439281641293,
+      "lo": 0.019138305481932263,
+      "hi": 0.09115542089432534,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04721439281641293,
+      "lo": 0.021770325395373054,
+      "hi": 0.08285671818234515,
+      "dropped": 0
+     },
+     "p": 0.001998001998001998,
+     "p_holm": 0.011988011988011988,
+     "verdict": "gain",
+     "combined": 0.1847814205953549,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef",
+     "diff": {
+      "point": 0.04423109079635151,
+      "lo": 0.01613412201793883,
+      "hi": 0.09115545337351996,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.04423109079635151,
+      "lo": 0.019923658399676813,
+      "hi": 0.08281456412986096,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.015984015984015984,
+     "verdict": "gain",
+     "combined": 0.1817981185752935,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    },
+    {
+     "model": "Clef-flash",
+     "diff": {
+      "point": 0.0345642980331321,
+      "lo": 0.011395858251692634,
+      "hi": 0.08116590481023996,
+      "dropped": 0
+     },
+     "ci90": {
+      "point": 0.0345642980331321,
+      "lo": 0.01580595486773101,
+      "hi": 0.07220314485396856,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "p_holm": 0.017982017982017984,
+     "verdict": "gain",
+     "combined": 0.17213132581207408,
+     "refitted_baseline": 0.13756702777894197,
+     "k_above": 0,
+     "k_below": 0,
+     "per_seed": []
+    }
+   ]
+  }
+ },
+ "c_resolution": {
+  "flakebench/raw": {
+   "n": 8210,
+   "distinct": 113,
+   "largest_block": 1509,
+   "largest_block_value": 0.0,
+   "largest_block_share": 0.18380024360535932,
+   "at_0": 1509,
+   "at_1": 108,
+   "edges": 14,
+   "edges_inside_a_block": 14,
+   "tests_in_split_blocks": 3447,
+   "ece": {
+    "as_computed": 0.19769914738124236,
+    "random_min": 0.19729232643118144,
+    "random_max": 0.1981863580998782,
+    "random_mean": 0.19760499878197316,
+    "blocks_whole": 0.19753593179049939,
+    "width": 0.1972923264311815
+   }
+  },
+  "flakebench/platt": {
+   "n": 8210,
+   "distinct": 421,
+   "largest_block": 450,
+   "largest_block_value": 0.0016568990166790656,
+   "largest_block_share": 0.05481120584652863,
+   "at_0": 0,
+   "at_1": 0,
+   "edges": 14,
+   "edges_inside_a_block": 13,
+   "tests_in_split_blocks": 1440,
+   "ece": {
+    "as_computed": 0.011010251649794108,
+    "random_min": 0.011010251649794104,
+    "random_max": 0.011342767757787973,
+    "random_mean": 0.011077476249573899,
+    "blocks_whole": 0.010967287177886541,
+    "width": 0.012755522131605121
+   }
+  },
+  "idoft/raw": {
+   "n": 3693,
+   "distinct": 82,
+   "largest_block": 145,
+   "largest_block_value": 0.08,
+   "largest_block_share": 0.03926347143243975,
+   "at_0": 0,
+   "at_1": 0,
+   "edges": 14,
+   "edges_inside_a_block": 13,
+   "tests_in_split_blocks": 1121,
+   "ece": {
+    "as_computed": 0.5796344435418358,
+    "random_min": 0.5796344435418358,
+    "random_max": 0.5796344435418361,
+    "random_mean": 0.5796344435418359,
+    "blocks_whole": 0.5796344435418358,
+    "width": 0.5796344435418359
+   }
+  },
+  "idoft/platt": {
+   "n": 3693,
+   "distinct": 307,
+   "largest_block": 64,
+   "largest_block_value": 0.6345498163267606,
+   "largest_block_share": 0.017330083942594096,
+   "at_0": 0,
+   "at_1": 0,
+   "edges": 14,
+   "edges_inside_a_block": 12,
+   "tests_in_split_blocks": 328,
+   "ece": {
+    "as_computed": 0.06371003126045556,
+    "random_min": 0.06158547930666907,
+    "random_max": 0.06645956541552371,
+    "random_mean": 0.06379289874885702,
+    "blocks_whole": 0.0646057971867742,
+    "width": 0.05880160140096035
+   }
+  },
+  "answers/flakebench_binary": {
+   "n": 16420,
+   "distinct": 124,
+   "largest_block": 364,
+   "largest_block_value": 0.1,
+   "largest_block_share": 0.022168087697929353,
+   "at_0": 0,
+   "at_1": 0,
+   "tests": 8210
+  },
+  "answers/flakebench_sixway": {
+   "n": 49260,
+   "distinct": 119,
+   "largest_block": 27731,
+   "largest_block_value": 0.0,
+   "largest_block_share": 0.5629516849370686,
+   "at_0": 27731,
+   "at_1": 1559,
+   "tests": 8210
+  },
+  "answers/idoft_binary": {
+   "n": 7386,
+   "distinct": 122,
+   "largest_block": 145,
+   "largest_block_value": 0.08,
+   "largest_block_share": 0.019631735716219876,
+   "at_0": 0,
+   "at_1": 0,
+   "tests": 3693
+  },
+  "answers/reproflake_fourway": {
+   "n": 3764,
+   "distinct": 111,
+   "largest_block": 622,
+   "largest_block_value": 0.0,
+   "largest_block_share": 0.16524973432518597,
+   "at_0": 622,
+   "at_1": 58,
+   "tests": 941
+  }
+ },
+ "d_tie_rules": {
+  "FlakeBench/jev/raw": {
+   "top1": {
+    "expected": 0.6963768115942028,
+    "ties_hit": 0.6992753623188406,
+    "ties_miss": 0.6956521739130435,
+    "column_order": 0.6956521739130435,
+    "straddling": 0.0036231884057971015
+   },
+   "top2": {
+    "expected": 0.8682971014492754,
+    "ties_hit": 0.8913043478260869,
+    "ties_miss": 0.8586956521739131,
+    "column_order": 0.8804347826086957,
+    "straddling": 0.03260869565217391
+   }
+  },
+  "FlakeBench/jev/bcts": {
+   "top1": {
+    "expected": 0.6123188405797102,
+    "ties_hit": 0.6123188405797102,
+    "ties_miss": 0.6123188405797102,
+    "column_order": 0.6123188405797102,
+    "straddling": 0.0
+   },
+   "top2": {
+    "expected": 0.8152173913043478,
+    "ties_hit": 0.8152173913043478,
+    "ties_miss": 0.8152173913043478,
+    "column_order": 0.8152173913043478,
+    "straddling": 0.0
+   }
+  },
+  "ReproFlake/jev/raw": {
+   "top1": {
+    "expected": 0.6025504782146652,
+    "ties_hit": 0.6025504782146652,
+    "ties_miss": 0.6025504782146652,
+    "column_order": 0.6025504782146652,
+    "straddling": 0.0
+   },
+   "top2": {
+    "expected": 0.8026921714488133,
+    "ties_hit": 0.8182784272051009,
+    "ties_miss": 0.7906482465462275,
+    "column_order": 0.8108395324123273,
+    "straddling": 0.02763018065887354
+   }
+  },
+  "ReproFlake/jev/bcts": {
+   "top1": {
+    "expected": 0.732731137088204,
+    "ties_hit": 0.7332624867162593,
+    "ties_miss": 0.7321997874601488,
+    "column_order": 0.7321997874601488,
+    "straddling": 0.0010626992561105207
+   },
+   "top2": {
+    "expected": 0.8772582359192349,
+    "ties_hit": 0.8788522848034006,
+    "ties_miss": 0.8756641870350691,
+    "column_order": 0.8788522848034006,
+    "straddling": 0.003188097768331562
+   }
+  },
+  "FlakeBench/clef/raw": {
+   "top1": {
+    "expected": 0.7137681159420289,
+    "ties_hit": 0.7137681159420289,
+    "ties_miss": 0.7137681159420289,
+    "column_order": 0.7137681159420289,
+    "straddling": 0.0
+   },
+   "top2": {
+    "expected": 0.8768115942028986,
+    "ties_hit": 0.8768115942028986,
+    "ties_miss": 0.8768115942028986,
+    "column_order": 0.8768115942028986,
+    "straddling": 0.0
+   }
+  },
+  "FlakeBench/clef/bcts": {
+   "top1": {
+    "expected": 0.5615942028985508,
+    "ties_hit": 0.5615942028985508,
+    "ties_miss": 0.5615942028985508,
+    "column_order": 0.5615942028985508,
+    "straddling": 0.0
+   },
+   "top2": {
+    "expected": 0.7644927536231884,
+    "ties_hit": 0.7644927536231884,
+    "ties_miss": 0.7644927536231884,
+    "column_order": 0.7644927536231884,
+    "straddling": 0.0
+   }
+  },
+  "ReproFlake/clef/raw": {
+   "top1": {
+    "expected": 0.594048884165781,
+    "ties_hit": 0.594048884165781,
+    "ties_miss": 0.594048884165781,
+    "column_order": 0.594048884165781,
+    "straddling": 0.0
+   },
+   "top2": {
+    "expected": 0.8076514346439958,
+    "ties_hit": 0.8076514346439958,
+    "ties_miss": 0.8076514346439958,
+    "column_order": 0.8076514346439958,
+    "straddling": 0.0
+   }
+  },
+  "ReproFlake/clef/bcts": {
+   "top1": {
+    "expected": 0.7098831030818279,
+    "ties_hit": 0.7098831030818279,
+    "ties_miss": 0.7098831030818279,
+    "column_order": 0.7098831030818279,
+    "straddling": 0.0
+   },
+   "top2": {
+    "expected": 0.9415515409139213,
+    "ties_hit": 0.9415515409139213,
+    "ties_miss": 0.9415515409139213,
+    "column_order": 0.9415515409139213,
+    "straddling": 0.0
+   }
+  }
+ },
+ "tie_orders": 1000,
+ "tie_seed": 20261111,
+ "moved": [
+  {
+   "clip": "1e-06",
+   "verdict": "a2_ranks bcts/idodtd",
+   "published": 2,
+   "here": 3
+  },
+  {
+   "clip": "1e-06",
+   "verdict": "s1_ranks bcts",
+   "published": 2,
+   "here": 1
+  },
+  {
+   "clip": "1e-06",
+   "verdict": "Platt Brier skill above 0, flakebench",
+   "published": true,
+   "here": false
+  },
+  {
+   "clip": "1e-06",
+   "verdict": "A3 rf_four_way Jev \u2212 Clef-flash",
+   "published": "Jev ahead before Holm only",
+   "here": "no difference shown"
+  },
+  {
+   "clip": "1e-06",
+   "verdict": "A3 fb_det_auprc Jev \u2212 Clef-flash",
+   "published": "Jev ahead before Holm only",
+   "here": "no difference shown"
+  },
+  {
+   "clip": "1e-06",
+   "verdict": "A23 top_models Jev \u2212 Clef, BCTS, ReproFlake",
+   "published": "inconclusive",
+   "here": "equivalent"
+  },
+  {
+   "clip": "1e-06",
+   "verdict": "C1 primary Jev",
+   "published": "gain",
+   "here": "level, inconclusive"
+  },
+  {
+   "clip": "1e-06",
+   "verdict": "C1 relabelled Jev",
+   "published": "gain",
+   "here": "level, inconclusive"
+  },
+  {
+   "clip": "0.001",
+   "verdict": "a2_ranks bcts/idodtd",
+   "published": 2,
+   "here": 1
+  },
+  {
+   "clip": "0.001",
+   "verdict": "s1_ranks bcts",
+   "published": 2,
+   "here": 1
+  },
+  {
+   "clip": "0.001",
+   "verdict": "A3 rf_four_way Jev \u2212 Clef-flash",
+   "published": "Jev ahead before Holm only",
+   "here": "no difference shown"
+  },
+  {
+   "clip": "0.001",
+   "verdict": "A3 fb_det_auprc Jev \u2212 Clef-flash",
+   "published": "Jev ahead before Holm only",
+   "here": "no difference shown"
+  },
+  {
+   "clip": "0.001",
+   "verdict": "A23 top_models Jev \u2212 Clef, BCTS, FlakeBench",
+   "published": "equivalent",
+   "here": "inconclusive"
+  },
+  {
+   "clip": "0.001",
+   "verdict": "A23 hosted_top1 Kev-4B \u2212 Jev, BCTS, FlakeBench",
+   "published": "equivalent",
+   "here": "inconclusive"
+  },
+  {
+   "clip": "0.01",
+   "verdict": "s1_ranks bcts",
+   "published": 2,
+   "here": 3
+  },
+  {
+   "clip": "0.01",
+   "verdict": "F6 FlakeBench/bcts/top1 Jev vs Clef",
+   "published": "Jev",
+   "here": "Clef"
+  },
+  {
+   "clip": "0.01",
+   "verdict": "A3 fb_macro_f1 Jev \u2212 Clef-flash",
+   "published": "Jev ahead",
+   "here": "Jev ahead before Holm only"
+  },
+  {
+   "clip": "0.01",
+   "verdict": "A3 fb_top1 Jev \u2212 Clef-flash",
+   "published": "Jev ahead",
+   "here": "no difference shown"
+  },
+  {
+   "clip": "0.01",
+   "verdict": "A3 fb_det_auprc Kev-4B \u2212 Jev",
+   "published": "Kev-4B ahead",
+   "here": "Kev-4B ahead before Holm only"
+  },
+  {
+   "clip": "0.01",
+   "verdict": "A23 top_models Kev-4B \u2212 Jev, BCTS, FlakeBench",
+   "published": "equivalent",
+   "here": "inconclusive"
+  },
+  {
+   "clip": "0.01",
+   "verdict": "A23 hosted_top1 Kev-4B \u2212 Jev, BCTS, FlakeBench",
+   "published": "equivalent",
+   "here": "inconclusive"
+  }
+ ]
+}

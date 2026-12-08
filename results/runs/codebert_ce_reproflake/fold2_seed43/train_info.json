@@ -1,0 +1,101 @@
+{
+ "best_epoch": 4,
+ "best_val_loss": 0.6968218684196472,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6704071988109198,
+   "val_loss": 0.9584503769874573,
+   "seconds": 7.239856976999988
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.3359575453189267,
+   "val_loss": 1.0305278301239014,
+   "seconds": 7.170421207000004
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.30176631865531367,
+   "val_loss": 1.1778396368026733,
+   "seconds": 7.103232816000002
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.21062613094703728,
+   "val_loss": 0.6968218684196472,
+   "seconds": 6.777117468999961
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.08823598229745988,
+   "val_loss": 0.8643274307250977,
+   "seconds": 6.754749486000037
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.03563246362937925,
+   "val_loss": 1.3811382055282593,
+   "seconds": 6.868187325000008
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.021025523996478886,
+   "val_loss": 1.0935335159301758,
+   "seconds": 6.784920467000006
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.0033829638630375803,
+   "val_loss": 1.2721532583236694,
+   "seconds": 6.975020415000017
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.0022043357064021178,
+   "val_loss": 1.358896255493164,
+   "seconds": 6.863179148000029
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 4,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_ce_reproflake",
+  "model": "codebert",
+  "task": "fourway",
+  "dataset": "reproflake",
+  "seed": 43,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts"
+  ],
+  "keep_comments": false,
+  "save_weights": false,
+  "extra_test": null,
+  "train_subsample": null
+ },
+ "fold": 2,
+ "wall_seconds": 65.81189891100001,
+ "peak_GiB": 3.211298942565918,
+ "torch": "2.14.1+cu130"
+}

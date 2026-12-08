@@ -1,0 +1,82 @@
+{
+ "best_epoch": 1,
+ "best_val_loss": 0.14288745820522308,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.1630419745437222,
+   "val_loss": 0.14288745820522308,
+   "seconds": 59.24888370000008
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.15055600488236037,
+   "val_loss": 0.14800716936588287,
+   "seconds": 58.841084689001036
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.12232561699038083,
+   "val_loss": 0.16952738165855408,
+   "seconds": 56.849557427000036
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.0756272676188322,
+   "val_loss": 0.2126050591468811,
+   "seconds": 57.07806656899993
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.04038006911956549,
+   "val_loss": 0.2929396629333496,
+   "seconds": 57.287884109000515
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.02744973514569098,
+   "val_loss": 0.22297058999538422,
+   "seconds": 56.27121118600007
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 2,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "weights_dir": "~/checkpoints/codebert_ce_saved/fold1_seed42",
+ "config": {
+  "name": "codebert_ce_saved",
+  "model": "codebert",
+  "task": "binary",
+  "dataset": "flakebench",
+  "seed": 42,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "platt",
+   "platt_em",
+   "known_prior"
+  ],
+  "save_weights": true,
+  "keep_comments": false
+ },
+ "fold": 1,
+ "wall_seconds": 385.56801760100007,
+ "peak_GiB": 3.211276054382324,
+ "torch": "2.14.1+cu130"
+}

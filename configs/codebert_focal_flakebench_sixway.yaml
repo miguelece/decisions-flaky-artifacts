@@ -1,0 +1,12 @@
+# FL (project decision, 2026-11-12: "Run now, hold numbers"): FlakyLens's recipe on FlakeBench's six-way head (RQ2), as in
+# configs/codebert_focal_flakebench.yaml: focal loss, gamma 2, alpha = balanced class weights; patience 5.
+# P(flaky) = 1 - P(non-flaky).
+# HELD: these predictions and their scores stay out of results/final, numbers.tex, the tables and the curated
+# repository until the hold was lifted (the working notes).
+name: codebert_focal_flakebench_sixway
+model: codebert
+task: sixway
+dataset: flakebench
+seed: 42
+codebert: {loss: focal, weighted: true, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, bcts, bcts_em]

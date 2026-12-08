@@ -1,0 +1,101 @@
+{
+ "best_epoch": 4,
+ "best_val_loss": 0.3645906448364258,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6822840088889712,
+   "val_loss": 0.6602907776832581,
+   "seconds": 6.9250811730000805
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6481739027159554,
+   "val_loss": 0.6837449073791504,
+   "seconds": 6.855422030999989
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.5566544241848446,
+   "val_loss": 0.3691365420818329,
+   "seconds": 6.715512896000064
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.48491233516307103,
+   "val_loss": 0.3645906448364258,
+   "seconds": 7.022761673000105
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.38545315180506023,
+   "val_loss": 0.7001858949661255,
+   "seconds": 7.048990481999908
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.314686639766608,
+   "val_loss": 0.5398949384689331,
+   "seconds": 6.994305508000025
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.20526132222619795,
+   "val_loss": 0.5920077562332153,
+   "seconds": 6.916899938999904
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.16281654621430097,
+   "val_loss": 0.38861340284347534,
+   "seconds": 6.866933877000065
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.1692757978813634,
+   "val_loss": 0.6849262714385986,
+   "seconds": 6.9506401810001535
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 2,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_ce_balanced",
+  "model": "codebert",
+  "task": "binary",
+  "dataset": "flakebench",
+  "seed": 43,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "platt",
+   "platt_em",
+   "known_prior"
+  ],
+  "train_subsample": "balanced",
+  "keep_comments": false,
+  "save_weights": false,
+  "extra_test": null
+ },
+ "fold": 4,
+ "wall_seconds": 102.08722903500006,
+ "peak_GiB": 3.211276054382324,
+ "torch": "2.14.1+cu130"
+}

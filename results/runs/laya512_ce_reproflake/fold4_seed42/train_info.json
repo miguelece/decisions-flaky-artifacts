@@ -1,0 +1,82 @@
+{
+ "best_epoch": 1,
+ "best_val_ce": 1.0999094247817993,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.30468261596432655,
+   "val_ce": 1.0999094247817993,
+   "sigma": 0.4,
+   "rl_weight": 0.0,
+   "seconds": 32.89775887499991,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.6962881088256836
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.059176836936376584,
+   "val_ce": 2.1239230632781982,
+   "sigma": 0.25,
+   "rl_weight": 0.0,
+   "seconds": 33.34384394499966,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.7121167182922363
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.014525562026499255,
+   "val_ce": 1.7994961738586426,
+   "sigma": 0.09999999999999998,
+   "rl_weight": 0.0,
+   "seconds": 34.747408877,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.7174511551856995
+  }
+ ],
+ "class_weights": null,
+ "train_prior": [
+  0.664983164983165,
+  0.1531986531986532,
+  0.16835016835016836,
+  0.013468013468013467
+ ],
+ "selection": "lowest unweighted validation cross-entropy over epochs",
+ "rl_class_weights": null,
+ "loss_terms": "soft CE only",
+ "max_len": 512,
+ "head_max_len": 192,
+ "epochs": 3,
+ "micro_batch": 4,
+ "grad_accum": 4,
+ "rl_weight": 0.0,
+ "weighted": false,
+ "config": {
+  "name": "laya512_ce_reproflake",
+  "model": "laya",
+  "task": "fourway",
+  "dataset": "reproflake",
+  "seed": 42,
+  "laya": {
+   "max_len": 512,
+   "head_max_len": 192,
+   "epochs": 3,
+   "micro_batch": 4,
+   "grad_accum": 4,
+   "rl_weight": 0.0,
+   "weighted": false
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts"
+  ],
+  "keep_comments": false,
+  "save_weights": false,
+  "extra_test": null,
+  "train_subsample": null
+ },
+ "fold": 4,
+ "wall_seconds": 107.91068280700028,
+ "peak_GiB": 7.810951232910156,
+ "torch": "2.14.1+cu130"
+}

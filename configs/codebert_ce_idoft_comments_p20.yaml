@@ -1,0 +1,10 @@
+# Patience check: configs/codebert_ce_idoft_comments.yaml at patience 20 (max 40 epochs), nothing else changed.
+# Reruns the late-best-epoch runs (best epoch >= 5 at patience 5).
+name: codebert_ce_idoft_comments_p20
+model: codebert
+task: binary
+dataset: idoft
+seed: 42
+keep_comments: true
+codebert: {loss: ce, weighted: false, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 20}
+calibration: [raw, ts, platt, platt_em, known_prior]

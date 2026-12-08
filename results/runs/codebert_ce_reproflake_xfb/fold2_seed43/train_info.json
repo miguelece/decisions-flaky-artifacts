@@ -1,0 +1,101 @@
+{
+ "best_epoch": 4,
+ "best_val_loss": 0.6933299899101257,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.670682957934306,
+   "val_loss": 0.9559462070465088,
+   "seconds": 8.27670871700002
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.33731659456980506,
+   "val_loss": 1.0317326784133911,
+   "seconds": 7.8800140539999575
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.301588463212432,
+   "val_loss": 1.1735868453979492,
+   "seconds": 6.921830666999995
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.2121274560034489,
+   "val_loss": 0.6933299899101257,
+   "seconds": 6.958901839999953
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.09085074738938782,
+   "val_loss": 0.9259104132652283,
+   "seconds": 10.12661383700015
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.038977653721992855,
+   "val_loss": 1.379376769065857,
+   "seconds": 7.054203146999953
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.020950348319609513,
+   "val_loss": 1.1701359748840332,
+   "seconds": 6.993656816999874
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.0034438215574012195,
+   "val_loss": 1.2594070434570312,
+   "seconds": 7.070283563999965
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.0022418676884727855,
+   "val_loss": 1.3392159938812256,
+   "seconds": 9.314449467000031
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 4,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_ce_reproflake_xfb",
+  "model": "codebert",
+  "task": "fourway",
+  "dataset": "reproflake",
+  "seed": 43,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts"
+  ],
+  "extra_test": "flakebench",
+  "keep_comments": false,
+  "save_weights": false,
+  "train_subsample": null
+ },
+ "fold": 2,
+ "wall_seconds": 76.44990283000016,
+ "peak_GiB": 3.211298942565918,
+ "torch": "2.14.1+cu130"
+}

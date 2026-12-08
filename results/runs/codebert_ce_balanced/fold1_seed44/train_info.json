@@ -1,0 +1,131 @@
+{
+ "best_epoch": 9,
+ "best_val_loss": 0.512604296207428,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6826858171602574,
+   "val_loss": 0.569884181022644,
+   "seconds": 7.36815591200002
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6084690704578306,
+   "val_loss": 0.5871246457099915,
+   "seconds": 6.719211638999923
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.5780581388531661,
+   "val_loss": 0.8933063745498657,
+   "seconds": 6.7230294220000815
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.5069542632597249,
+   "val_loss": 0.5775284171104431,
+   "seconds": 6.80751191100012
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.42428655377248436,
+   "val_loss": 1.0665696859359741,
+   "seconds": 6.773176955000054
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.3375180937894961,
+   "val_loss": 0.542546808719635,
+   "seconds": 6.744182721000016
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.3416868172949407,
+   "val_loss": 0.9131014943122864,
+   "seconds": 6.8216849560001265
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.25483747044714483,
+   "val_loss": 1.1111109256744385,
+   "seconds": 6.733472775999871
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.2583210459774042,
+   "val_loss": 0.512604296207428,
+   "seconds": 6.738327259000016
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.21138006508940968,
+   "val_loss": 0.9647039771080017,
+   "seconds": 6.7613918899999135
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.12195882750334354,
+   "val_loss": 2.868345022201538,
+   "seconds": 6.821008652999808
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.07838026741689934,
+   "val_loss": 1.8460280895233154,
+   "seconds": 6.772619738000003
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.036325715118792,
+   "val_loss": 3.0944857597351074,
+   "seconds": 6.61020101500003
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.025305053700477156,
+   "val_loss": 2.2709176540374756,
+   "seconds": 6.780488586000047
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 2,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_ce_balanced",
+  "model": "codebert",
+  "task": "binary",
+  "dataset": "flakebench",
+  "seed": 44,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "platt",
+   "platt_em",
+   "known_prior"
+  ],
+  "train_subsample": "balanced",
+  "keep_comments": false,
+  "save_weights": false,
+  "extra_test": null
+ },
+ "fold": 1,
+ "wall_seconds": 132.86514222899996,
+ "peak_GiB": 3.211276054382324,
+ "torch": "2.14.1+cu130"
+}

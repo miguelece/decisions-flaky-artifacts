@@ -1,0 +1,9 @@
+# ReproFlake: CE-only Laya-512, the RLCD ablation, on ReproFlake's four-way Choice question;
+# configs/laya512_rlcd_advnone_reproflake.yaml with the RLCD term off (as laya512_ce_sixway.yaml).
+name: laya512_ce_reproflake
+model: laya
+task: fourway
+dataset: reproflake
+seed: 42
+laya: {max_len: 512, head_max_len: 192, epochs: 3, micro_batch: 4, grad_accum: 4, rl_weight: 0.0, weighted: false}
+calibration: [raw, ts, bcts]

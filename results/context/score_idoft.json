@@ -1,0 +1,1502 @@
+{
+ "dataset": "idoft",
+ "generated": "2026-10-28T22:49",
+ "n": 3693,
+ "n_flaky": 3128,
+ "projects": 298,
+ "concentration": {
+  "flaky": {
+   "tests": 3128,
+   "projects": 295,
+   "top_project": "dubbo",
+   "top_tests": 171,
+   "top_folds": [
+    1
+   ],
+   "resamples_without_top": 373,
+   "resamples_without_category": 0
+  },
+  "non-flaky": {
+   "tests": 565,
+   "projects": 126,
+   "top_project": "junit-quickcheck",
+   "top_tests": 103,
+   "top_folds": [
+    4
+   ],
+   "resamples_without_top": 382,
+   "resamples_without_category": 0
+  }
+ },
+ "bootstrap": {
+  "resamples": 1000,
+  "seed": 20261013,
+  "alpha": 0.05
+ },
+ "methods": [
+  "raw",
+  "platt"
+ ],
+ "kev": {
+  "runs": {
+   "test_only": "kev4b_idoft_xfb",
+   "context": "kev4b_idoft_context"
+  },
+  "long_row_kernels": {
+   "fold1_seed42": [
+    "idoft-00676",
+    "idoft-00678",
+    "idoft-00679",
+    "idoft-00754"
+   ],
+   "fold1_seed43": [
+    "idoft-00676",
+    "idoft-00678",
+    "idoft-00679",
+    "idoft-00754"
+   ],
+   "fold1_seed44": [
+    "idoft-00676",
+    "idoft-00678",
+    "idoft-00679",
+    "idoft-00754"
+   ],
+   "fold2_seed42": [
+    "idoft-00676",
+    "idoft-00678",
+    "idoft-00679",
+    "idoft-00754"
+   ],
+   "fold2_seed43": [
+    "idoft-00676",
+    "idoft-00678",
+    "idoft-00679",
+    "idoft-00754"
+   ],
+   "fold2_seed44": [
+    "idoft-00676",
+    "idoft-00678",
+    "idoft-00679",
+    "idoft-00754"
+   ],
+   "fold3_seed42": [
+    "idoft-01412",
+    "idoft-01413",
+    "idoft-01414",
+    "idoft-01415"
+   ],
+   "fold3_seed43": [
+    "idoft-01412",
+    "idoft-01413",
+    "idoft-01414",
+    "idoft-01415"
+   ],
+   "fold3_seed44": [
+    "idoft-01412",
+    "idoft-01413",
+    "idoft-01414",
+    "idoft-01415"
+   ],
+   "fold4_seed42": [],
+   "fold4_seed43": [],
+   "fold4_seed44": []
+  },
+  "methods": {
+   "raw": {
+    "points": {
+     "test_only": {
+      "42": {
+       "auprc": 0.956152317058462,
+       "brier_skill": 0.1058553665831824,
+       "resolution": 0.024000162104836454
+      },
+      "43": {
+       "auprc": 0.9537671685460526,
+       "brier_skill": 0.11528677832493306,
+       "resolution": 0.024415994481164275
+      },
+      "44": {
+       "auprc": 0.9605346758284552,
+       "brier_skill": 0.08561980541993797,
+       "resolution": 0.02710645632474789
+      }
+     },
+     "context": {
+      "42": {
+       "auprc": 0.9545860544143004,
+       "brier_skill": 0.1896494018763255,
+       "resolution": 0.03320373371802998
+      },
+      "43": {
+       "auprc": 0.9628944997336204,
+       "brier_skill": 0.15211274456673207,
+       "resolution": 0.030243856581207932
+      },
+      "44": {
+       "auprc": 0.9586413482085265,
+       "brier_skill": 0.09673765435333825,
+       "resolution": 0.021737715091311702
+      }
+     }
+    },
+    "summary": {
+     "test_only": {
+      "auprc": {
+       "mean": 0.9568180538109899,
+       "sd": 0.0034325198866274435
+      },
+      "brier_skill": {
+       "mean": 0.10225398344268448,
+       "sd": 0.015157829354162992
+      },
+      "resolution": {
+       "mean": 0.025174204303582873,
+       "sd": 0.0016862465852516438
+      }
+     },
+     "context": {
+      "auprc": {
+       "mean": 0.9587073007854824,
+       "sd": 0.004154615290594036
+      },
+      "brier_skill": {
+       "mean": 0.14616660026546527,
+       "sd": 0.046740407368597546
+      },
+      "resolution": {
+       "mean": 0.02839510179684987,
+       "sd": 0.005952379060222706
+      }
+     }
+    },
+    "per_seed": {
+     "42": {
+      "auprc": {
+       "point": -0.0015662626441615979,
+       "lo": -0.016465614153179577,
+       "hi": 0.01511228543936436,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.08379403529314311,
+       "lo": -0.07657022413143286,
+       "hi": 0.20710635394569224,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.009203571613193528,
+       "lo": -0.00911766004541796,
+       "hi": 0.03183376378009755,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     },
+     "43": {
+      "auprc": {
+       "point": 0.009127331187567811,
+       "lo": -0.002342632222468238,
+       "hi": 0.023290202565151175,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.03682596624179901,
+       "lo": -0.10313090748423875,
+       "hi": 0.22184233061904252,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.005827862100043657,
+       "lo": -0.009332901680756905,
+       "hi": 0.026476436143171463,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     },
+     "44": {
+      "auprc": {
+       "point": -0.0018933276199286642,
+       "lo": -0.017366791575396855,
+       "hi": 0.013572696712629465,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.011117848933400287,
+       "lo": -0.10061319014152277,
+       "hi": 0.18186435434148185,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": -0.005368741233436187,
+       "lo": -0.02821626257116032,
+       "hi": 0.01857927179746507,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     }
+    },
+    "k": {
+     "auprc": {
+      "above": 0,
+      "below": 0,
+      "of": 3
+     },
+     "brier_skill": {
+      "above": 0,
+      "below": 0,
+      "of": 3
+     },
+     "resolution": {
+      "above": 0,
+      "below": 0,
+      "of": 3
+     }
+    },
+    "seed_mean": {
+     "auprc": {
+      "point": 0.0018892469744924423,
+      "lo": -0.0076154086932451095,
+      "hi": 0.012365585840339824,
+      "excludes_zero": false,
+      "dropped": 0
+     },
+     "brier_skill": {
+      "point": 0.04391261682278079,
+      "lo": -0.0767431943552984,
+      "hi": 0.18788991894534088,
+      "excludes_zero": false,
+      "dropped": 0
+     },
+     "resolution": {
+      "point": 0.003220897493266997,
+      "lo": -0.009496063059226692,
+      "hi": 0.021344267315010265,
+      "excludes_zero": false,
+      "dropped": 0
+     }
+    }
+   },
+   "platt": {
+    "points": {
+     "test_only": {
+      "42": {
+       "auprc": 0.9375816781784786,
+       "brier_skill": 0.15113841192387822,
+       "resolution": 0.022857697682032496
+      },
+      "43": {
+       "auprc": 0.9281283752750908,
+       "brier_skill": 0.1829395914773424,
+       "resolution": 0.026586293115636126
+      },
+      "44": {
+       "auprc": 0.9576843178798301,
+       "brier_skill": 0.1872823143121075,
+       "resolution": 0.02716380789020175
+      }
+     },
+     "context": {
+      "42": {
+       "auprc": 0.9505027492600818,
+       "brier_skill": 0.24913598774400192,
+       "resolution": 0.034883888908820326
+      },
+      "43": {
+       "auprc": 0.9536836843943705,
+       "brier_skill": 0.24118718554157026,
+       "resolution": 0.03283204271501895
+      },
+      "44": {
+       "auprc": 0.9572453401622905,
+       "brier_skill": 0.17239074903751306,
+       "resolution": 0.03044282652812921
+      }
+     }
+    },
+    "summary": {
+     "test_only": {
+      "auprc": {
+       "mean": 0.9411314571111332,
+       "sd": 0.015094341114030088
+      },
+      "brier_skill": {
+       "mean": 0.1737867725711094,
+       "sd": 0.019733879253967888
+      },
+      "resolution": {
+       "mean": 0.025535932895956792,
+       "sd": 0.0023373251217018312
+      }
+     },
+     "context": {
+      "auprc": {
+       "mean": 0.9538105912722475,
+       "sd": 0.0033730864257199293
+      },
+      "brier_skill": {
+       "mean": 0.22090464077436175,
+       "sd": 0.04220182617736289
+      },
+      "resolution": {
+       "mean": 0.03271958605065616,
+       "sd": 0.0022226658865689116
+      }
+     }
+    },
+    "per_seed": {
+     "42": {
+      "auprc": {
+       "point": 0.01292107108160323,
+       "lo": -0.02340831242828579,
+       "hi": 0.05380070489095406,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.0979975758201237,
+       "lo": -0.07866071558728863,
+       "hi": 0.23890316939421258,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.01202619122678783,
+       "lo": -0.005345713552411863,
+       "hi": 0.03362395092301881,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     },
+     "43": {
+      "auprc": {
+       "point": 0.025555309119279612,
+       "lo": -0.010003640260613345,
+       "hi": 0.0708258574922079,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.05824759406422786,
+       "lo": -0.06270376795167228,
+       "hi": 0.17226310107267237,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.0062457495993828265,
+       "lo": -0.008633186847214114,
+       "hi": 0.022558445181167574,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     },
+     "44": {
+      "auprc": {
+       "point": -0.0004389777175396459,
+       "lo": -0.0167649633713533,
+       "hi": 0.018686461294783047,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": -0.014891565274594454,
+       "lo": -0.0878203971673977,
+       "hi": 0.08144469430442665,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.003279018637927459,
+       "lo": -0.009133257935579581,
+       "hi": 0.019088002266808176,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     }
+    },
+    "k": {
+     "auprc": {
+      "above": 0,
+      "below": 0,
+      "of": 3
+     },
+     "brier_skill": {
+      "above": 0,
+      "below": 0,
+      "of": 3
+     },
+     "resolution": {
+      "above": 0,
+      "below": 0,
+      "of": 3
+     }
+    },
+    "seed_mean": {
+     "auprc": {
+      "point": 0.012679134161114325,
+      "lo": -0.011976328064033655,
+      "hi": 0.041897163443200415,
+      "excludes_zero": false,
+      "dropped": 0
+     },
+     "brier_skill": {
+      "point": 0.04711786820325237,
+      "lo": -0.05728859593248129,
+      "hi": 0.14226696831328178,
+      "excludes_zero": false,
+      "dropped": 0
+     },
+     "resolution": {
+      "point": 0.0071836531546993695,
+      "lo": -0.0055301074920324185,
+      "hi": 0.021883719150182206,
+      "excludes_zero": false,
+      "dropped": 0
+     }
+    }
+   }
+  },
+  "per_fold": {
+   "auprc": {
+    "42": {
+     "1": -0.026758274934947757,
+     "2": 0.015126507842007753,
+     "3": -0.00021465028018008425,
+     "4": 0.01788109570658525
+    },
+    "43": {
+     "1": -0.013428637115446507,
+     "2": 0.010201907777488195,
+     "3": 0.007382140826294403,
+     "4": 0.03859939066024698
+    },
+    "44": {
+     "1": -0.00353024181140682,
+     "2": 0.0055204839522451365,
+     "3": -0.0007421216577366829,
+     "4": -0.02747285629741092
+    }
+   },
+   "brier_skill": {
+    "42": {
+     "1": -0.16390526868723587,
+     "2": 0.20740989352436945,
+     "3": 0.1762539394753332,
+     "4": 0.15495239977061437
+    },
+    "43": {
+     "1": -0.24202688707613695,
+     "2": 0.15349945256997777,
+     "3": 0.25409950244172996,
+     "4": 0.059909423270783635
+    },
+    "44": {
+     "1": -0.07485590590838698,
+     "2": 0.04595918601548821,
+     "3": 0.026993960682050844,
+     "4": -0.05190677219787665
+    }
+   },
+   "resolution": {
+    "42": {
+     "1": -0.024956029258027833,
+     "2": 0.025619955225349014,
+     "3": 0.018244277440052366,
+     "4": 0.015344147927531231
+    },
+    "43": {
+     "1": -0.02614993596701561,
+     "2": 0.009719331292001657,
+     "3": 0.036828568797614925,
+     "4": 0.0019572381698551786
+    },
+    "44": {
+     "1": -0.009592137208104107,
+     "2": 0.01376530994368844,
+     "3": 0.021557526655941066,
+     "4": -0.018198701320837986
+    }
+   }
+  }
+ },
+ "jev": {
+  "files": {
+   "test_only": "results/hosted_zeroshot/jev/jev.jsonl",
+   "no_sentence": "results/context/jev/idoft_nosentence/jev.jsonl",
+   "sentence": "results/context/jev/idoft/jev.jsonl"
+  },
+  "versions": [
+   "typesafe/jev-1.13-20260917"
+  ],
+  "methods": {
+   "raw": {
+    "points": {
+     "test_only": {
+      "auprc": 0.890339532963675,
+      "brier_skill": -2.6916645337007443,
+      "resolution": 0.002403298631213651
+     },
+     "no_sentence": {
+      "auprc": 0.890533869625388,
+      "brier_skill": -2.492429720480728,
+      "resolution": 0.003727165709712611
+     },
+     "sentence": {
+      "auprc": 0.8975670302324297,
+      "brier_skill": -2.4295462044790983,
+      "resolution": 0.003828999830665234
+     }
+    },
+    "differences": {
+     "context": {
+      "auprc": {
+       "point": 0.00019433666171309039,
+       "lo": -0.016770309397830686,
+       "hi": 0.014791083466898653,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.19923481322001635,
+       "lo": 0.09537187828742702,
+       "hi": 0.3551067505358214,
+       "excludes_zero": true,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.0013238670784989598,
+       "lo": -0.000888379165605307,
+       "hi": 0.004473046846765975,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     },
+     "sentence": {
+      "auprc": {
+       "point": 0.007033160607041622,
+       "lo": 0.0021526897487303743,
+       "hi": 0.01205271126838375,
+       "excludes_zero": true,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.06288351600162967,
+       "lo": 0.03080516062963137,
+       "hi": 0.11541581343670772,
+       "excludes_zero": true,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.00010183412095262322,
+       "lo": -0.001536233158858867,
+       "hi": 0.0016164309354942724,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     },
+     "combined": {
+      "auprc": {
+       "point": 0.007227497268754712,
+       "lo": -0.00816515695600121,
+       "hi": 0.021948054103060867,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.262118329221646,
+       "lo": 0.14232999255594173,
+       "hi": 0.45847484218705353,
+       "excludes_zero": true,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.001425701199451583,
+       "lo": -0.0009223506475032074,
+       "hi": 0.004283649934063205,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     }
+    }
+   },
+   "platt": {
+    "points": {
+     "test_only": {
+      "auprc": 0.8799567200458815,
+      "brier_skill": -0.05373870111843382,
+      "resolution": 0.0022685366941132077
+     },
+     "no_sentence": {
+      "auprc": 0.8899116573363139,
+      "brier_skill": 0.0004851707932961302,
+      "resolution": 0.0019331966827926647
+     },
+     "sentence": {
+      "auprc": 0.8972487506427262,
+      "brier_skill": 0.007222040765634041,
+      "resolution": 0.0027495407300795064
+     }
+    },
+    "differences": {
+     "context": {
+      "auprc": {
+       "point": 0.009954937290432397,
+       "lo": -0.004815823957920309,
+       "hi": 0.02558313418684365,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.05422387191172995,
+       "lo": 0.015386197559246157,
+       "hi": 0.11485259440252926,
+       "excludes_zero": true,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": -0.00033534001132054297,
+       "lo": -0.0024169408389007117,
+       "hi": 0.0015335311141571957,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     },
+     "sentence": {
+      "auprc": {
+       "point": 0.007337093306412301,
+       "lo": 0.002113834089253952,
+       "hi": 0.012905036414756314,
+       "excludes_zero": true,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.006736869972337911,
+       "lo": -0.002278775722703963,
+       "hi": 0.0149031726727961,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.0008163440472868416,
+       "lo": -0.00035247350585912126,
+       "hi": 0.002249701701820909,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     },
+     "combined": {
+      "auprc": {
+       "point": 0.0172920305968447,
+       "lo": 0.0037131797337053188,
+       "hi": 0.03280159163539443,
+       "excludes_zero": true,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.06096074188406786,
+       "lo": 0.02493081681518306,
+       "hi": 0.11511871861286149,
+       "excludes_zero": true,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.00048100403596629867,
+       "lo": -0.0016896932905693563,
+       "hi": 0.002889622426435067,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     }
+    }
+   }
+  },
+  "sentence_check": {
+   "no_piece": {
+    "tests": 153,
+    "accuracy": {
+     "test_only": 0.3202614379084967,
+     "no_sentence": 0.32679738562091504,
+     "sentence": 0.33986928104575165
+    },
+    "no_sentence_vs_test_only": {
+     "agree": 152,
+     "mean_largest_change": 0.012026143790849679
+    },
+    "sentence_vs_test_only": {
+     "agree": 150,
+     "mean_largest_change": 0.031241830065359497
+    },
+    "sentence_vs_no_sentence": {
+     "agree": 151,
+     "mean_largest_change": 0.030588235294117663
+    }
+   },
+   "with_pieces": {
+    "tests": 3540,
+    "accuracy": {
+     "test_only": 0.2497175141242938,
+     "no_sentence": 0.2734463276836158,
+     "sentence": 0.28361581920903955
+    },
+    "no_sentence_vs_test_only": {
+     "agree": 3246,
+     "mean_largest_change": 0.06618926553672318
+    },
+    "sentence_vs_test_only": {
+     "agree": 3228,
+     "mean_largest_change": 0.06967796610169494
+    },
+    "sentence_vs_no_sentence": {
+     "agree": 3428,
+     "mean_largest_change": 0.02459604519774012
+    }
+   }
+  },
+  "platt_refit": {
+   "differences": {
+    "context": {
+     "auprc": {
+      "point": 0.009954937290432397,
+      "lo": -0.028616998143753493,
+      "hi": 0.0252494100346031,
+      "excludes_zero": false,
+      "dropped": 0
+     },
+     "brier_skill": {
+      "point": 0.05422387191172995,
+      "lo": -0.0013965864175563886,
+      "hi": 0.1177107684880595,
+      "excludes_zero": false,
+      "dropped": 0
+     },
+     "resolution": {
+      "point": -0.00033534001132054297,
+      "lo": -0.003744974839134143,
+      "hi": 0.0027992513901842772,
+      "excludes_zero": false,
+      "dropped": 0
+     }
+    },
+    "sentence": {
+     "auprc": {
+      "point": 0.007337093306412301,
+      "lo": 0.0012426388163755576,
+      "hi": 0.022820498941807744,
+      "excludes_zero": true,
+      "dropped": 0
+     },
+     "brier_skill": {
+      "point": 0.006736869972337911,
+      "lo": -0.0043132251110146675,
+      "hi": 0.02476025015745115,
+      "excludes_zero": false,
+      "dropped": 0
+     },
+     "resolution": {
+      "point": 0.0008163440472868416,
+      "lo": -0.0014818454816919768,
+      "hi": 0.0028426768681391484,
+      "excludes_zero": false,
+      "dropped": 0
+     }
+    },
+    "combined": {
+     "auprc": {
+      "point": 0.0172920305968447,
+      "lo": -0.013805714209415612,
+      "hi": 0.033944377649294,
+      "excludes_zero": false,
+      "dropped": 0
+     },
+     "brier_skill": {
+      "point": 0.06096074188406786,
+      "lo": 0.010021977770611722,
+      "hi": 0.12557060411202237,
+      "excludes_zero": true,
+      "dropped": 0
+     },
+     "resolution": {
+      "point": 0.00048100403596629867,
+      "lo": -0.0033076854483978066,
+      "hi": 0.0035632851285258595,
+      "excludes_zero": false,
+      "dropped": 0
+     }
+    }
+   },
+   "full_set_fit_max_abs_diff": 5.551115123125783e-17
+  }
+ },
+ "commit_kinds": {
+  "flaky": {
+   "detection": 3116,
+   "none": 12
+  },
+  "non-flaky": {
+   "detection": 16,
+   "fix": 545,
+   "none": 4
+  }
+ },
+ "length": {
+  "recomputed_test_only_max_abs_diff": 0.0,
+  "context_csv": "results/context/predictions_length_idoft_context.csv",
+  "points": {
+   "test_only": {
+    "auprc": 0.8811024103103411,
+    "brier_skill": 0.0011608686567572413,
+    "resolution": 0.0008364242549611038
+   },
+   "context": {
+    "auprc": 0.8861800612577839,
+    "brier_skill": -0.0024932505021628693,
+    "resolution": 0.004288324002861909
+   }
+  },
+  "difference": {
+   "auprc": {
+    "point": 0.0050776509474428355,
+    "lo": -0.022671061137704434,
+    "hi": 0.030959176481998862,
+    "excludes_zero": false,
+    "dropped": 0
+   },
+   "brier_skill": {
+    "point": -0.0036541191589201105,
+    "lo": -0.03155620894509621,
+    "hi": 0.0192841530075823,
+    "excludes_zero": false,
+    "dropped": 0
+   },
+   "resolution": {
+    "point": 0.003451899747900805,
+    "lo": -0.0002486892268201313,
+    "hi": 0.009251143209304074,
+    "excludes_zero": false,
+    "dropped": 0
+   }
+  }
+ },
+ "sensitivity": {
+  "without_both_label_pairs": {
+   "label": "without the 88 tests of the 44 both-label pairs",
+   "tests": 3605,
+   "projects": 298,
+   "kev": {
+    "raw": {
+     "points": {
+      "test_only": {
+       "42": {
+        "auprc": 0.9579505952206379,
+        "brier_skill": 0.10324684741342449,
+        "resolution": 0.02268086705985927
+       },
+       "43": {
+        "auprc": 0.9575984925335351,
+        "brier_skill": 0.1433524796293385,
+        "resolution": 0.02581368493842599
+       },
+       "44": {
+        "auprc": 0.9622479533235682,
+        "brier_skill": 0.10659935489573436,
+        "resolution": 0.02821718061772399
+       }
+      },
+      "context": {
+       "42": {
+        "auprc": 0.9557318028731188,
+        "brier_skill": 0.14510510678937383,
+        "resolution": 0.027269335492448525
+       },
+       "43": {
+        "auprc": 0.9643199196104137,
+        "brier_skill": 0.10315651928780278,
+        "resolution": 0.024197709665701974
+       },
+       "44": {
+        "auprc": 0.9604047056898045,
+        "brier_skill": 0.053843370052909734,
+        "resolution": 0.015250408561409868
+       }
+      }
+     },
+     "summary": {
+      "test_only": {
+       "auprc": {
+        "mean": 0.9592656803592471,
+        "sd": 0.0025887174625394554
+       },
+       "brier_skill": {
+        "mean": 0.11773289397949911,
+        "sd": 0.022250442765410938
+       },
+       "resolution": {
+        "mean": 0.02557057753866975,
+        "sd": 0.0027761516274532557
+       }
+      },
+      "context": {
+       "auprc": {
+        "mean": 0.9601521427244456,
+        "sd": 0.004299625368791413
+       },
+       "brier_skill": {
+        "mean": 0.10070166537669545,
+        "sd": 0.045680366448098676
+       },
+       "resolution": {
+        "mean": 0.022239151239853455,
+        "sd": 0.0062442465097086175
+       }
+      }
+     },
+     "per_seed": {
+      "42": {
+       "auprc": {
+        "point": -0.002218792347519094,
+        "lo": -0.01743106923053025,
+        "hi": 0.014099671412383708,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": 0.041858259375949336,
+        "lo": -0.08576565292161484,
+        "hi": 0.1542449310513218,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": 0.004588468432589254,
+        "lo": -0.010942696242792345,
+        "hi": 0.02565501865599521,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      },
+      "43": {
+       "auprc": {
+        "point": 0.006721427076878617,
+        "lo": -0.0031718002280578944,
+        "hi": 0.01978291120699638,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": -0.04019596034153572,
+        "lo": -0.11815396022218101,
+        "hi": 0.019138919096901026,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": -0.0016159752727240156,
+        "lo": -0.011261854261374658,
+        "hi": 0.007007819856995016,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      },
+      "44": {
+       "auprc": {
+        "point": -0.001843247633763645,
+        "lo": -0.017032607089254827,
+        "hi": 0.013275828760541303,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": -0.05275598484282462,
+        "lo": -0.10096056432667155,
+        "hi": 0.0015788149706996225,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": -0.012966772056314123,
+        "lo": -0.03041319887797577,
+        "hi": -0.002613929854507978,
+        "excludes_zero": true,
+        "dropped": 0
+       }
+      }
+     },
+     "k": {
+      "auprc": {
+       "above": 0,
+       "below": 0,
+       "of": 3
+      },
+      "brier_skill": {
+       "above": 0,
+       "below": 0,
+       "of": 3
+      },
+      "resolution": {
+       "above": 0,
+       "below": 1,
+       "of": 3
+      }
+     },
+     "seed_mean": {
+      "auprc": {
+       "point": 0.0008864623651985148,
+       "lo": -0.007656142895503246,
+       "hi": 0.01139031225899938,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": -0.017031228602803664,
+       "lo": -0.08176876215739197,
+       "hi": 0.03640715067748124,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": -0.003331426298816293,
+       "lo": -0.010408913609083616,
+       "hi": 0.004885363611630582,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     }
+    },
+    "platt": {
+     "points": {
+      "test_only": {
+       "42": {
+        "auprc": 0.9387863406863796,
+        "brier_skill": 0.16238722954376228,
+        "resolution": 0.0210522126186224
+       },
+       "43": {
+        "auprc": 0.9296912070143195,
+        "brier_skill": 0.19261801702312775,
+        "resolution": 0.026732819203806057
+       },
+       "44": {
+        "auprc": 0.9591050143987843,
+        "brier_skill": 0.18171638329141337,
+        "resolution": 0.02517795684962098
+       }
+      },
+      "context": {
+       "42": {
+        "auprc": 0.9519175469488352,
+        "brier_skill": 0.22232258232456814,
+        "resolution": 0.02931708158349452
+       },
+       "43": {
+        "auprc": 0.9551332972594277,
+        "brier_skill": 0.20536043161926198,
+        "resolution": 0.027033558354941915
+       },
+       "44": {
+        "auprc": 0.9589624707156255,
+        "brier_skill": 0.16384485150684425,
+        "resolution": 0.024774394315642323
+       }
+      }
+     },
+     "summary": {
+      "test_only": {
+       "auprc": {
+        "mean": 0.9425275206998277,
+        "sd": 0.015059559659311642
+       },
+       "brier_skill": {
+        "mean": 0.1789072099527678,
+        "sd": 0.015309922241492864
+       },
+       "resolution": {
+        "mean": 0.02432099622401648,
+        "sd": 0.0029356615828949567
+       }
+      },
+      "context": {
+       "auprc": {
+        "mean": 0.9553377716412962,
+        "sd": 0.0035269101278033415
+       },
+       "brier_skill": {
+        "mean": 0.1971759551502248,
+        "sd": 0.03008571906572471
+       },
+       "resolution": {
+        "mean": 0.02704167808469292,
+        "sd": 0.0022713545189787156
+       }
+      }
+     },
+     "per_seed": {
+      "42": {
+       "auprc": {
+        "point": 0.013131206262455675,
+        "lo": -0.023448320421411293,
+        "hi": 0.05495291631452355,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": 0.05993535278080586,
+        "lo": -0.09999056720534986,
+        "hi": 0.19734228896229666,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": 0.008264868964872118,
+        "lo": -0.007430789119213595,
+        "hi": 0.028064892545560535,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      },
+      "43": {
+       "auprc": {
+        "point": 0.02544209024510824,
+        "lo": -0.01065674277424337,
+        "hi": 0.07112837503370097,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": 0.012742414596134233,
+        "lo": -0.08227569647906452,
+        "hi": 0.09063439731016415,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": 0.00030073915113585856,
+        "lo": -0.010667587047337727,
+        "hi": 0.011955679771495146,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      },
+      "44": {
+       "auprc": {
+        "point": -0.00014254368315880228,
+        "lo": -0.016636832650815118,
+        "hi": 0.019204234179657793,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": -0.017871531784569128,
+        "lo": -0.09222107844120161,
+        "hi": 0.08680453530053392,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": -0.0004035625339786561,
+        "lo": -0.0097829766649069,
+        "hi": 0.010410255715639988,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      }
+     },
+     "k": {
+      "auprc": {
+       "above": 0,
+       "below": 0,
+       "of": 3
+      },
+      "brier_skill": {
+       "above": 0,
+       "below": 0,
+       "of": 3
+      },
+      "resolution": {
+       "above": 0,
+       "below": 0,
+       "of": 3
+      }
+     },
+     "seed_mean": {
+      "auprc": {
+       "point": 0.012810250941468482,
+       "lo": -0.012568796981764663,
+       "hi": 0.04246353939648164,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "brier_skill": {
+       "point": 0.018268745197456998,
+       "lo": -0.07007529810771018,
+       "hi": 0.10362548096261784,
+       "excludes_zero": false,
+       "dropped": 0
+      },
+      "resolution": {
+       "point": 0.002720681860676439,
+       "lo": -0.006981552477591425,
+       "hi": 0.01459037120424175,
+       "excludes_zero": false,
+       "dropped": 0
+      }
+     }
+    }
+   },
+   "jev": {
+    "raw": {
+     "points": {
+      "test_only": {
+       "auprc": 0.8954726294783257,
+       "brier_skill": -2.894773287178453,
+       "resolution": 0.002303144760753122
+      },
+      "no_sentence": {
+       "auprc": 0.8961823092409447,
+       "brier_skill": -2.6818186441817216,
+       "resolution": 0.0030794532266449036
+      },
+      "sentence": {
+       "auprc": 0.9020818026075538,
+       "brier_skill": -2.6150005766248188,
+       "resolution": 0.0034219565883291912
+      }
+     },
+     "differences": {
+      "context": {
+       "auprc": {
+        "point": 0.0007096797626189311,
+        "lo": -0.01655035714574668,
+        "hi": 0.01595681290677065,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": 0.21295464299673128,
+        "lo": 0.0982955118605605,
+        "hi": 0.38240473580441625,
+        "excludes_zero": true,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": 0.0007763084658917816,
+        "lo": -0.0011390657903411169,
+        "hi": 0.003225033852164686,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      },
+      "sentence": {
+       "auprc": {
+        "point": 0.00589949336660911,
+        "lo": 0.0016562092232866783,
+        "hi": 0.010236578143627844,
+        "excludes_zero": true,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": 0.06681806755690278,
+        "lo": 0.03149901895464709,
+        "hi": 0.12423627631550631,
+        "excludes_zero": true,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": 0.00034250336168428763,
+        "lo": -0.0009829695517070726,
+        "hi": 0.001749900048150594,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      },
+      "combined": {
+       "auprc": {
+        "point": 0.006609173129228041,
+        "lo": -0.009049728242441098,
+        "hi": 0.021589079770973057,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": 0.27977271055363406,
+        "lo": 0.14513811264399457,
+        "hi": 0.4816230356090389,
+        "excludes_zero": true,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": 0.0011188118275760692,
+        "lo": -0.0012932688461117935,
+        "hi": 0.0038092794690463483,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      }
+     }
+    },
+    "platt": {
+     "points": {
+      "test_only": {
+       "auprc": 0.8844261302290926,
+       "brier_skill": -0.059341914258760786,
+       "resolution": 0.0018156419982436021
+      },
+      "no_sentence": {
+       "auprc": 0.8948118875446238,
+       "brier_skill": -0.0007986886865951615,
+       "resolution": 0.0015872348525914244
+      },
+      "sentence": {
+       "auprc": 0.9009985263256579,
+       "brier_skill": 0.0035032689331987443,
+       "resolution": 0.0021795992146601884
+      }
+     },
+     "differences": {
+      "context": {
+       "auprc": {
+        "point": 0.010385757315531263,
+        "lo": -0.004351606396887353,
+        "hi": 0.025949517722792526,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": 0.058543225572165625,
+        "lo": 0.016623870772085693,
+        "hi": 0.12331144917355484,
+        "excludes_zero": true,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": -0.00022840714565217773,
+        "lo": -0.002156240774800389,
+        "hi": 0.0015145259429367257,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      },
+      "sentence": {
+       "auprc": {
+        "point": 0.006186638781034093,
+        "lo": 0.0018618329886940178,
+        "hi": 0.011088741255299484,
+        "excludes_zero": true,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": 0.004301957619793906,
+        "lo": -0.003429671302348372,
+        "hi": 0.011225138436663762,
+        "excludes_zero": false,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": 0.000592364362068764,
+        "lo": -0.0003976935631931481,
+        "hi": 0.0017153481693079002,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      },
+      "combined": {
+       "auprc": {
+        "point": 0.016572396096565356,
+        "lo": 0.003062366157942892,
+        "hi": 0.03240025393212512,
+        "excludes_zero": true,
+        "dropped": 0
+       },
+       "brier_skill": {
+        "point": 0.06284518319195953,
+        "lo": 0.023868017933019604,
+        "hi": 0.12369466921495496,
+        "excludes_zero": true,
+        "dropped": 0
+       },
+       "resolution": {
+        "point": 0.0003639572164165863,
+        "lo": -0.001628845185897666,
+        "hi": 0.0023487534015550074,
+        "excludes_zero": false,
+        "dropped": 0
+       }
+      }
+     }
+    }
+   },
+   "length": {
+    "points": {
+     "test_only": {
+      "auprc": 0.8875236801024745,
+      "brier_skill": 0.00019833996603901838,
+      "resolution": 0.000614110440876706
+     },
+     "context": {
+      "auprc": 0.8893486865005599,
+      "brier_skill": -0.009069704262363754,
+      "resolution": 0.004249575011758852
+     }
+    },
+    "difference": {
+     "auprc": {
+      "point": 0.0018250063980853604,
+      "lo": -0.025073428134751878,
+      "hi": 0.027240610450846803,
+      "excludes_zero": false,
+      "dropped": 0
+     },
+     "brier_skill": {
+      "point": -0.009268044228402772,
+      "lo": -0.03281500391923303,
+      "hi": 0.012356729241379903,
+      "excludes_zero": false,
+      "dropped": 0
+     },
+     "resolution": {
+      "point": 0.003635464570882146,
+      "lo": -0.000344638252662241,
+      "hi": 0.010014955241388958,
+      "excludes_zero": false,
+      "dropped": 0
+     }
+    }
+   },
+   "removed": {
+    "projects": {
+     "adyen-java-api-library": {
+      "removed": 78,
+      "tests": 89
+     },
+     "nacos": {
+      "removed": 4,
+      "tests": 32
+     },
+     "sentinel": {
+      "removed": 4,
+      "tests": 12
+     },
+     "hbase": {
+      "removed": 2,
+      "tests": 52
+     }
+    },
+    "folds": {
+     "1": 2,
+     "2": 0,
+     "3": 86,
+     "4": 0
+    }
+   }
+  }
+ },
+ "checks": {
+  "kev_test_only_vs_published": 0.0,
+  "jev_test_only_vs_published": 0.0,
+  "length_test_only_vs_published": 0.0
+ }
+}

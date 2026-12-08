@@ -1,0 +1,134 @@
+{
+ "note": "Pilot smoke responses (2026-10-03). The pilot logged the parsed fields, not the raw bodies; these bodies are rebuilt from them in the shape the pilot client read (Workers AI: {result, success}; Jev: bare).",
+ "responses": {
+  "clef/flaky": {
+   "result": {
+    "answers": {
+     "flaky": {
+      "type": "noul",
+      "noul": 0.7978
+     }
+    },
+    "usage": {
+     "input_tokens": 315,
+     "output_tokens": 0
+    },
+    "model": "clef"
+   },
+   "success": true,
+   "errors": [],
+   "messages": []
+  },
+  "clef/category": {
+   "result": {
+    "answers": {
+     "category": {
+      "type": "choice",
+      "choice": "async wait",
+      "probabilities": {
+       "async wait": 0.88,
+       "concurrency": 0.0566,
+       "time": 0.0115,
+       "unordered collections": 0.0039,
+       "test order dependency": 0.0098,
+       "non-flaky": 0.0382
+      },
+      "confidence": 0.7351
+     }
+    },
+    "usage": {
+     "input_tokens": 415,
+     "output_tokens": 0
+    },
+    "model": "clef"
+   },
+   "success": true,
+   "errors": [],
+   "messages": []
+  },
+  "clef-flash/flaky": {
+   "result": {
+    "answers": {
+     "flaky": {
+      "type": "noul",
+      "noul": 0.4704
+     }
+    },
+    "usage": {
+     "input_tokens": 315,
+     "output_tokens": 0
+    },
+    "model": "clef-flash"
+   },
+   "success": true,
+   "errors": [],
+   "messages": []
+  },
+  "clef-flash/category": {
+   "result": {
+    "answers": {
+     "category": {
+      "type": "choice",
+      "choice": "async wait",
+      "probabilities": {
+       "async wait": 0.8214,
+       "concurrency": 0.0485,
+       "time": 0.0354,
+       "unordered collections": 0.0263,
+       "test order dependency": 0.0186,
+       "non-flaky": 0.0498
+      },
+      "confidence": 0.6182
+     }
+    },
+    "usage": {
+     "input_tokens": 415,
+     "output_tokens": 0
+    },
+    "model": "clef-flash"
+   },
+   "success": true,
+   "errors": [],
+   "messages": []
+  },
+  "jev/flaky": {
+   "answers": {
+    "flaky": {
+     "type": "noul",
+     "noul": 0.73
+    }
+   },
+   "usage": {
+    "input_tokens": 505,
+    "output_tokens": 21,
+    "cost": 2.121e-05
+   },
+   "model": "typesafe/jev-1.13-20260917",
+   "provider": "TypeSafe"
+  },
+  "jev/category": {
+   "answers": {
+    "category": {
+     "type": "choice",
+     "choice": "async wait",
+     "probabilities": {
+      "async wait": 0.77,
+      "time": 0.03,
+      "unordered collections": 0,
+      "test order dependency": 0.01,
+      "non-flaky": 0,
+      "concurrency": 0.19
+     },
+     "confidence": 0.73
+    }
+   },
+   "usage": {
+    "input_tokens": 613,
+    "output_tokens": 68,
+    "cost": 2.5746e-05
+   },
+   "model": "typesafe/jev-1.13-20260917",
+   "provider": "TypeSafe"
+  }
+ }
+}

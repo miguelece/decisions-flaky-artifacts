@@ -1,0 +1,475 @@
+{
+ "rule": "constant forecast at each test fold's own flaky share among the scored tests (A17)",
+ "bound": 0.002,
+ "cited_within_bound": 6,
+ "macros": {
+  "AThirteenJevContextBrierSkill": {
+   "pooled": 0.05422387191172995,
+   "rule": 0.05431452856694485,
+   "fmt": "+3",
+   "source": "A17 rule row, two-level interval"
+  },
+  "ATwentyThreeJevContextBrierSkill": {
+   "pooled": 0.05422387191172995,
+   "rule": 0.05431452856694485,
+   "fmt": "+3",
+   "source": "A17 rule row, project interval"
+  },
+  "AThirteenJevContextBrierSkillLo": {
+   "pooled": -0.00017260933511637996,
+   "rule": -0.00018487289698902406,
+   "fmt": "+3",
+   "source": "A17 rule row, two-level interval"
+  },
+  "ATwentyThreeJevContextBrierSkillLo": {
+   "pooled": 0.015386197559246157,
+   "rule": 0.0155213217605436,
+   "fmt": "+3",
+   "source": "A17 rule row, project interval"
+  },
+  "AThirteenJevContextBrierSkillHi": {
+   "pooled": 0.12064290465473397,
+   "rule": 0.12147573024411423,
+   "fmt": "+3",
+   "source": "A17 rule row, two-level interval"
+  },
+  "ATwentyThreeJevContextBrierSkillHi": {
+   "pooled": 0.11485259440252926,
+   "rule": 0.11661437061594426,
+   "fmt": "+3",
+   "source": "A17 rule row, project interval"
+  },
+  "ATwentyFiveBrierSkillAll": {
+   "pooled": 0.03395151582375348,
+   "rule": 0.033919158774339264,
+   "fmt": "3",
+   "source": "rescored here (A25's arms)"
+  },
+  "ATwentyFiveBrierSkillWithout": {
+   "pooled": 0.044309442641215724,
+   "rule": 0.04263794416187091,
+   "fmt": "3",
+   "source": "rescored here (A25's arms)"
+  },
+  "ATwentyFiveBrierSkillRelabelled": {
+   "pooled": 0.01705056515228398,
+   "rule": 0.015990913156364066,
+   "fmt": "3",
+   "source": "rescored here (A25's arms)"
+  },
+  "AFourteenJevRepeatBrierSkill": {
+   "pooled": 0.0034339610299063406,
+   "rule": 0.003439702254391719,
+   "fmt": "3",
+   "source": "rescored here (J's two runs)"
+  },
+  "LedgerDSeventyEightSix": {
+   "pooled": 0.6122756420419722,
+   "rule": 0.6110874106114708,
+   "fmt": "%0",
+   "source": "rescored here (F7's Kev-4B runs)"
+  },
+  "LedgerPATwentySix": {
+   "pooled": 0.6122756420419722,
+   "rule": 0.6110874106114708,
+   "fmt": "%0",
+   "source": "rescored here (F7's Kev-4B runs)"
+  }
+ },
+ "intermediate_moves": [
+  {
+   "what": "F7 without|pooled|test_only",
+   "pooled": 0.1789072099527678,
+   "rule": 0.17501387639972468,
+   "move": -0.00389333355304311
+  },
+  {
+   "what": "F7 without|pooled|context",
+   "pooled": 0.1971759551502248,
+   "rule": 0.19336924556893179,
+   "move": -0.003806709581293005
+  },
+  {
+   "what": "J test_only@2",
+   "pooled": -0.05675761352752051,
+   "rule": -0.0585244019776594,
+   "move": -0.0017667884501388897
+  },
+  {
+   "what": "J test_only@1",
+   "pooled": -0.05373870111843382,
+   "rule": -0.055500442262068184,
+   "move": -0.0017617411436343655
+  },
+  {
+   "what": "A25 FlakyLens focal | without",
+   "pooled": -0.0007196829534474128,
+   "rule": -0.0024699371705968476,
+   "move": -0.0017502542171494349
+  },
+  {
+   "what": "A25 RLCD Laya-512 | without",
+   "pooled": 0.0069245717565821945,
+   "rule": 0.005187687306482484,
+   "move": -0.0017368844500997103
+  },
+  {
+   "what": "A25 CE-only Laya-512 | without",
+   "pooled": 0.008460043378465213,
+   "rule": 0.006725844461314745,
+   "move": -0.0017341989171504677
+  },
+  {
+   "what": "A25 CodeBERT CE | without",
+   "pooled": 0.008640493194241797,
+   "rule": 0.006906609883006139,
+   "move": -0.0017338833112356582
+  },
+  {
+   "what": "A25 Clef-flash (six-way P(flaky)) | without",
+   "pooled": 0.022042917528133477,
+   "rule": 0.020332474996678673,
+   "move": -0.0017104425314548033
+  },
+  {
+   "what": "A25 Clef (six-way P(flaky)) | without",
+   "pooled": 0.02744551658767902,
+   "rule": 0.02574452317764009,
+   "move": -0.0017009934100389312
+  },
+  {
+   "what": "A25 Jev (six-way P(flaky)) | without",
+   "pooled": 0.031037334249691795,
+   "rule": 0.02934262291256229,
+   "move": -0.0016947113371295064
+  },
+  {
+   "what": "A25 Kev-4B (binary head) | without",
+   "pooled": 0.044309442641215724,
+   "rule": 0.04263794416187091,
+   "move": -0.0016714984793448143
+  },
+  {
+   "what": "J no_sentence@1",
+   "pooled": 0.0004851707932961302,
+   "rule": -0.0011859136951233307,
+   "move": -0.0016710844884194609
+  },
+  {
+   "what": "J no_sentence@2",
+   "pooled": 0.0010355062584932462,
+   "rule": -0.0006346581264595752,
+   "move": -0.0016701643849528214
+  },
+  {
+   "what": "J sentence@2",
+   "pooled": 0.0037880797357274787,
+   "rule": 0.0021225173663792507,
+   "move": -0.001665562369348228
+  },
+  {
+   "what": "J sentence@1",
+   "pooled": 0.007222040765633819,
+   "rule": 0.0055622196207709695,
+   "move": -0.0016598211448628497
+  },
+  {
+   "what": "F7 all|pooled|test_only",
+   "pooled": 0.1737867725711094,
+   "rule": 0.1724054302756887,
+   "move": -0.0013813422954206955
+  },
+  {
+   "what": "F7 all|pooled|context",
+   "pooled": 0.22090464077436175,
+   "rule": 0.21960207463751424,
+   "move": -0.0013025661368475105
+  },
+  {
+   "what": "A25 FlakyLens focal | relabelled",
+   "pooled": -0.010776872042555397,
+   "rule": -0.011866522935996882,
+   "move": -0.001089650893441485
+  },
+  {
+   "what": "A25 CodeBERT CE | relabelled",
+   "pooled": -0.002057083707373527,
+   "rule": -0.0031373343806349783,
+   "move": -0.0010802506732614514
+  },
+  {
+   "what": "A25 RLCD Laya-512 | relabelled",
+   "pooled": 0.003957529126890291,
+   "rule": 0.0028837624051614164,
+   "move": -0.0010737667217288749
+  },
+  {
+   "what": "A25 CE-only Laya-512 | relabelled",
+   "pooled": 0.004189280295334903,
+   "rule": 0.003115763409029415,
+   "move": -0.0010735168863054883
+  },
+  {
+   "what": "A25 Clef-flash (six-way P(flaky)) | relabelled",
+   "pooled": 0.01053385312665589,
+   "rule": 0.009467175899671165,
+   "move": -0.0010666772269847247
+  },
+  {
+   "what": "A25 Jev (six-way P(flaky)) | relabelled",
+   "pooled": 0.014854610806420365,
+   "rule": 0.013792591499097506,
+   "move": -0.001062019307322859
+  },
+  {
+   "what": "A25 Kev-4B (binary head) | relabelled",
+   "pooled": 0.01705056515228398,
+   "rule": 0.015990913156364066,
+   "move": -0.0010596519959199142
+  },
+  {
+   "what": "A25 Clef (six-way P(flaky)) | relabelled",
+   "pooled": 0.01927723306769713,
+   "rule": 0.018219981493423743,
+   "move": -0.001057251574273388
+  },
+  {
+   "what": "F7 without|pooled|gain",
+   "pooled": 0.018268745197456998,
+   "rule": 0.018355369169207103,
+   "move": 8.662397175010494e-05
+  },
+  {
+   "what": "F7 all|pooled|gain",
+   "pooled": 0.04711786820325237,
+   "rule": 0.04719664436182555,
+   "move": 7.877615857318498e-05
+  },
+  {
+   "what": "A25 FlakyLens focal | all",
+   "pooled": -0.005142365568484575,
+   "rule": -0.005176032037325158,
+   "move": -3.366646884058345e-05
+  },
+  {
+   "what": "A25 CodeBERT CE | all",
+   "pooled": 0.0036931373584981144,
+   "rule": 0.0036597668280183107,
+   "move": -3.337053047980376e-05
+  },
+  {
+   "what": "A25 RLCD Laya-512 | all",
+   "pooled": 0.0065245686197801245,
+   "rule": 0.006491292925908036,
+   "move": -3.3275693872088404e-05
+  },
+  {
+   "what": "A25 CE-only Laya-512 | all",
+   "pooled": 0.007851368367215747,
+   "rule": 0.007818137113478674,
+   "move": -3.3231253737072905e-05
+  },
+  {
+   "what": "A25 Clef-flash (six-way P(flaky)) | all",
+   "pooled": 0.01886923964982934,
+   "rule": 0.018836377431199147,
+   "move": -3.28622186301919e-05
+  },
+  {
+   "what": "A25 Jev (six-way P(flaky)) | all",
+   "pooled": 0.0235303213159771,
+   "rule": 0.02349761521668481,
+   "move": -3.270609929229007e-05
+  },
+  {
+   "what": "A25 Clef (six-way P(flaky)) | all",
+   "pooled": 0.025463339197968282,
+   "rule": 0.025430697843620176,
+   "move": -3.264135434810633e-05
+  },
+  {
+   "what": "A25 Kev-4B (binary head) | all",
+   "pooled": 0.03395151582375348,
+   "rule": 0.033919158774339264,
+   "move": -3.2357049414212524e-05
+  }
+ ],
+ "a17_cell": {
+  "two_level": {
+   "pooled": {
+    "point": 0.05422387191172995,
+    "lo": -0.00017260933511637996,
+    "hi": 0.12064290465473397
+   },
+   "rule": {
+    "point": 0.05431452856694485,
+    "lo": -0.00018487289698902406,
+    "hi": 0.12147573024411423
+   }
+  },
+  "project": {
+   "pooled": {
+    "point": 0.05422387191172995,
+    "lo": 0.015386197559246157,
+    "hi": 0.11485259440252926
+   },
+   "rule": {
+    "point": 0.05431452856694485,
+    "lo": 0.0155213217605436,
+    "hi": 0.11661437061594426
+   }
+  }
+ },
+ "a25": {
+  "CodeBERT CE | all": {
+   "pooled": 0.0036931373584981144,
+   "rule": 0.0036597668280183107
+  },
+  "CodeBERT CE | without": {
+   "pooled": 0.008640493194241797,
+   "rule": 0.006906609883006139
+  },
+  "CodeBERT CE | relabelled": {
+   "pooled": -0.002057083707373527,
+   "rule": -0.0031373343806349783
+  },
+  "FlakyLens focal | all": {
+   "pooled": -0.005142365568484575,
+   "rule": -0.005176032037325158
+  },
+  "FlakyLens focal | without": {
+   "pooled": -0.0007196829534474128,
+   "rule": -0.0024699371705968476
+  },
+  "FlakyLens focal | relabelled": {
+   "pooled": -0.010776872042555397,
+   "rule": -0.011866522935996882
+  },
+  "RLCD Laya-512 | all": {
+   "pooled": 0.0065245686197801245,
+   "rule": 0.006491292925908036
+  },
+  "RLCD Laya-512 | without": {
+   "pooled": 0.0069245717565821945,
+   "rule": 0.005187687306482484
+  },
+  "RLCD Laya-512 | relabelled": {
+   "pooled": 0.003957529126890291,
+   "rule": 0.0028837624051614164
+  },
+  "CE-only Laya-512 | all": {
+   "pooled": 0.007851368367215747,
+   "rule": 0.007818137113478674
+  },
+  "CE-only Laya-512 | without": {
+   "pooled": 0.008460043378465213,
+   "rule": 0.006725844461314745
+  },
+  "CE-only Laya-512 | relabelled": {
+   "pooled": 0.004189280295334903,
+   "rule": 0.003115763409029415
+  },
+  "Kev-4B (binary head) | all": {
+   "pooled": 0.03395151582375348,
+   "rule": 0.033919158774339264
+  },
+  "Kev-4B (binary head) | without": {
+   "pooled": 0.044309442641215724,
+   "rule": 0.04263794416187091
+  },
+  "Kev-4B (binary head) | relabelled": {
+   "pooled": 0.01705056515228398,
+   "rule": 0.015990913156364066
+  },
+  "Clef (six-way P(flaky)) | all": {
+   "pooled": 0.025463339197968282,
+   "rule": 0.025430697843620176
+  },
+  "Clef (six-way P(flaky)) | without": {
+   "pooled": 0.02744551658767902,
+   "rule": 0.02574452317764009
+  },
+  "Clef (six-way P(flaky)) | relabelled": {
+   "pooled": 0.01927723306769713,
+   "rule": 0.018219981493423743
+  },
+  "Clef-flash (six-way P(flaky)) | all": {
+   "pooled": 0.01886923964982934,
+   "rule": 0.018836377431199147
+  },
+  "Clef-flash (six-way P(flaky)) | without": {
+   "pooled": 0.022042917528133477,
+   "rule": 0.020332474996678673
+  },
+  "Clef-flash (six-way P(flaky)) | relabelled": {
+   "pooled": 0.01053385312665589,
+   "rule": 0.009467175899671165
+  },
+  "Jev (six-way P(flaky)) | all": {
+   "pooled": 0.0235303213159771,
+   "rule": 0.02349761521668481
+  },
+  "Jev (six-way P(flaky)) | without": {
+   "pooled": 0.031037334249691795,
+   "rule": 0.02934262291256229
+  },
+  "Jev (six-way P(flaky)) | relabelled": {
+   "pooled": 0.014854610806420365,
+   "rule": 0.013792591499097506
+  }
+ },
+ "j_repeat": {
+  "points": {
+   "test_only@1": {
+    "pooled": -0.05373870111843382,
+    "rule": -0.055500442262068184
+   },
+   "no_sentence@1": {
+    "pooled": 0.0004851707932961302,
+    "rule": -0.0011859136951233307
+   },
+   "sentence@1": {
+    "pooled": 0.007222040765633819,
+    "rule": 0.0055622196207709695
+   },
+   "test_only@2": {
+    "pooled": -0.05675761352752051,
+    "rule": -0.0585244019776594
+   },
+   "no_sentence@2": {
+    "pooled": 0.0010355062584932462,
+    "rule": -0.0006346581264595752
+   },
+   "sentence@2": {
+    "pooled": 0.0037880797357274787,
+    "rule": 0.0021225173663792507
+   }
+  },
+  "max_abs_pooled": 0.0034339610299063406,
+  "max_abs_rule": 0.003439702254391719
+ },
+ "pairs_share": {
+  "all|pooled|test_only": 0.1737867725711094,
+  "all|pooled|context": 0.22090464077436175,
+  "all|pooled|gain": 0.04711786820325237,
+  "all|rule|test_only": 0.1724054302756887,
+  "all|rule|context": 0.21960207463751424,
+  "all|rule|gain": 0.04719664436182555,
+  "without|pooled|test_only": 0.1789072099527678,
+  "without|pooled|context": 0.1971759551502248,
+  "without|pooled|gain": 0.018268745197456998,
+  "without|rule|test_only": 0.17501387639972468,
+  "without|rule|context": 0.19336924556893179,
+  "without|rule|gain": 0.018355369169207103,
+  "share|pooled": 0.6122756420419722,
+  "share|rule": 0.6110874106114708,
+  "pairs_tests_removed": 88
+ },
+ "checks": [
+  "A17's published-reference row equals A13's and A23's saved cell to 1e-9",
+  "A25's Platt Brier skill per model and arm is carried from the committed output (its test sets are not published)",
+  "J's IDoFT Platt Brier skill reproduces for every arm and run, and A14's Jev noise, to 1e-9",
+  "F7's Kev-4B IDoFT Platt Brier skill reproduces, all tests and without the pairs, to 1e-9",
+  "every cited Brier skill value moves by under 0.002, so none at least 0.002 from zero changes sign (6 values)"
+ ]
+}

@@ -1,0 +1,1481 @@
+{
+ "flakebench": {
+  "n": 8210,
+  "n_flaky": 276,
+  "random": {
+   "auprc_pooled": 0.03361753958587089,
+   "auprc_fold": 0.03363165566628433
+  },
+  "models": {
+   "CodeBERT CE": {
+    "seeds": [
+     "42",
+     "43",
+     "44"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.11313322452397699,
+      "lo": 0.07783977223904572,
+      "hi": 0.1665551194946601,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.13340391826717093,
+      "lo": 0.09668437803017074,
+      "hi": 0.20051637752740384,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.038390179399103594,
+       "lo": 0.012045379554760144,
+       "hi": 0.08122660727310717,
+       "dropped": 0
+      },
+      "k_ahead": 2,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.04860819690143421,
+       "lo": 0.01589977571922583,
+       "hi": 0.10676737660206778,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": true
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": -0.01977709110982888,
+       "lo": -0.08114966742921359,
+       "hi": 0.03428456755528619,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": -0.012826058121367029,
+       "lo": -0.0795130396095423,
+       "hi": 0.051906013674322814,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "FlakyLens focal": {
+    "seeds": [
+     "42",
+     "43",
+     "44"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.09539135413617171,
+      "lo": 0.06514033262559303,
+      "hi": 0.15026738906595158,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.1254951397576365,
+      "lo": 0.0880866941112811,
+      "hi": 0.19452767799169304,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.020648309011298313,
+       "lo": -0.003634955807304192,
+       "hi": 0.06914627986683272,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.040699418391899764,
+       "lo": 0.007655667412748278,
+       "hi": 0.095034326941531,
+       "dropped": 0
+      },
+      "k_ahead": 2,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": -0.03751896149763416,
+       "lo": -0.09563112692248314,
+       "hi": 0.02061131381473478,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": -0.020734836630901476,
+       "lo": -0.09211615143251817,
+       "hi": 0.04612870113500524,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "RLCD Laya-512": {
+    "seeds": [
+     "42",
+     "43",
+     "44"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.08083413740795777,
+      "lo": 0.05991925134331579,
+      "hi": 0.11517412988213943,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.09737162252455218,
+      "lo": 0.07899216531852728,
+      "hi": 0.13682622445363055,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.006091092283084368,
+       "lo": -0.008050215007192737,
+       "hi": 0.023721443814562166,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.012575901158815461,
+       "lo": -0.006040592480527811,
+       "hi": 0.04423889317594805,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": -0.052076178225848105,
+       "lo": -0.1049706598785099,
+       "hi": -0.01472418689749153,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 1,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": -0.04885835386398578,
+       "lo": -0.10731007778798325,
+       "hi": -0.004750006875163059,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 1,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "CE-only Laya-512": {
+    "seeds": [
+     "42",
+     "43",
+     "44"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.08611702474730067,
+      "lo": 0.06464641334337005,
+      "hi": 0.12347505573084243,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.10633947101025724,
+      "lo": 0.08874562871354454,
+      "hi": 0.15020298474205718,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.011373979622427269,
+       "lo": -0.008169230457534255,
+       "hi": 0.03251068950849375,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.02154374964452052,
+       "lo": 0.004537629971167284,
+       "hi": 0.05437688456097993,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": -0.046793290886505204,
+       "lo": -0.099357656746535,
+       "hi": -0.00947583568707202,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 2,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": -0.03989050537828072,
+       "lo": -0.08986101819463962,
+       "hi": 0.0014639285986631342,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 2,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "Kev-4B (binary head)": {
+    "seeds": [
+     "42",
+     "43",
+     "44"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.13624522889604834,
+      "lo": 0.09193522442270835,
+      "hi": 0.20242656202321002,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.14358648448568925,
+      "lo": 0.10639115894273252,
+      "hi": 0.2092788254657327,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.061502183771174945,
+       "lo": 0.024189073522840162,
+       "hi": 0.12097970918476127,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.05879076311995253,
+       "lo": 0.02189654193778826,
+       "hi": 0.12389737970650262,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.0033349132622424726,
+       "lo": -0.07084906797382574,
+       "hi": 0.0684326318361987,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": -0.0026434919028487103,
+       "lo": -0.07238884002638431,
+       "hi": 0.07035554962637652,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "Kev-4B (six-way head)": {
+    "seeds": [
+     "42",
+     "43",
+     "44"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.15178543247463147,
+      "lo": 0.11161718008587133,
+      "hi": 0.2124660266349881,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.1608528594336797,
+      "lo": 0.12749542417347934,
+      "hi": 0.23064664748221259,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.07704238734975807,
+       "lo": 0.041956588987885804,
+       "hi": 0.1295394045028073,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.07605713806794297,
+       "lo": 0.04126363444706432,
+       "hi": 0.14561884402209405,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.0188751168408256,
+       "lo": -0.04687475149512937,
+       "hi": 0.07970401786745489,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.014622883045141727,
+       "lo": -0.04745299067409721,
+       "hi": 0.08303033416806782,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "Clef (six-way P(flaky))": {
+    "seeds": [
+     "zero-shot"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.12658052058371844,
+      "lo": 0.08387902773533074,
+      "hi": 0.18888106342041072,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.15174623898032955,
+      "lo": 0.11003562752420025,
+      "hi": 0.2181743329823132,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.05183747545884504,
+       "lo": 0.018376250981377427,
+       "hi": 0.10255421959282003,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.06695051761459282,
+       "lo": 0.028401022311665865,
+       "hi": 0.1265584598978063,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": -0.006329795050087433,
+       "lo": -0.07740924564947849,
+       "hi": 0.052251249398115686,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.005516262591791582,
+       "lo": -0.06502501068361753,
+       "hi": 0.06669319510709572,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "Clef-flash (six-way P(flaky))": {
+    "seeds": [
+     "zero-shot"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.10042389673370666,
+      "lo": 0.07021693591183002,
+      "hi": 0.14487384129344524,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.11852989622420344,
+      "lo": 0.09223882608563233,
+      "hi": 0.18302005648326836,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.025680851608833266,
+       "lo": 0.0007528755602060606,
+       "hi": 0.06600236489609879,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.03373417485846672,
+       "lo": 0.0026058094548231324,
+       "hi": 0.10150246516758869,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": -0.032486418900099207,
+       "lo": -0.0922735036301025,
+       "hi": 0.015855896231531733,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": -0.02770008016433452,
+       "lo": -0.08361556383210063,
+       "hi": 0.0396868133957125,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "Jev (six-way P(flaky))": {
+    "seeds": [
+     "zero-shot"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.13007089691198276,
+      "lo": 0.08574021271539066,
+      "hi": 0.19223474068934696,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.13741415073678437,
+      "lo": 0.09850090602862017,
+      "hi": 0.21224079839270282,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.05532785178710936,
+       "lo": 0.021507407632210585,
+       "hi": 0.10610895022734966,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.052618429371047645,
+       "lo": 0.01770608728246658,
+       "hi": 0.11811683031230108,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": -0.0028394187218231115,
+       "lo": -0.0736302416927214,
+       "hi": 0.05845153516681961,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": -0.008815825651753595,
+       "lo": -0.08010731280965037,
+       "hi": 0.05842776223929283,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "Length-only": {
+    "seeds": [
+     "fit"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.0747430451248734,
+      "lo": 0.05106837092381848,
+      "hi": 0.1063130550815263,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.08479572136573672,
+      "lo": 0.059327951975837116,
+      "hi": 0.12561889582672411,
+      "dropped": 0
+     }
+    }
+   },
+   "Length + surface features": {
+    "seeds": [
+     "fit"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.13291031563380587,
+      "lo": 0.10082661941393117,
+      "hi": 0.18122057600203634,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.14622997638853796,
+      "lo": 0.11346270305161368,
+      "hi": 0.2073815602600891,
+      "dropped": 0
+     }
+    }
+   }
+  }
+ },
+ "idoft": {
+  "n": 3693,
+  "n_flaky": 3128,
+  "random": {
+   "auprc_pooled": 0.8470078526942865,
+   "auprc_fold": 0.8471434156557277,
+   "nf_auprc_pooled": 0.15299214730571353,
+   "nf_auprc_fold": 0.1528565843442723
+  },
+  "models": {
+   "CodeBERT CE (seed 42)": {
+    "seeds": [
+     "42"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.9162774278945593,
+      "lo": 0.8568752923269917,
+      "hi": 0.9650382066301562,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.9389749292371109,
+      "lo": 0.9033692141301211,
+      "hi": 0.9675060589451706,
+      "dropped": 0
+     },
+     "nf_auprc_pooled": {
+      "point": 0.32384767074705867,
+      "lo": 0.23121133255271603,
+      "hi": 0.4027914238254041,
+      "dropped": 0
+     },
+     "nf_auprc_fold": {
+      "point": 0.34590140379605994,
+      "lo": 0.2767275352205188,
+      "hi": 0.41891148635850667,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.03517501758421815,
+       "lo": 0.008199201559846164,
+       "hi": 0.0663969510186208,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.05132481099841668,
+       "lo": 0.03229466592859794,
+       "hi": 0.07069455477973587,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.04373736962273611,
+       "lo": 0.015819768749480958,
+       "hi": 0.07458127993395658,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.06019609045139107,
+       "lo": 0.03695940844506749,
+       "hi": 0.07939917117983575,
+       "dropped": 0
+      },
+      "k_ahead": 1,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    }
+   },
+   "FlakyLens focal": {
+    "seeds": [
+     "42",
+     "43",
+     "44"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.9249645587198675,
+      "lo": 0.8818702456516178,
+      "hi": 0.9592456211551632,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.9323617741367682,
+      "lo": 0.8978144434442298,
+      "hi": 0.96481135390302,
+      "dropped": 0
+     },
+     "nf_auprc_pooled": {
+      "point": 0.3435550087978351,
+      "lo": 0.2740255219157397,
+      "hi": 0.40931971846435067,
+      "dropped": 0
+     },
+     "nf_auprc_fold": {
+      "point": 0.3571416931889479,
+      "lo": 0.2936715855260089,
+      "hi": 0.4267003316477765,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.04386214840952629,
+       "lo": 0.022627063748822847,
+       "hi": 0.06633724665963713,
+       "dropped": 0
+      },
+      "k_ahead": 2,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.04471165589807402,
+       "lo": 0.025104808879899732,
+       "hi": 0.06822615598273875,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": true
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.05242450044804425,
+       "lo": 0.026560442511475376,
+       "hi": 0.07597442830366309,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.05358293535104841,
+       "lo": 0.0294744594625514,
+       "hi": 0.076662713002068,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    }
+   },
+   "RLCD Laya-512": {
+    "seeds": [
+     "42",
+     "43",
+     "44"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.9296077845790719,
+      "lo": 0.8958772591924776,
+      "hi": 0.9556539597423284,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.9386181503798441,
+      "lo": 0.9103066142869818,
+      "hi": 0.9644081277303025,
+      "dropped": 0
+     },
+     "nf_auprc_pooled": {
+      "point": 0.33255959244198285,
+      "lo": 0.2612041809803344,
+      "hi": 0.39297620319179877,
+      "dropped": 0
+     },
+     "nf_auprc_fold": {
+      "point": 0.35676904166825585,
+      "lo": 0.29076674689419685,
+      "hi": 0.42630328094879616,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.048505374268730694,
+       "lo": 0.02491031804476138,
+       "hi": 0.07225099377689241,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.050968032141149866,
+       "lo": 0.03192091375535712,
+       "hi": 0.07372793067409365,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.057067726307248656,
+       "lo": 0.02639416636353161,
+       "hi": 0.08660141619790979,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.059839311594124256,
+       "lo": 0.03360962659450565,
+       "hi": 0.08572972643987914,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    }
+   },
+   "CE-only Laya-512": {
+    "seeds": [
+     "42",
+     "43",
+     "44"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.9185983614605293,
+      "lo": 0.8641778880632034,
+      "hi": 0.9624072916012717,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.9383167714334425,
+      "lo": 0.9080922657970528,
+      "hi": 0.9660990513763925,
+      "dropped": 0
+     },
+     "nf_auprc_pooled": {
+      "point": 0.306666436717653,
+      "lo": 0.2381508562914603,
+      "hi": 0.3818381612762506,
+      "dropped": 0
+     },
+     "nf_auprc_fold": {
+      "point": 0.34176416143063504,
+      "lo": 0.28094436701455766,
+      "hi": 0.4139547373858008,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.03749595115018811,
+       "lo": 0.012822568761532925,
+       "hi": 0.06721812004773203,
+       "dropped": 0
+      },
+      "k_ahead": 2,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.05066665319474828,
+       "lo": 0.03150784725437302,
+       "hi": 0.0733735295385266,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": true
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.04605830318870607,
+       "lo": 0.016737314970986183,
+       "hi": 0.08088390147421659,
+       "dropped": 0
+      },
+      "k_ahead": 2,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.05953793264772267,
+       "lo": 0.03441107184202596,
+       "hi": 0.0843864425006859,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": true
+    }
+   },
+   "Kev-4B": {
+    "seeds": [
+     "42",
+     "43",
+     "44"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.9568180538109899,
+      "lo": 0.9338306486948679,
+      "hi": 0.9743957530545782,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.9565135552667181,
+      "lo": 0.9343128202592376,
+      "hi": 0.97813738976031,
+      "dropped": 0
+     },
+     "nf_auprc_pooled": {
+      "point": 0.5164406657985632,
+      "lo": 0.4393115345646951,
+      "hi": 0.5868398063187212,
+      "dropped": 0
+     },
+     "nf_auprc_fold": {
+      "point": 0.5229823533606267,
+      "lo": 0.4465297836389266,
+      "hi": 0.5983589050938684,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.07571564350064874,
+       "lo": 0.044879081455886025,
+       "hi": 0.1091396752438008,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.06886343702802389,
+       "lo": 0.04930206103884757,
+       "hi": 0.0941606200559808,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.0842779955391667,
+       "lo": 0.04628164437191533,
+       "hi": 0.12292665978106307,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.07773471648099828,
+       "lo": 0.051244651591864955,
+       "hi": 0.10646417528621714,
+       "dropped": 0
+      },
+      "k_ahead": 3,
+      "k_behind": 0,
+      "k_of": 3,
+      "verdict": "ahead"
+     },
+     "verdict_changes": false
+    }
+   },
+   "Clef": {
+    "seeds": [
+     "zero-shot"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.8537642526442828,
+      "lo": 0.7932654257473147,
+      "hi": 0.9088370901441566,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.8550743619961443,
+      "lo": 0.8129681403903753,
+      "hi": 0.9112082834722384,
+      "dropped": 0
+     },
+     "nf_auprc_pooled": {
+      "point": 0.17077433692859184,
+      "lo": 0.1130686797403143,
+      "hi": 0.2378763254670643,
+      "dropped": 0
+     },
+     "nf_auprc_fold": {
+      "point": 0.17669490056771323,
+      "lo": 0.11843506815303338,
+      "hi": 0.2370108170073085,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": -0.027338157666058405,
+       "lo": -0.057027262539386725,
+       "hi": 0.0077841613521539305,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": -0.032575756242549936,
+       "lo": -0.059441978519892594,
+       "hi": 0.00958042662812411,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": -0.018775805627540443,
+       "lo": -0.0589545148171803,
+       "hi": 0.02618038197086465,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": -0.023704476789575546,
+       "lo": -0.05891149529882759,
+       "hi": 0.019272481007776763,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "Clef-flash": {
+    "seeds": [
+     "zero-shot"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.8930880732021699,
+      "lo": 0.8501654687361049,
+      "hi": 0.9301278824604472,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.8911803804889833,
+      "lo": 0.8505234086924577,
+      "hi": 0.930406638959625,
+      "dropped": 0
+     },
+     "nf_auprc_pooled": {
+      "point": 0.20040485209525077,
+      "lo": 0.1392650506725931,
+      "hi": 0.2698083212344202,
+      "dropped": 0
+     },
+     "nf_auprc_fold": {
+      "point": 0.2097713937840982,
+      "lo": 0.14214964185328796,
+      "hi": 0.2665138087198032,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.011985662891828675,
+       "lo": -0.014890675913564692,
+       "hi": 0.0374413409194039,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.0035302622502890735,
+       "lo": -0.020852232939216862,
+       "hi": 0.025816518517163746,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.020548014930346636,
+       "lo": -0.018140781185374245,
+       "hi": 0.05675708224756921,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.012401541703263463,
+       "lo": -0.019666924221279716,
+       "hi": 0.04031319529694013,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "Jev": {
+    "seeds": [
+     "zero-shot"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.8903395329636749,
+      "lo": 0.833106910663098,
+      "hi": 0.9335292547744463,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.8888930261494656,
+      "lo": 0.8406407826891438,
+      "hi": 0.932444899474722,
+      "dropped": 0
+     },
+     "nf_auprc_pooled": {
+      "point": 0.18050057843453327,
+      "lo": 0.13114858439480268,
+      "hi": 0.24364279066546268,
+      "dropped": 0
+     },
+     "nf_auprc_fold": {
+      "point": 0.19642525665068014,
+      "lo": 0.14722904592772248,
+      "hi": 0.25107225189457194,
+      "dropped": 0
+     }
+    },
+    "minus Length-only": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.009237122653333651,
+       "lo": -0.015849089198955255,
+       "hi": 0.032445572867650437,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.001242907910771418,
+       "lo": -0.030936958060497986,
+       "hi": 0.03103674098916861,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    },
+    "minus Length + surface features": {
+     "auprc_pooled": {
+      "diff": {
+       "point": 0.017799474691851613,
+       "lo": -0.012250780355223357,
+       "hi": 0.05005990398010964,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "auprc_fold": {
+      "diff": {
+       "point": 0.010114187363745808,
+       "lo": -0.02565356198298923,
+       "hi": 0.04177562931324573,
+       "dropped": 0
+      },
+      "k_ahead": 0,
+      "k_behind": 0,
+      "k_of": 1,
+      "verdict": "level"
+     },
+     "verdict_changes": false
+    }
+   },
+   "Length-only": {
+    "seeds": [
+     "fit"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.8811024103103412,
+      "lo": 0.8302595536814562,
+      "hi": 0.9257691203926433,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.8876501182386942,
+      "lo": 0.8464481116107714,
+      "hi": 0.9226764427056681,
+      "dropped": 0
+     },
+     "nf_auprc_pooled": {
+      "point": 0.1676784778251484,
+      "lo": 0.1261030723053616,
+      "hi": 0.21761249523678605,
+      "dropped": 0
+     },
+     "nf_auprc_fold": {
+      "point": 0.180813447641966,
+      "lo": 0.12694244071594138,
+      "hi": 0.23710109834885865,
+      "dropped": 0
+     }
+    }
+   },
+   "Length + surface features": {
+    "seeds": [
+     "fit"
+    ],
+    "values": {
+     "auprc_pooled": {
+      "point": 0.8725400582718232,
+      "lo": 0.817187506890853,
+      "hi": 0.924567152534259,
+      "dropped": 0
+     },
+     "auprc_fold": {
+      "point": 0.8787788387857198,
+      "lo": 0.8342077783347747,
+      "hi": 0.922207663207551,
+      "dropped": 0
+     },
+     "nf_auprc_pooled": {
+      "point": 0.16899665431943578,
+      "lo": 0.12554786208392968,
+      "hi": 0.22057837763392532,
+      "dropped": 0
+     },
+     "nf_auprc_fold": {
+      "point": 0.1897900013143467,
+      "lo": 0.13503365214919397,
+      "hi": 0.2481689535159824,
+      "dropped": 0
+     }
+    }
+   }
+  }
+ }
+}

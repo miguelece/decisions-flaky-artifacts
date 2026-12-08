@@ -1,0 +1,2291 @@
+{
+ "flakyfix_rows": 562,
+ "flakyfix_tests": 558,
+ "match": {
+  "project": 459,
+  "no IDoFT flaky row": 102,
+  "name only": 1
+ },
+ "matched_idoft_rows": 438,
+ "matched_not_scored": [
+  "idoft-00223",
+  "idoft-00224",
+  "idoft-00225",
+  "idoft-00226",
+  "idoft-00938",
+  "idoft-01411",
+  "idoft-01487",
+  "idoft-01488",
+  "idoft-01992",
+  "idoft-02281",
+  "idoft-02282",
+  "idoft-02283",
+  "idoft-02284",
+  "idoft-02288",
+  "idoft-02289",
+  "idoft-02290",
+  "idoft-02291",
+  "idoft-02292",
+  "idoft-02293",
+  "idoft-02294",
+  "idoft-02298",
+  "idoft-02299",
+  "idoft-02300",
+  "idoft-02301",
+  "idoft-02302"
+ ],
+ "groups": {
+  "change_assertion": 132,
+  "reset_variable": 82,
+  "change_condition": 76,
+  "change_data_structure": 65,
+  "handle_exceptions": 43,
+  "reorder_data": 35,
+  "reorder_parameters": 28,
+  "misc": 23,
+  "change_data_format": 18,
+  "call_static_method": 9,
+  "string_matching": 5,
+  "change_timezone": 3,
+  "sleep": 3,
+  "set_timeout": 2,
+  "(single-category)": 354,
+  "(all matched)": 438,
+  "(IDoFT flaky, not in FlakyFix)": 2690
+ },
+ "small": [
+  "call_static_method",
+  "string_matching",
+  "change_timezone",
+  "sleep",
+  "set_timeout"
+ ],
+ "models": {
+  "codebert_ce_idoft": {
+   "seeds": [
+    42
+   ],
+   "per_seed": {
+    "42": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.8640122384555257,
+      "platt": 0.7763496759339724,
+      "platt_ge_half": 0.9772727272727273
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.8736715316499023,
+      "platt": 0.8153046529027502,
+      "platt_ge_half": 0.958904109589041
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.87664600888953,
+      "platt": 0.8124298936108686,
+      "platt_ge_half": 0.96045197740113
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9356254838624883,
+      "platt": 0.9115230536851572,
+      "platt_ge_half": 0.975609756097561
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.8879382025923787,
+      "platt": 0.8180941029843962,
+      "platt_ge_half": 0.9868421052631579
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.9250064729295702,
+      "platt": 0.8091966256976167,
+      "platt_ge_half": 1.0
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.9562575200846126,
+      "platt": 0.8393319009736401,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.8613188682293998,
+      "platt": 0.798231066086553,
+      "platt_ge_half": 0.9230769230769231
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.8452921262692238,
+      "platt": 0.8605881916073099,
+      "platt_ge_half": 0.9302325581395349
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.8183251251169381,
+      "platt": 0.7668327579662443,
+      "platt_ge_half": 0.8571428571428571
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.9033208448178208,
+      "platt": 0.8119435210286773,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.7208376711153498,
+      "platt": 0.7810278768484672,
+      "platt_ge_half": 1.0
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.48142382527734034,
+      "platt": 0.6423371581940002,
+      "platt_ge_half": 0.6666666666666666
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.855262822676648,
+      "platt": 0.7960524529632267,
+      "platt_ge_half": 0.9130434782608695
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9849851425489522,
+      "platt": 0.8976971802686149,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9665343893513493,
+      "platt": 0.9076290105252386,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9530252391314175,
+      "platt": 0.8994070692785984,
+      "platt_ge_half": 0.9947955390334573
+     }
+    }
+   },
+   "mean": {
+    "change_assertion": {
+     "raw": 0.8640122384555257,
+     "platt": 0.7763496759339724,
+     "platt_ge_half": 0.9772727272727273
+    },
+    "reset_variable": {
+     "raw": 0.9356254838624883,
+     "platt": 0.9115230536851572,
+     "platt_ge_half": 0.975609756097561
+    },
+    "change_condition": {
+     "raw": 0.8879382025923787,
+     "platt": 0.8180941029843962,
+     "platt_ge_half": 0.9868421052631579
+    },
+    "change_data_structure": {
+     "raw": 0.8613188682293998,
+     "platt": 0.798231066086553,
+     "platt_ge_half": 0.9230769230769231
+    },
+    "handle_exceptions": {
+     "raw": 0.8452921262692238,
+     "platt": 0.8605881916073099,
+     "platt_ge_half": 0.9302325581395349
+    },
+    "reorder_data": {
+     "raw": 0.8183251251169381,
+     "platt": 0.7668327579662443,
+     "platt_ge_half": 0.8571428571428571
+    },
+    "reorder_parameters": {
+     "raw": 0.9033208448178208,
+     "platt": 0.8119435210286773,
+     "platt_ge_half": 1.0
+    },
+    "misc": {
+     "raw": 0.855262822676648,
+     "platt": 0.7960524529632267,
+     "platt_ge_half": 0.9130434782608695
+    },
+    "change_data_format": {
+     "raw": 0.7208376711153498,
+     "platt": 0.7810278768484672,
+     "platt_ge_half": 1.0
+    },
+    "call_static_method": {
+     "raw": 0.9562575200846126,
+     "platt": 0.8393319009736401,
+     "platt_ge_half": 1.0
+    },
+    "string_matching": {
+     "raw": 0.9250064729295702,
+     "platt": 0.8091966256976167,
+     "platt_ge_half": 1.0
+    },
+    "change_timezone": {
+     "raw": 0.48142382527734034,
+     "platt": 0.6423371581940002,
+     "platt_ge_half": 0.6666666666666666
+    },
+    "sleep": {
+     "raw": 0.9665343893513493,
+     "platt": 0.9076290105252386,
+     "platt_ge_half": 1.0
+    },
+    "set_timeout": {
+     "raw": 0.9849851425489522,
+     "platt": 0.8976971802686149,
+     "platt_ge_half": 1.0
+    },
+    "(single-category)": {
+     "raw": 0.87664600888953,
+     "platt": 0.8124298936108686,
+     "platt_ge_half": 0.96045197740113
+    },
+    "(all matched)": {
+     "raw": 0.8736715316499023,
+     "platt": 0.8153046529027502,
+     "platt_ge_half": 0.958904109589041
+    },
+    "(IDoFT flaky, not in FlakyFix)": {
+     "raw": 0.9530252391314175,
+     "platt": 0.8994070692785984,
+     "platt_ge_half": 0.9947955390334573
+    }
+   }
+  },
+  "laya512_ce_idoft": {
+   "seeds": [
+    42
+   ],
+   "per_seed": {
+    "42": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.9078067921540413,
+      "platt": 0.8028592251830114,
+      "platt_ge_half": 0.9848484848484849
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.9113130282627213,
+      "platt": 0.8210668019716136,
+      "platt_ge_half": 0.9703196347031964
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.9104619605711004,
+      "platt": 0.8174803516235593,
+      "platt_ge_half": 0.9661016949152542
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9850507738290807,
+      "platt": 0.9478648755832584,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.8957888698991114,
+      "platt": 0.8034932264207664,
+      "platt_ge_half": 0.9868421052631579
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.9603184811235055,
+      "platt": 0.8626356796965592,
+      "platt_ge_half": 1.0
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.8775704975184568,
+      "platt": 0.8539823353125588,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.8885138182754897,
+      "platt": 0.7979267021505771,
+      "platt_ge_half": 0.9692307692307692
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.9438108072264285,
+      "platt": 0.8989129518939298,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.8302642177466498,
+      "platt": 0.7000561640916285,
+      "platt_ge_half": 0.8857142857142857
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.8624909685970455,
+      "platt": 0.7417947179770266,
+      "platt_ge_half": 0.9642857142857143
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.9108843555319156,
+      "platt": 0.7659510214370445,
+      "platt_ge_half": 0.9444444444444444
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.86394291121041,
+      "platt": 0.8010992952207272,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.9034633918774454,
+      "platt": 0.7855517225434114,
+      "platt_ge_half": 0.8695652173913043
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9901598568099199,
+      "platt": 0.9071493374120622,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9845656219849821,
+      "platt": 0.9163231990222744,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9367799881801655,
+      "platt": 0.8759579306636357,
+      "platt_ge_half": 0.9936802973977695
+     }
+    }
+   },
+   "mean": {
+    "change_assertion": {
+     "raw": 0.9078067921540413,
+     "platt": 0.8028592251830114,
+     "platt_ge_half": 0.9848484848484849
+    },
+    "reset_variable": {
+     "raw": 0.9850507738290807,
+     "platt": 0.9478648755832584,
+     "platt_ge_half": 1.0
+    },
+    "change_condition": {
+     "raw": 0.8957888698991114,
+     "platt": 0.8034932264207664,
+     "platt_ge_half": 0.9868421052631579
+    },
+    "change_data_structure": {
+     "raw": 0.8885138182754897,
+     "platt": 0.7979267021505771,
+     "platt_ge_half": 0.9692307692307692
+    },
+    "handle_exceptions": {
+     "raw": 0.9438108072264285,
+     "platt": 0.8989129518939298,
+     "platt_ge_half": 1.0
+    },
+    "reorder_data": {
+     "raw": 0.8302642177466498,
+     "platt": 0.7000561640916285,
+     "platt_ge_half": 0.8857142857142857
+    },
+    "reorder_parameters": {
+     "raw": 0.8624909685970455,
+     "platt": 0.7417947179770266,
+     "platt_ge_half": 0.9642857142857143
+    },
+    "misc": {
+     "raw": 0.9034633918774454,
+     "platt": 0.7855517225434114,
+     "platt_ge_half": 0.8695652173913043
+    },
+    "change_data_format": {
+     "raw": 0.9108843555319156,
+     "platt": 0.7659510214370445,
+     "platt_ge_half": 0.9444444444444444
+    },
+    "call_static_method": {
+     "raw": 0.8775704975184568,
+     "platt": 0.8539823353125588,
+     "platt_ge_half": 1.0
+    },
+    "string_matching": {
+     "raw": 0.9603184811235055,
+     "platt": 0.8626356796965592,
+     "platt_ge_half": 1.0
+    },
+    "change_timezone": {
+     "raw": 0.86394291121041,
+     "platt": 0.8010992952207272,
+     "platt_ge_half": 1.0
+    },
+    "sleep": {
+     "raw": 0.9845656219849821,
+     "platt": 0.9163231990222744,
+     "platt_ge_half": 1.0
+    },
+    "set_timeout": {
+     "raw": 0.9901598568099199,
+     "platt": 0.9071493374120622,
+     "platt_ge_half": 1.0
+    },
+    "(single-category)": {
+     "raw": 0.9104619605711004,
+     "platt": 0.8174803516235593,
+     "platt_ge_half": 0.9661016949152542
+    },
+    "(all matched)": {
+     "raw": 0.9113130282627213,
+     "platt": 0.8210668019716136,
+     "platt_ge_half": 0.9703196347031964
+    },
+    "(IDoFT flaky, not in FlakyFix)": {
+     "raw": 0.9367799881801655,
+     "platt": 0.8759579306636357,
+     "platt_ge_half": 0.9936802973977695
+    }
+   }
+  },
+  "laya512_rlcd_advnone_idoft": {
+   "seeds": [
+    42
+   ],
+   "per_seed": {
+    "42": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.89885208980633,
+      "platt": 0.7963531899328616,
+      "platt_ge_half": 1.0
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.9105496621369519,
+      "platt": 0.8316297399571655,
+      "platt_ge_half": 0.9840182648401826
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.910284984382524,
+      "platt": 0.8280910533487141,
+      "platt_ge_half": 0.980225988700565
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9862633783895823,
+      "platt": 0.9504701640006988,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.8842199219388576,
+      "platt": 0.8006833531833645,
+      "platt_ge_half": 0.9736842105263158
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.8565257621851528,
+      "platt": 0.7543148428304998,
+      "platt_ge_half": 0.8
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.9042156386754782,
+      "platt": 0.8132858396029288,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.8772179958568995,
+      "platt": 0.7868049183635636,
+      "platt_ge_half": 0.9384615384615385
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.9402883190298528,
+      "platt": 0.8955008769515476,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.854790441624274,
+      "platt": 0.770024833603244,
+      "platt_ge_half": 1.0
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.9364554168034384,
+      "platt": 0.8622856454446562,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.8701808765543795,
+      "platt": 0.8068383770532581,
+      "platt_ge_half": 1.0
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.9425144511590412,
+      "platt": 0.8728133255744509,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.921262095366752,
+      "platt": 0.8609671392823941,
+      "platt_ge_half": 1.0
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9771592874993238,
+      "platt": 0.9241509064729552,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9449031207614204,
+      "platt": 0.8312469805407786,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9495112320334617,
+      "platt": 0.8940101856076449,
+      "platt_ge_half": 0.9933085501858736
+     }
+    }
+   },
+   "mean": {
+    "change_assertion": {
+     "raw": 0.89885208980633,
+     "platt": 0.7963531899328616,
+     "platt_ge_half": 1.0
+    },
+    "reset_variable": {
+     "raw": 0.9862633783895823,
+     "platt": 0.9504701640006988,
+     "platt_ge_half": 1.0
+    },
+    "change_condition": {
+     "raw": 0.8842199219388576,
+     "platt": 0.8006833531833645,
+     "platt_ge_half": 0.9736842105263158
+    },
+    "change_data_structure": {
+     "raw": 0.8772179958568995,
+     "platt": 0.7868049183635636,
+     "platt_ge_half": 0.9384615384615385
+    },
+    "handle_exceptions": {
+     "raw": 0.9402883190298528,
+     "platt": 0.8955008769515476,
+     "platt_ge_half": 1.0
+    },
+    "reorder_data": {
+     "raw": 0.854790441624274,
+     "platt": 0.770024833603244,
+     "platt_ge_half": 1.0
+    },
+    "reorder_parameters": {
+     "raw": 0.9364554168034384,
+     "platt": 0.8622856454446562,
+     "platt_ge_half": 1.0
+    },
+    "misc": {
+     "raw": 0.921262095366752,
+     "platt": 0.8609671392823941,
+     "platt_ge_half": 1.0
+    },
+    "change_data_format": {
+     "raw": 0.8701808765543795,
+     "platt": 0.8068383770532581,
+     "platt_ge_half": 1.0
+    },
+    "call_static_method": {
+     "raw": 0.9042156386754782,
+     "platt": 0.8132858396029288,
+     "platt_ge_half": 1.0
+    },
+    "string_matching": {
+     "raw": 0.8565257621851528,
+     "platt": 0.7543148428304998,
+     "platt_ge_half": 0.8
+    },
+    "change_timezone": {
+     "raw": 0.9425144511590412,
+     "platt": 0.8728133255744509,
+     "platt_ge_half": 1.0
+    },
+    "sleep": {
+     "raw": 0.9449031207614204,
+     "platt": 0.8312469805407786,
+     "platt_ge_half": 1.0
+    },
+    "set_timeout": {
+     "raw": 0.9771592874993238,
+     "platt": 0.9241509064729552,
+     "platt_ge_half": 1.0
+    },
+    "(single-category)": {
+     "raw": 0.910284984382524,
+     "platt": 0.8280910533487141,
+     "platt_ge_half": 0.980225988700565
+    },
+    "(all matched)": {
+     "raw": 0.9105496621369519,
+     "platt": 0.8316297399571655,
+     "platt_ge_half": 0.9840182648401826
+    },
+    "(IDoFT flaky, not in FlakyFix)": {
+     "raw": 0.9495112320334617,
+     "platt": 0.8940101856076449,
+     "platt_ge_half": 0.9933085501858736
+    }
+   }
+  },
+  "kev4b_idoft_xfb": {
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "per_seed": {
+    "42": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.8365923321680618,
+      "platt": 0.6833008339518687,
+      "platt_ge_half": 0.75
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.9268102978272381,
+      "platt": 0.8153407208010952,
+      "platt_ge_half": 0.91324200913242
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.9156963700047963,
+      "platt": 0.79973336367121,
+      "platt_ge_half": 0.8926553672316384
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9855568256047249,
+      "platt": 0.9376406062793398,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.954779037584879,
+      "platt": 0.8244554174685362,
+      "platt_ge_half": 0.9736842105263158
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.8638019199824963,
+      "platt": 0.7114052370671546,
+      "platt_ge_half": 0.8
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.9796017216789331,
+      "platt": 0.8912330090987101,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.9570948113836847,
+      "platt": 0.8609933867053304,
+      "platt_ge_half": 0.9692307692307692
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.9807687977099121,
+      "platt": 0.9235646294723817,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.9420489681532548,
+      "platt": 0.7987322939089394,
+      "platt_ge_half": 1.0
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.9841188968483666,
+      "platt": 0.8946810996896106,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.9664927333923897,
+      "platt": 0.836511974661773,
+      "platt_ge_half": 1.0
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.9727844882151233,
+      "platt": 0.9145138586824134,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.9786062494781823,
+      "platt": 0.8886794749137021,
+      "platt_ge_half": 1.0
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9948774543170864,
+      "platt": 0.9109139710136075,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9972879784691907,
+      "platt": 0.9403809419624332,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9755369271013603,
+      "platt": 0.9037402759774175,
+      "platt_ge_half": 0.9799256505576208
+     }
+    },
+    "43": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.9652351052088995,
+      "platt": 0.8416746139309336,
+      "platt_ge_half": 1.0
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.9573245021094943,
+      "platt": 0.86317630362073,
+      "platt_ge_half": 0.9885844748858448
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.9567828026760996,
+      "platt": 0.8596287235691987,
+      "platt_ge_half": 0.9858757062146892
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9840423471048689,
+      "platt": 0.9653450206491774,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.9462159960653601,
+      "platt": 0.8271641239943357,
+      "platt_ge_half": 0.9868421052631579
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.8875648948656251,
+      "platt": 0.686545456209965,
+      "platt_ge_half": 0.8
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.9222169453871457,
+      "platt": 0.7537748354919435,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.935103162857036,
+      "platt": 0.8418896946864873,
+      "platt_ge_half": 0.9538461538461539
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.9749473718446758,
+      "platt": 0.9475481176240351,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.9416830191534704,
+      "platt": 0.8457543657878559,
+      "platt_ge_half": 1.0
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.9552621850914315,
+      "platt": 0.8454463229416634,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.9118457298578595,
+      "platt": 0.753834822127507,
+      "platt_ge_half": 1.0
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.9472422468712823,
+      "platt": 0.9128763240732328,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.9712437181441222,
+      "platt": 0.8855559514093304,
+      "platt_ge_half": 1.0
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9986709743781093,
+      "platt": 0.9490394685554263,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9977464320873747,
+      "platt": 0.9448884468155989,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9716882173203938,
+      "platt": 0.9149521441611512,
+      "platt_ge_half": 0.9802973977695167
+     }
+    },
+    "44": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.9569087440206333,
+      "platt": 0.7628867131736811,
+      "platt_ge_half": 0.8939393939393939
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.959520836184741,
+      "platt": 0.8357208194153366,
+      "platt_ge_half": 0.9429223744292238
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.9565966756616873,
+      "platt": 0.828994400513319,
+      "platt_ge_half": 0.9378531073446328
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9843854087158407,
+      "platt": 0.9421319244952978,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.9465789762254843,
+      "platt": 0.8024823937173093,
+      "platt_ge_half": 0.9078947368421053
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.9304092116291398,
+      "platt": 0.7045259716206543,
+      "platt_ge_half": 0.8
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.9864525952327736,
+      "platt": 0.8831222734251262,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.95778163429895,
+      "platt": 0.8502068895083611,
+      "platt_ge_half": 0.9384615384615385
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.9771919809102644,
+      "platt": 0.911948257384434,
+      "platt_ge_half": 0.9767441860465116
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.9650153614940334,
+      "platt": 0.8390333328065775,
+      "platt_ge_half": 0.9714285714285714
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.9881136055942388,
+      "platt": 0.8992063675472795,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.8491959215742274,
+      "platt": 0.7161464488783357,
+      "platt_ge_half": 1.0
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.9783926526166583,
+      "platt": 0.9313289943672789,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.971473719583278,
+      "platt": 0.8876813683131878,
+      "platt_ge_half": 1.0
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9970705027961105,
+      "platt": 0.931000301225863,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9980778233609566,
+      "platt": 0.9635413765125765,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9779439266113111,
+      "platt": 0.910317806755075,
+      "platt_ge_half": 0.9754646840148699
+     }
+    }
+   },
+   "mean": {
+    "change_assertion": {
+     "raw": 0.9195787271325315,
+     "platt": 0.7626207203521611,
+     "platt_ge_half": 0.8813131313131314
+    },
+    "reset_variable": {
+     "raw": 0.9846615271418115,
+     "platt": 0.9483725171412717,
+     "platt_ge_half": 1.0
+    },
+    "change_condition": {
+     "raw": 0.949191336625241,
+     "platt": 0.8180339783933938,
+     "platt_ge_half": 0.956140350877193
+    },
+    "change_data_structure": {
+     "raw": 0.9499932028465569,
+     "platt": 0.8510299903000597,
+     "platt_ge_half": 0.9538461538461539
+    },
+    "handle_exceptions": {
+     "raw": 0.9776360501549508,
+     "platt": 0.9276870014936169,
+     "platt_ge_half": 0.9922480620155039
+    },
+    "reorder_data": {
+     "raw": 0.949582449600253,
+     "platt": 0.8278399975011244,
+     "platt_ge_half": 0.9904761904761905
+    },
+    "reorder_parameters": {
+     "raw": 0.9758315625113457,
+     "platt": 0.8797779300595178,
+     "platt_ge_half": 1.0
+    },
+    "misc": {
+     "raw": 0.9737745624018608,
+     "platt": 0.8873055982120733,
+     "platt_ge_half": 1.0
+    },
+    "change_data_format": {
+     "raw": 0.9091781282748256,
+     "platt": 0.7688310818892052,
+     "platt_ge_half": 1.0
+    },
+    "call_static_method": {
+     "raw": 0.9627570874329509,
+     "platt": 0.8427100393385932,
+     "platt_ge_half": 1.0
+    },
+    "string_matching": {
+     "raw": 0.8939253421590871,
+     "platt": 0.7008255549659247,
+     "platt_ge_half": 0.8000000000000002
+    },
+    "change_timezone": {
+     "raw": 0.9661397959010213,
+     "platt": 0.9195730590409751,
+     "platt_ge_half": 1.0
+    },
+    "sleep": {
+     "raw": 0.9977040779725073,
+     "platt": 0.9496035884302029,
+     "platt_ge_half": 1.0
+    },
+    "set_timeout": {
+     "raw": 0.9968729771637688,
+     "platt": 0.9303179135982989,
+     "platt_ge_half": 1.0
+    },
+    "(single-category)": {
+     "raw": 0.9430252827808611,
+     "platt": 0.8294521625845759,
+     "platt_ge_half": 0.9387947269303201
+    },
+    "(all matched)": {
+     "raw": 0.9478852120404911,
+     "platt": 0.838079281279054,
+     "platt_ge_half": 0.9482496194824962
+    },
+    "(IDoFT flaky, not in FlakyFix)": {
+     "raw": 0.9750563570110217,
+     "platt": 0.9096700756312147,
+     "platt_ge_half": 0.9785625774473358
+    }
+   }
+  },
+  "codebert_focal_idoft_xfb": {
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "per_seed": {
+    "42": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.4292606685680336,
+      "platt": 0.773124910039141,
+      "platt_ge_half": 0.9772727272727273
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.47104902645528385,
+      "platt": 0.8207778667315918,
+      "platt_ge_half": 0.9634703196347032
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.4743746501060423,
+      "platt": 0.8156947680065774,
+      "platt_ge_half": 0.9661016949152542
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.5100896452166248,
+      "platt": 0.9163363526825609,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.4518527928152749,
+      "platt": 0.8017147525744246,
+      "platt_ge_half": 0.9342105263157895
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.5749273383649953,
+      "platt": 0.8116965702556573,
+      "platt_ge_half": 1.0
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.22186009316186478,
+      "platt": 0.5372344489786245,
+      "platt_ge_half": 0.5555555555555556
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.449366778347718,
+      "platt": 0.8041150654835725,
+      "platt_ge_half": 0.9692307692307692
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.4417653199350717,
+      "platt": 0.8773156914624974,
+      "platt_ge_half": 0.9767441860465116
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.3983837413972417,
+      "platt": 0.7568703460768185,
+      "platt_ge_half": 0.9142857142857143
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.6861928593055197,
+      "platt": 0.9022741956452867,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.4283189508405868,
+      "platt": 0.8311088065995942,
+      "platt_ge_half": 0.8888888888888888
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.46810978310380874,
+      "platt": 0.8962001931510771,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.6058178953980334,
+      "platt": 0.9032729970678801,
+      "platt_ge_half": 1.0
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.6998304009500167,
+      "platt": 0.8821570553241376,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.7035882942864916,
+      "platt": 0.9155966588987324,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.6300969405881002,
+      "platt": 0.8935582035476108,
+      "platt_ge_half": 0.9866171003717472
+     }
+    },
+    "43": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.27614093220994607,
+      "platt": 0.7133008837586072,
+      "platt_ge_half": 0.9621212121212122
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.35988867454962986,
+      "platt": 0.7971253332850267,
+      "platt_ge_half": 0.9703196347031964
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.3524708053997283,
+      "platt": 0.7934909543228986,
+      "platt_ge_half": 0.9717514124293786
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.5718125448681284,
+      "platt": 0.9515901169987376,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.3081739042706144,
+      "platt": 0.761727011943217,
+      "platt_ge_half": 0.9736842105263158
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.23395585738816216,
+      "platt": 0.735877151686116,
+      "platt_ge_half": 1.0
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.37787012620311067,
+      "platt": 0.850198540357622,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.31572888717577197,
+      "platt": 0.783380109422383,
+      "platt_ge_half": 0.9538461538461539
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.512494433462803,
+      "platt": 0.9071391921589549,
+      "platt_ge_half": 0.9767441860465116
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.34494985495275216,
+      "platt": 0.8113818144774464,
+      "platt_ge_half": 1.0
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.3022272132886729,
+      "platt": 0.758994722936997,
+      "platt_ge_half": 0.9285714285714286
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.2609339563825351,
+      "platt": 0.7477655150708515,
+      "platt_ge_half": 1.0
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.3510271673389118,
+      "platt": 0.5956273182500175,
+      "platt_ge_half": 0.3333333333333333
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.3805818277589579,
+      "platt": 0.7951867867146017,
+      "platt_ge_half": 0.9565217391304348
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.436841497017495,
+      "platt": 0.9242275775311055,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.5077252461493756,
+      "platt": 0.9499611879975912,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.47692607518671903,
+      "platt": 0.9024582330986599,
+      "platt_ge_half": 0.995539033457249
+     }
+    },
+    "44": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.3626636585881675,
+      "platt": 0.750743752070908,
+      "platt_ge_half": 0.9545454545454546
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.43931108129651186,
+      "platt": 0.8098118943528664,
+      "platt_ge_half": 0.958904109589041
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.4436667878415977,
+      "platt": 0.8106761647175332,
+      "platt_ge_half": 0.96045197740113
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.5579251336899349,
+      "platt": 0.9323015276559155,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.41849490165888714,
+      "platt": 0.7888027465830733,
+      "platt_ge_half": 0.9605263157894737
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.48304222864528007,
+      "platt": 0.7474695448264936,
+      "platt_ge_half": 0.8
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.4627123456572486,
+      "platt": 0.8282647467671931,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.4040468580192807,
+      "platt": 0.7737358538516229,
+      "platt_ge_half": 0.9538461538461539
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.46874481703813237,
+      "platt": 0.8728339492101029,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.4076001034991874,
+      "platt": 0.7853392722588405,
+      "platt_ge_half": 0.9428571428571428
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.5295929245387341,
+      "platt": 0.8552265949423683,
+      "platt_ge_half": 0.9285714285714286
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.2911808614340478,
+      "platt": 0.6726226204076695,
+      "platt_ge_half": 0.8888888888888888
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.4483023602679122,
+      "platt": 0.8622335305291654,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.4902357082789811,
+      "platt": 0.8120751390853023,
+      "platt_ge_half": 0.8695652173913043
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.6682220985438886,
+      "platt": 0.9012827357414869,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.6482669184344919,
+      "platt": 0.9290389227645991,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.587936695142605,
+      "platt": 0.9006589157197744,
+      "platt_ge_half": 0.9940520446096655
+     }
+    }
+   },
+   "mean": {
+    "change_assertion": {
+     "raw": 0.35602175312204903,
+     "platt": 0.7457231819562188,
+     "platt_ge_half": 0.9646464646464646
+    },
+    "reset_variable": {
+     "raw": 0.546609107924896,
+     "platt": 0.9334093324457381,
+     "platt_ge_half": 1.0
+    },
+    "change_condition": {
+     "raw": 0.39284053291492543,
+     "platt": 0.7840815037002383,
+     "platt_ge_half": 0.956140350877193
+    },
+    "change_data_structure": {
+     "raw": 0.3897141745142569,
+     "platt": 0.7870770095858596,
+     "platt_ge_half": 0.958974358974359
+    },
+    "handle_exceptions": {
+     "raw": 0.4743348568120023,
+     "platt": 0.885762944277185,
+     "platt_ge_half": 0.9844961240310077
+    },
+    "reorder_data": {
+     "raw": 0.38364456661639373,
+     "platt": 0.7845304776043683,
+     "platt_ge_half": 0.9523809523809522
+    },
+    "reorder_parameters": {
+     "raw": 0.5060043323776422,
+     "platt": 0.8388318378415507,
+     "platt_ge_half": 0.9523809523809524
+    },
+    "misc": {
+     "raw": 0.4922118104786575,
+     "platt": 0.8368449742892613,
+     "platt_ge_half": 0.9420289855072465
+    },
+    "change_data_format": {
+     "raw": 0.3268112562190566,
+     "platt": 0.7504989806927052,
+     "platt_ge_half": 0.9259259259259259
+    },
+    "call_static_method": {
+     "raw": 0.35414752167407465,
+     "platt": 0.7385659120344799,
+     "platt_ge_half": 0.8518518518518517
+    },
+    "string_matching": {
+     "raw": 0.4306418081328125,
+     "platt": 0.765014422256089,
+     "platt_ge_half": 0.9333333333333332
+    },
+    "change_timezone": {
+     "raw": 0.4224797702368776,
+     "platt": 0.7846870139767533,
+     "platt_ge_half": 0.7777777777777777
+    },
+    "sleep": {
+     "raw": 0.6198601529567864,
+     "platt": 0.9315322565536409,
+     "platt_ge_half": 1.0
+    },
+    "set_timeout": {
+     "raw": 0.6016313321704668,
+     "platt": 0.9025557895322432,
+     "platt_ge_half": 1.0
+    },
+    "(single-category)": {
+     "raw": 0.42350408111578947,
+     "platt": 0.8066206290156698,
+     "platt_ge_half": 0.9661016949152543
+    },
+    "(all matched)": {
+     "raw": 0.42341626076714184,
+     "platt": 0.8092383647898282,
+     "platt_ge_half": 0.9642313546423136
+    },
+    "(IDoFT flaky, not in FlakyFix)": {
+     "raw": 0.564986570305808,
+     "platt": 0.8988917841220151,
+     "platt_ge_half": 0.9920693928128873
+    }
+   }
+  },
+  "laya512_ce_idoft_xfb": {
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "per_seed": {
+    "42": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.829105643029977,
+      "platt": 0.7853159830654644,
+      "platt_ge_half": 0.9772727272727273
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.8810063813133785,
+      "platt": 0.8039270047629057,
+      "platt_ge_half": 0.9611872146118722
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.8765219029821334,
+      "platt": 0.8007257106093726,
+      "platt_ge_half": 0.9576271186440678
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9891728841981898,
+      "platt": 0.92519691473035,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.8708315115026464,
+      "platt": 0.7613750934849964,
+      "platt_ge_half": 0.9868421052631579
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.9446905832505621,
+      "platt": 0.8085651711295986,
+      "platt_ge_half": 1.0
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.926354090775566,
+      "platt": 0.7820879923324005,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.8671241159533012,
+      "platt": 0.8064793812579908,
+      "platt_ge_half": 0.9538461538461539
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.9704420401430195,
+      "platt": 0.8984710535113117,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.7804289103752967,
+      "platt": 0.7143397515185411,
+      "platt_ge_half": 0.9714285714285714
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.8950203059218305,
+      "platt": 0.7790284384520049,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.8009311888197916,
+      "platt": 0.5752490380138946,
+      "platt_ge_half": 0.5555555555555556
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.9695850482462687,
+      "platt": 0.8498378874992752,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.9037437946675639,
+      "platt": 0.8036269195841896,
+      "platt_ge_half": 0.8695652173913043
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9856460770933873,
+      "platt": 0.944136819509658,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9292355631099509,
+      "platt": 0.9114864920082265,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9468953578101493,
+      "platt": 0.8951616878191705,
+      "platt_ge_half": 0.9944237918215614
+     }
+    },
+    "43": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.8002009797219386,
+      "platt": 0.7432454298462084,
+      "platt_ge_half": 0.9924242424242424
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.8464131808434574,
+      "platt": 0.7958719511933947,
+      "platt_ge_half": 0.9908675799086758
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.8479373033659883,
+      "platt": 0.7914145514425337,
+      "platt_ge_half": 0.9887005649717514
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9512237419114283,
+      "platt": 0.9315243424453916,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.7901221466140743,
+      "platt": 0.7498032984472701,
+      "platt_ge_half": 1.0
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.6221044393405378,
+      "platt": 0.6656792113099103,
+      "platt_ge_half": 1.0
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.6906595419726688,
+      "platt": 0.5693315607414893,
+      "platt_ge_half": 0.8888888888888888
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.8297584801648713,
+      "platt": 0.768248830940203,
+      "platt_ge_half": 0.9692307692307692
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.9223283964631559,
+      "platt": 0.8972438662242347,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.8704709400586507,
+      "platt": 0.7922729417823167,
+      "platt_ge_half": 1.0
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.8765208853391692,
+      "platt": 0.7857620790458014,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.7636893457154083,
+      "platt": 0.7839539190080352,
+      "platt_ge_half": 1.0
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.9368435176823441,
+      "platt": 0.9080539911530563,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.8690819526379809,
+      "platt": 0.8262223197781075,
+      "platt_ge_half": 1.0
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.982645221108768,
+      "platt": 0.9678148094219043,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9569175155392137,
+      "platt": 0.8968251072268795,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9286052617395906,
+      "platt": 0.8934233008409107,
+      "platt_ge_half": 0.9947955390334573
+     }
+    },
+    "44": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.8462748912230909,
+      "platt": 0.8023579532335088,
+      "platt_ge_half": 1.0
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.877380415092923,
+      "platt": 0.816133897306824,
+      "platt_ge_half": 0.9954337899543378
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.878810311375445,
+      "platt": 0.8148302541942952,
+      "platt_ge_half": 0.9943502824858758
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9883377389145263,
+      "platt": 0.9512880769404278,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.8466789158422854,
+      "platt": 0.7718133196348955,
+      "platt_ge_half": 1.0
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.6671948787811158,
+      "platt": 0.5983331499105081,
+      "platt_ge_half": 1.0
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.9294310558475567,
+      "platt": 0.7469645765779188,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.8509594723106958,
+      "platt": 0.7871118027118721,
+      "platt_ge_half": 0.9846153846153847
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.9322131003478275,
+      "platt": 0.8901852138952622,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.8034653238010377,
+      "platt": 0.7288643430510322,
+      "platt_ge_half": 1.0
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.9292919468312882,
+      "platt": 0.8166557267683284,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.7680076572669415,
+      "platt": 0.7074055276568134,
+      "platt_ge_half": 1.0
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.9597148185898695,
+      "platt": 0.8922491684737359,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.8491483019540899,
+      "platt": 0.788276085798848,
+      "platt_ge_half": 0.9565217391304348
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9558829122306027,
+      "platt": 0.8959479218357989,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.8936154533145028,
+      "platt": 0.8712339765290809,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9367631698746893,
+      "platt": 0.8868307933063737,
+      "platt_ge_half": 0.9947955390334573
+     }
+    }
+   },
+   "mean": {
+    "change_assertion": {
+     "raw": 0.8251938379916689,
+     "platt": 0.7769731220483939,
+     "platt_ge_half": 0.98989898989899
+    },
+    "reset_variable": {
+     "raw": 0.9762447883413815,
+     "platt": 0.9360031113720565,
+     "platt_ge_half": 1.0
+    },
+    "change_condition": {
+     "raw": 0.835877524653002,
+     "platt": 0.760997237189054,
+     "platt_ge_half": 0.9956140350877193
+    },
+    "change_data_structure": {
+     "raw": 0.8492806894762895,
+     "platt": 0.787280004970022,
+     "platt_ge_half": 0.9692307692307693
+    },
+    "handle_exceptions": {
+     "raw": 0.9416611789846675,
+     "platt": 0.8953000445436029,
+     "platt_ge_half": 1.0
+    },
+    "reorder_data": {
+     "raw": 0.8181217247449951,
+     "platt": 0.7451590121172966,
+     "platt_ge_half": 0.9904761904761905
+    },
+    "reorder_parameters": {
+     "raw": 0.9002777126974292,
+     "platt": 0.7938154147553783,
+     "platt_ge_half": 1.0
+    },
+    "misc": {
+     "raw": 0.8739913497532116,
+     "platt": 0.806041775053715,
+     "platt_ge_half": 0.9420289855072465
+    },
+    "change_data_format": {
+     "raw": 0.7775427306007138,
+     "platt": 0.6888694948929145,
+     "platt_ge_half": 0.8518518518518517
+    },
+    "call_static_method": {
+     "raw": 0.8488148961985971,
+     "platt": 0.6994613765506029,
+     "platt_ge_half": 0.9629629629629629
+    },
+    "string_matching": {
+     "raw": 0.7446633004574053,
+     "platt": 0.6908591774500056,
+     "platt_ge_half": 1.0
+    },
+    "change_timezone": {
+     "raw": 0.9553811281728275,
+     "platt": 0.8833803490420226,
+     "platt_ge_half": 1.0
+    },
+    "sleep": {
+     "raw": 0.9265895106545559,
+     "platt": 0.8931818585880622,
+     "platt_ge_half": 1.0
+    },
+    "set_timeout": {
+     "raw": 0.9747247368109194,
+     "platt": 0.9359665169224538,
+     "platt_ge_half": 1.0
+    },
+    "(single-category)": {
+     "raw": 0.8677565059078556,
+     "platt": 0.8023235054154005,
+     "platt_ge_half": 0.980225988700565
+    },
+    "(all matched)": {
+     "raw": 0.8682666590832531,
+     "platt": 0.8053109510877081,
+     "platt_ge_half": 0.9824961948249619
+    },
+    "(IDoFT flaky, not in FlakyFix)": {
+     "raw": 0.9374212631414763,
+     "platt": 0.8918052606554849,
+     "platt_ge_half": 0.9946716232961587
+    }
+   }
+  },
+  "laya512_rlcd_advnone_idoft_xfb": {
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "per_seed": {
+    "42": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.8248022397024888,
+      "platt": 0.7731863183499563,
+      "platt_ge_half": 0.9848484848484849
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.8465327172895234,
+      "platt": 0.8119510397200647,
+      "platt_ge_half": 0.9771689497716894
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.8474293954215856,
+      "platt": 0.8100959506141566,
+      "platt_ge_half": 0.9717514124293786
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9278393012422712,
+      "platt": 0.9290241898506588,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.8043037185348512,
+      "platt": 0.7778622059179072,
+      "platt_ge_half": 1.0
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.752499989110911,
+      "platt": 0.6888582131109795,
+      "platt_ge_half": 0.8
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.7964174554456189,
+      "platt": 0.7539802416630325,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.8312279877784107,
+      "platt": 0.7814257692231743,
+      "platt_ge_half": 0.9538461538461539
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.9026291123580061,
+      "platt": 0.8964523846210172,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.8406935183560438,
+      "platt": 0.7828375965395086,
+      "platt_ge_half": 0.9428571428571428
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.8357887092579593,
+      "platt": 0.8186099385188595,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.7376263648962259,
+      "platt": 0.7116732263152754,
+      "platt_ge_half": 0.9444444444444444
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.9147925668223204,
+      "platt": 0.9069089953919621,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.8646628881419498,
+      "platt": 0.8126143046431642,
+      "platt_ge_half": 0.9565217391304348
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9331791713464745,
+      "platt": 0.933504673479571,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9568783024414419,
+      "platt": 0.9144026552473198,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9021156004392032,
+      "platt": 0.889221191376794,
+      "platt_ge_half": 0.9903345724907063
+     }
+    },
+    "43": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.8604054275482468,
+      "platt": 0.7568467089752315,
+      "platt_ge_half": 0.9848484848484849
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.8777060919911595,
+      "platt": 0.8068398453108898,
+      "platt_ge_half": 0.9908675799086758
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.8836177783694261,
+      "platt": 0.808573012417631,
+      "platt_ge_half": 0.9915254237288136
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9693288038433511,
+      "platt": 0.9512483520679977,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.8220994449961282,
+      "platt": 0.7553722612337057,
+      "platt_ge_half": 0.9868421052631579
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.7095155551913074,
+      "platt": 0.6672556719268499,
+      "platt_ge_half": 1.0
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.8359532271742945,
+      "platt": 0.6997401351480763,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.8342822864593868,
+      "platt": 0.7459778814167191,
+      "platt_ge_half": 0.9846153846153847
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.924465098590468,
+      "platt": 0.8982107562801029,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.8605854219230484,
+      "platt": 0.8076443486923454,
+      "platt_ge_half": 1.0
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.8830199209831597,
+      "platt": 0.779434470377085,
+      "platt_ge_half": 0.9642857142857143
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.786877574244404,
+      "platt": 0.7527143576965502,
+      "platt_ge_half": 1.0
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.8094872558078237,
+      "platt": 0.8124903515189378,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.8986459248743147,
+      "platt": 0.8380774835552252,
+      "platt_ge_half": 1.0
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9830862599048764,
+      "platt": 0.9694845853955396,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9916235188508301,
+      "platt": 0.9386967477139558,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9421275687913876,
+      "platt": 0.8980213550151603,
+      "platt_ge_half": 0.9973977695167286
+     }
+    },
+    "44": {
+     "change_assertion": {
+      "n": 132,
+      "raw": 0.8080903465927994,
+      "platt": 0.6838094940286112,
+      "platt_ge_half": 0.7272727272727273
+     },
+     "(all matched)": {
+      "n": 438,
+      "raw": 0.87396717277093,
+      "platt": 0.7875140562638072,
+      "platt_ge_half": 0.9041095890410958
+     },
+     "(single-category)": {
+      "n": 354,
+      "raw": 0.8703390448046507,
+      "platt": 0.777422911054656,
+      "platt_ge_half": 0.8870056497175142
+     },
+     "reset_variable": {
+      "n": 82,
+      "raw": 0.9233472422820118,
+      "platt": 0.8938558412437366,
+      "platt_ge_half": 1.0
+     },
+     "change_condition": {
+      "n": 76,
+      "raw": 0.8832457483886553,
+      "platt": 0.7977569784990115,
+      "platt_ge_half": 0.9736842105263158
+     },
+     "string_matching": {
+      "n": 5,
+      "raw": 0.87992370953504,
+      "platt": 0.7996306314072145,
+      "platt_ge_half": 1.0
+     },
+     "call_static_method": {
+      "n": 9,
+      "raw": 0.9786945833551096,
+      "platt": 0.8849220018742688,
+      "platt_ge_half": 1.0
+     },
+     "change_data_structure": {
+      "n": 65,
+      "raw": 0.8770773123015403,
+      "platt": 0.7856438255812365,
+      "platt_ge_half": 0.9384615384615385
+     },
+     "handle_exceptions": {
+      "n": 43,
+      "raw": 0.9058870757130876,
+      "platt": 0.8670274334765938,
+      "platt_ge_half": 1.0
+     },
+     "reorder_data": {
+      "n": 35,
+      "raw": 0.8484651368485858,
+      "platt": 0.7461671827677011,
+      "platt_ge_half": 0.9714285714285714
+     },
+     "reorder_parameters": {
+      "n": 28,
+      "raw": 0.9515919966447842,
+      "platt": 0.8662334307000912,
+      "platt_ge_half": 1.0
+     },
+     "change_data_format": {
+      "n": 18,
+      "raw": 0.8952598246139468,
+      "platt": 0.8507561470070129,
+      "platt_ge_half": 1.0
+     },
+     "change_timezone": {
+      "n": 3,
+      "raw": 0.895570975834393,
+      "platt": 0.8548163718891684,
+      "platt_ge_half": 1.0
+     },
+     "misc": {
+      "n": 23,
+      "raw": 0.9014669255278492,
+      "platt": 0.8307269596351594,
+      "platt_ge_half": 0.9565217391304348
+     },
+     "set_timeout": {
+      "n": 2,
+      "raw": 0.9195497813372719,
+      "platt": 0.8830399643231688,
+      "platt_ge_half": 1.0
+     },
+     "sleep": {
+      "n": 3,
+      "raw": 0.9062914378880661,
+      "platt": 0.8345230140500323,
+      "platt_ge_half": 1.0
+     },
+     "(IDoFT flaky, not in FlakyFix)": {
+      "n": 2690,
+      "raw": 0.9336689257217122,
+      "platt": 0.8803285018235998,
+      "platt_ge_half": 0.9966542750929368
+     }
+    }
+   },
+   "mean": {
+    "change_assertion": {
+     "raw": 0.831099337947845,
+     "platt": 0.737947507117933,
+     "platt_ge_half": 0.8989898989898991
+    },
+    "reset_variable": {
+     "raw": 0.9401717824558781,
+     "platt": 0.924709461054131,
+     "platt_ge_half": 1.0
+    },
+    "change_condition": {
+     "raw": 0.8365496373065447,
+     "platt": 0.7769971485502082,
+     "platt_ge_half": 0.986842105263158
+    },
+    "change_data_structure": {
+     "raw": 0.8475291955131127,
+     "platt": 0.7710158254070433,
+     "platt_ge_half": 0.9589743589743591
+    },
+    "handle_exceptions": {
+     "raw": 0.9109937622205205,
+     "platt": 0.887230191459238,
+     "platt_ge_half": 1.0
+    },
+    "reorder_data": {
+     "raw": 0.8499146923758927,
+     "platt": 0.7788830426665183,
+     "platt_ge_half": 0.9714285714285714
+    },
+    "reorder_parameters": {
+     "raw": 0.8901335422953011,
+     "platt": 0.8214259465320118,
+     "platt_ge_half": 0.9880952380952381
+    },
+    "misc": {
+     "raw": 0.8882585795147045,
+     "platt": 0.8271395826111828,
+     "platt_ge_half": 0.9710144927536232
+    },
+    "change_data_format": {
+     "raw": 0.8065879212515256,
+     "platt": 0.7717145770062794,
+     "platt_ge_half": 0.9814814814814815
+    },
+    "call_static_method": {
+     "raw": 0.870355088658341,
+     "platt": 0.7795474595617925,
+     "platt_ge_half": 1.0
+    },
+    "string_matching": {
+     "raw": 0.7806464179457527,
+     "platt": 0.7185815054816813,
+     "platt_ge_half": 0.9333333333333332
+    },
+    "change_timezone": {
+     "raw": 0.873283599488179,
+     "platt": 0.8580719062666894,
+     "platt_ge_half": 1.0
+    },
+    "sleep": {
+     "raw": 0.9515977530601126,
+     "platt": 0.8958741390037693,
+     "platt_ge_half": 1.0
+    },
+    "set_timeout": {
+     "raw": 0.945271737529541,
+     "platt": 0.9286764077327598,
+     "platt_ge_half": 1.0
+    },
+    "(single-category)": {
+     "raw": 0.8671287395318874,
+     "platt": 0.7986972913621478,
+     "platt_ge_half": 0.9500941619585688
+    },
+    "(all matched)": {
+     "raw": 0.8660686606838709,
+     "platt": 0.8021016470982539,
+     "platt_ge_half": 0.9573820395738203
+    },
+    "(IDoFT flaky, not in FlakyFix)": {
+     "raw": 0.9259706983174344,
+     "platt": 0.8891903494051846,
+     "platt_ge_half": 0.9947955390334573
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+# Laya-512, cross-entropy only, balanced class weights: the pilot's CE-only run that learned
+# (laya512_ceonly_weighted). Known-prior correction uses the uniform
+# effective training prior.
+name: laya512_ce_weighted
+model: laya
+task: binary
+dataset: flakebench
+seed: 42
+laya: {max_len: 512, head_max_len: 192, epochs: 3, micro_batch: 4, grad_accum: 4, rl_weight: 0.0, weighted: true}
+calibration: [raw, ts, platt, platt_em, known_prior]

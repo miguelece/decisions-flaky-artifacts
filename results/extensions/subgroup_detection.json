@@ -1,0 +1,2361 @@
+{
+ "resamples": 10000,
+ "cues": {
+  "tag": "cues-v1",
+  "commit": "57354512bc31ac0483475d24d18742eb52ff742f"
+ },
+ "sizes": {
+  "published": {
+   "async wait": 76,
+   "concurrency": 37,
+   "time": 33,
+   "unordered collections": 40,
+   "test order dependency": 90,
+   "mapped cue": 161,
+   "nothing visible": 92
+  },
+  "flaky_wins": {
+   "async wait": 76,
+   "concurrency": 37,
+   "time": 33,
+   "unordered collections": 40,
+   "test order dependency": 90,
+   "mapped cue": 177,
+   "nothing visible": 135
+  },
+  "conflicts_left_out": {
+   "async wait": 76,
+   "concurrency": 37,
+   "time": 33,
+   "unordered collections": 40,
+   "test order dependency": 43,
+   "mapped cue": 156,
+   "nothing visible": 55
+  }
+ },
+ "values": {
+  "published": {
+   "Kev-4B (six-way head)": {
+    "recall5": {
+     "async wait": {
+      "point": 0.5087719298245613,
+      "lo": 0.3825096432015429,
+      "hi": 0.6504114017043784,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.4954954954954955,
+      "lo": 0.3199901960784314,
+      "hi": 0.6666666666666666,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.31313131313131315,
+      "lo": 0.16661458333333337,
+      "hi": 0.5238095238095237,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.09166666666666667,
+      "lo": 0.012345679012345678,
+      "hi": 0.1892509775171067,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.08148148148148149,
+      "lo": 0.011494252873563218,
+      "hi": 0.21739130434782608,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.43478260869565216,
+      "lo": 0.3401315493084651,
+      "hi": 0.5384615384615384,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.07246376811594203,
+      "lo": 0.023102310231023104,
+      "hi": 0.1929824561403509,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.13214958960903353,
+      "lo": 0.09048477290699375,
+      "hi": 0.24565232882018498,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.07472059770458048,
+      "lo": 0.04009813192523815,
+      "hi": 0.24555305274982844,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.10318690508303563,
+      "lo": 0.029396213114811755,
+      "hi": 0.2149176404647158,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.014483608584868283,
+      "lo": 0.00972683172437228,
+      "hi": 0.05651938278629852,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.02288397229406534,
+      "lo": 0.009808731030326864,
+      "hi": 0.05467573523635504,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.18030033196906659,
+      "lo": 0.1382051657738028,
+      "hi": 0.26861007733613074,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.02460053686714732,
+      "lo": 0.01770751952425153,
+      "hi": 0.08089834016108102,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.4272904483430799,
+      "lo": 0.24188624866701722,
+      "hi": 0.5890234876559318,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0005999400059994001,
+      "p_holm": 0.008399160083991601
+     },
+     "concurrency − test order dependency": {
+      "point": 0.41401401401401405,
+      "lo": 0.2087418783349322,
+      "hi": 0.5935311695367679,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.001999800019998,
+      "p_holm": 0.021997800219978002
+     },
+     "time − test order dependency": {
+      "point": 0.23164983164983163,
+      "lo": 0.038888888888888896,
+      "hi": 0.45998485121742644,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.023997600239976002,
+      "p_holm": 0.16798320167983202
+     },
+     "unordered collections − test order dependency": {
+      "point": 0.010185185185185186,
+      "lo": -0.1388509038491507,
+      "hi": 0.12319358178053821,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.9603039696030397,
+      "p_holm": 1.0
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.36231884057971014,
+      "lo": 0.22051942849893943,
+      "hi": 0.46596572871572867,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     }
+    }
+   },
+   "Jev (six-way P(flaky))": {
+    "recall5": {
+     "async wait": {
+      "point": 0.5286377708978328,
+      "lo": 0.38723245740302387,
+      "hi": 0.6630352575944172,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.5135135135135135,
+      "lo": 0.3076923076923077,
+      "hi": 0.7105263157894737,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.3333333333333333,
+      "lo": 0.19543108788560776,
+      "hi": 0.5483870967741935,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.050490196078431374,
+      "lo": 0.006965824034959401,
+      "hi": 0.18518518518518517,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.43587869930580925,
+      "lo": 0.33782550663622096,
+      "hi": 0.5488616477272726,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.038523017902813296,
+      "lo": 0.0,
+      "hi": 0.1176485494419497,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.10854507729324658,
+      "lo": 0.06902096290309519,
+      "hi": 0.21035299003510471,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.05844004795005936,
+      "lo": 0.03290803767359209,
+      "hi": 0.15124100860609363,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.03206814847654785,
+      "lo": 0.02191179690712048,
+      "hi": 0.07851837516099669,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.00897334322828294,
+      "lo": 0.006521460550645836,
+      "hi": 0.018153441858803392,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.021393892702339153,
+      "lo": 0.010560884636742308,
+      "hi": 0.05182694121189309,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.15350194675823176,
+      "lo": 0.10475151504078728,
+      "hi": 0.24416177836045608,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.020979164452922607,
+      "lo": 0.014209523385944643,
+      "hi": 0.04066391651377148,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.47814757481940146,
+      "lo": 0.29860969887955185,
+      "hi": 0.5999733683601659,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     },
+     "concurrency − test order dependency": {
+      "point": 0.4630233174350821,
+      "lo": 0.19754051668806166,
+      "hi": 0.6600511535333771,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0021997800219978004,
+      "p_holm": 0.021997800219978006
+     },
+     "time − test order dependency": {
+      "point": 0.28284313725490196,
+      "lo": 0.10719268112650471,
+      "hi": 0.4853327922077922,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.006999300069993001,
+      "p_holm": 0.062993700629937
+     },
+     "unordered collections − test order dependency": {
+      "point": -0.050490196078431374,
+      "lo": -0.18518518518518517,
+      "hi": -0.006710212062775166,
+      "dropped": 0,
+      "verdict": "behind",
+      "stable": true,
+      "p": 0.036996300369963,
+      "p_holm": 0.221977802219778
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.39735568140299593,
+      "lo": 0.28495663334643534,
+      "hi": 0.5063216402503686,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     }
+    }
+   },
+   "Clef (six-way P(flaky))": {
+    "recall5": {
+     "async wait": {
+      "point": 0.4868421052631579,
+      "lo": 0.32733181818181833,
+      "hi": 0.6172930283224399,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.4864864864864865,
+      "lo": 0.36363636363636365,
+      "hi": 0.625,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.30303030303030304,
+      "lo": 0.09255050505050508,
+      "hi": 0.5,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.1,
+      "lo": 0.01818181818181818,
+      "hi": 0.21056618819776654,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.08888888888888889,
+      "lo": 0.014285714285714285,
+      "hi": 0.17949999999999983,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.42857142857142855,
+      "lo": 0.32297769843986895,
+      "hi": 0.5213690476190477,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.07608695652173914,
+      "lo": 0.017043046995377505,
+      "hi": 0.18604651162790697,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.14301375600008986,
+      "lo": 0.081033841443818,
+      "hi": 0.2546474036696263,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.09268175691323928,
+      "lo": 0.04039051662186499,
+      "hi": 0.2010329495626081,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.03668031941809133,
+      "lo": 0.018822732411067633,
+      "hi": 0.12888951876596846,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.02095566726577966,
+      "lo": 0.007290178080843716,
+      "hi": 0.09549629035297845,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.02160607234975726,
+      "lo": 0.010793274223833341,
+      "hi": 0.07196074669535439,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.18018831823278733,
+      "lo": 0.12247843506981239,
+      "hi": 0.26398292094087406,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.024934335859090922,
+      "lo": 0.015587727713334297,
+      "hi": 0.08494522817021186,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.397953216374269,
+      "lo": 0.19932241922373503,
+      "hi": 0.5595873431755017,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.000999900009999,
+      "p_holm": 0.011998800119988001
+     },
+     "concurrency − test order dependency": {
+      "point": 0.3975975975975976,
+      "lo": 0.23213535705054833,
+      "hi": 0.5655095002602811,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0005999400059994001,
+      "p_holm": 0.008399160083991601
+     },
+     "time − test order dependency": {
+      "point": 0.21414141414141413,
+      "lo": -0.028421228656926607,
+      "hi": 0.42892377907104373,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.08819118088191182,
+      "p_holm": 0.44095590440955906
+     },
+     "unordered collections − test order dependency": {
+      "point": 0.011111111111111113,
+      "lo": -0.13513513513513514,
+      "hi": 0.15226927614932503,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.9637036296370363,
+      "p_holm": 1.0
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.3524844720496894,
+      "lo": 0.19714719518750873,
+      "hi": 0.4684060836149307,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00039996000399960006,
+      "p_holm": 0.005999400059994001
+     }
+    }
+   },
+   "Clef-flash (six-way P(flaky))": {
+    "recall5": {
+     "async wait": {
+      "point": 0.4868421052631579,
+      "lo": 0.32726398601398604,
+      "hi": 0.5901639344262295,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.3783783783783784,
+      "lo": 0.2,
+      "hi": 0.5714285714285714,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.15151515151515152,
+      "lo": 0.0,
+      "hi": 0.2857142857142857,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.05,
+      "lo": 0.0,
+      "hi": 0.125,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.07777777777777778,
+      "lo": 0.010413981958762888,
+      "hi": 0.18181818181818182,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.37888198757763975,
+      "lo": 0.25120506927153163,
+      "hi": 0.4596774193548387,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.043478260869565216,
+      "lo": 0.008264462809917356,
+      "hi": 0.12280701754385964,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.10590676547453069,
+      "lo": 0.07226721841015311,
+      "hi": 0.19058368456007044,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.0377010307206054,
+      "lo": 0.02328503202912124,
+      "hi": 0.09544709684093368,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.07600068157668874,
+      "lo": 0.010467075133197987,
+      "hi": 0.25910409094991654,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.03255694732642937,
+      "lo": 0.005903399590520499,
+      "hi": 0.10222202014405281,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.024216137048976356,
+      "lo": 0.009459210504945557,
+      "hi": 0.2649858388208423,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.14035178975589158,
+      "lo": 0.10227638303181111,
+      "hi": 0.2112830381738143,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.023657955270308718,
+      "lo": 0.012470369436659318,
+      "hi": 0.13787215585170012,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.40906432748538013,
+      "lo": 0.22141065780995484,
+      "hi": 0.5312816931046374,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     },
+     "concurrency − test order dependency": {
+      "point": 0.3006006006006006,
+      "lo": 0.08259565257437643,
+      "hi": 0.502745118129219,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.008799120087991202,
+      "p_holm": 0.07039296070392961
+     },
+     "time − test order dependency": {
+      "point": 0.07373737373737374,
+      "lo": -0.08879727507634484,
+      "hi": 0.2105884750639386,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.5217478252174782,
+      "p_holm": 1.0
+     },
+     "unordered collections − test order dependency": {
+      "point": -0.027777777777777776,
+      "lo": -0.147374686716792,
+      "hi": 0.06992415905200204,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.47535246475352466,
+      "p_holm": 1.0
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.3354037267080745,
+      "lo": 0.17698522669452904,
+      "hi": 0.42523185038021993,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     }
+    }
+   },
+   "Length-only": {
+    "recall5": {
+     "async wait": {
+      "point": 0.18421052631578946,
+      "lo": 0.08333333333333333,
+      "hi": 0.3050847457627119,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.24324324324324326,
+      "lo": 0.1111111111111111,
+      "hi": 0.46515503875968933,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.15151515151515152,
+      "lo": 0.05,
+      "hi": 0.3333333333333333,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.1,
+      "lo": 0.0,
+      "hi": 0.23076923076923078,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.044444444444444446,
+      "lo": 0.0,
+      "hi": 0.15789473684210525,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.19254658385093168,
+      "lo": 0.12269641796952306,
+      "hi": 0.293241705180382,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.03260869565217391,
+      "lo": 0.0,
+      "hi": 0.08771929824561403,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.04945692943259068,
+      "lo": 0.02651643755404841,
+      "hi": 0.1023456149033,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.034677469022048116,
+      "lo": 0.021629671850180415,
+      "hi": 0.07091503231994441,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.014278892277906904,
+      "lo": 0.00959330346695269,
+      "hi": 0.03846287181806919,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.01367894512721115,
+      "lo": 0.008820586311988695,
+      "hi": 0.03567035453797336,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.019144048187139866,
+      "lo": 0.005533844654259327,
+      "hi": 0.04879896091502598,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.07972376472552806,
+      "lo": 0.051363694452108095,
+      "hi": 0.12644335538541218,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.01732674184310572,
+      "lo": 0.011320677198280903,
+      "hi": 0.03927837175890263,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.139766081871345,
+      "lo": 0.0,
+      "hi": 0.268471157534604,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": false,
+      "p": 0.05039496050394961,
+      "p_holm": null
+     },
+     "concurrency − test order dependency": {
+      "point": 0.1987987987987988,
+      "lo": 0.02612514688601645,
+      "hi": 0.4191275967865152,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0313968603139686,
+      "p_holm": null
+     },
+     "time − test order dependency": {
+      "point": 0.10707070707070707,
+      "lo": -0.04595114345114345,
+      "hi": 0.2872959101791895,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.13138686131386862,
+      "p_holm": null
+     },
+     "unordered collections − test order dependency": {
+      "point": 0.05555555555555556,
+      "lo": -0.0943781554198977,
+      "hi": 0.19091447290356475,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.45655434456554345,
+      "p_holm": null
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.15993788819875776,
+      "lo": 0.07278854636876346,
+      "hi": 0.268497848217159,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.001999800019998,
+      "p_holm": null
+     }
+    }
+   }
+  },
+  "flaky_wins": {
+   "Kev-4B (six-way head)": {
+    "recall5": {
+     "async wait": {
+      "point": 0.5087719298245613,
+      "lo": 0.38234967320261437,
+      "hi": 0.6507936507936507,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.4954954954954955,
+      "lo": 0.32051282051282054,
+      "hi": 0.6666666666666666,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.31313131313131315,
+      "lo": 0.16216216216216217,
+      "hi": 0.5238095238095237,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.09166666666666667,
+      "lo": 0.012115800865800871,
+      "hi": 0.18918918918918917,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.08148148148148149,
+      "lo": 0.011232833957553067,
+      "hi": 0.21739130434782608,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.41619585687382293,
+      "lo": 0.3207538670746218,
+      "hi": 0.523366793584862,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.054320987654320994,
+      "lo": 0.017094017094017096,
+      "hi": 0.13055964052287578,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.13510191056368348,
+      "lo": 0.09426736208118908,
+      "hi": 0.2520014209933735,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.07610732597620047,
+      "lo": 0.041388732835456535,
+      "hi": 0.2528949706923566,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.10371403673137299,
+      "lo": 0.03012368486706437,
+      "hi": 0.21590962205002412,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.015258726306205206,
+      "lo": 0.010074212148890276,
+      "hi": 0.0683766545469412,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.024480514637463324,
+      "lo": 0.010067354281931213,
+      "hi": 0.06283268720462042,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.19081758948174032,
+      "lo": 0.14697184661165147,
+      "hi": 0.2867301064384889,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.031056995069190404,
+      "lo": 0.02241018877664488,
+      "hi": 0.07576587525197867,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.4272904483430799,
+      "lo": 0.2418847949258755,
+      "hi": 0.5877928551039676,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0005999400059994001,
+      "p_holm": 0.008399160083991601
+     },
+     "concurrency − test order dependency": {
+      "point": 0.41401401401401405,
+      "lo": 0.21071671773918962,
+      "hi": 0.591951858732957,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.001999800019998,
+      "p_holm": 0.021997800219978002
+     },
+     "time − test order dependency": {
+      "point": 0.23164983164983163,
+      "lo": 0.038888644366197156,
+      "hi": 0.45906380329909724,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.024197580241975804,
+      "p_holm": 0.16938306169383063
+     },
+     "unordered collections − test order dependency": {
+      "point": 0.010185185185185186,
+      "lo": -0.1388509038491507,
+      "hi": 0.12256899276018701,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.9631036896310369,
+      "p_holm": 1.0
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.36187486921950196,
+      "lo": 0.2511419508094987,
+      "hi": 0.46373530798810125,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     }
+    }
+   },
+   "Jev (six-way P(flaky))": {
+    "recall5": {
+     "async wait": {
+      "point": 0.5280959752321982,
+      "lo": 0.38712969767996186,
+      "hi": 0.663540609437603,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.5135135135135135,
+      "lo": 0.3076916666666667,
+      "hi": 0.7109182576539387,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.3333333333333333,
+      "lo": 0.19502110389610391,
+      "hi": 0.5483870967741935,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.050375816993464065,
+      "lo": 0.006709187074981112,
+      "hi": 0.18518518518518517,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.41884346959122637,
+      "lo": 0.3250962696973301,
+      "hi": 0.5252168965230372,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.026176470588235305,
+      "lo": 0.0,
+      "hi": 0.07407407407407407,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.10998538175411467,
+      "lo": 0.07034639472131102,
+      "hi": 0.21479456579349152,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.05879993920197743,
+      "lo": 0.03318348466585374,
+      "hi": 0.15429770763754777,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.03246625554107035,
+      "lo": 0.022236496569340184,
+      "hi": 0.0804419388344904,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.009258156600333424,
+      "lo": 0.0066737400034707515,
+      "hi": 0.019015368356310604,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.022355338678400467,
+      "lo": 0.010745933878351488,
+      "hi": 0.05770152391655757,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.1575036346544002,
+      "lo": 0.10779210062197915,
+      "hi": 0.254297385359349,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.027146979439352986,
+      "lo": 0.01822275817670912,
+      "hi": 0.050631501022101,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.47772015823873415,
+      "lo": 0.2986075980392157,
+      "hi": 0.6002119913276783,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     },
+     "concurrency − test order dependency": {
+      "point": 0.46313769652004944,
+      "lo": 0.1972046037074631,
+      "hi": 0.6593075166791381,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0021997800219978004,
+      "p_holm": 0.021997800219978006
+     },
+     "time − test order dependency": {
+      "point": 0.28295751633986926,
+      "lo": 0.10714123671247085,
+      "hi": 0.4844172543900486,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.006999300069993001,
+      "p_holm": 0.062993700629937
+     },
+     "unordered collections − test order dependency": {
+      "point": -0.050375816993464065,
+      "lo": -0.18518518518518517,
+      "hi": -0.006485086037520609,
+      "dropped": 0,
+      "verdict": "behind",
+      "stable": true,
+      "p": 0.037196280371962806,
+      "p_holm": 0.22317768223177684
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.39266699900299107,
+      "lo": 0.29433001098517503,
+      "hi": 0.49527634865259607,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     }
+    }
+   },
+   "Clef (six-way P(flaky))": {
+    "recall5": {
+     "async wait": {
+      "point": 0.4868421052631579,
+      "lo": 0.3290513869132293,
+      "hi": 0.6181877990430621,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.4864864864864865,
+      "lo": 0.36666666666666664,
+      "hi": 0.625,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.30303030303030304,
+      "lo": 0.09375,
+      "hi": 0.5,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.1,
+      "lo": 0.018518518518518517,
+      "hi": 0.21212121212121213,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.08888888888888889,
+      "lo": 0.014285714285714285,
+      "hi": 0.17949999999999983,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.4124293785310734,
+      "lo": 0.3092075358851675,
+      "hi": 0.5,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.05185185185185185,
+      "lo": 0.0125,
+      "hi": 0.11764705882352941,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.14573723998265703,
+      "lo": 0.08253967750791527,
+      "hi": 0.25965067781141404,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.09394706695509597,
+      "lo": 0.040820742434297994,
+      "hi": 0.20867179875479527,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.03750097809953518,
+      "lo": 0.019309773033372696,
+      "hi": 0.13108650726114776,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.021378105225793524,
+      "lo": 0.007436336121190113,
+      "hi": 0.09782740160762436,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.022607036704353805,
+      "lo": 0.011001921460346216,
+      "hi": 0.07254969256046134,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.18763840298233078,
+      "lo": 0.1246001903537841,
+      "hi": 0.2797806744811325,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.029219886657665964,
+      "lo": 0.019691408648643785,
+      "hi": 0.08321381683330017,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.397953216374269,
+      "lo": 0.20107410004675091,
+      "hi": 0.5595873431755017,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.000999900009999,
+      "p_holm": 0.011998800119988001
+     },
+     "concurrency − test order dependency": {
+      "point": 0.3975975975975976,
+      "lo": 0.23333062770562768,
+      "hi": 0.5664019452947564,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0005999400059994001,
+      "p_holm": 0.008399160083991601
+     },
+     "time − test order dependency": {
+      "point": 0.21414141414141413,
+      "lo": -0.02727292102611794,
+      "hi": 0.43082714196558586,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": false,
+      "p": 0.0861913808619138,
+      "p_holm": 0.430956904309569
+     },
+     "unordered collections − test order dependency": {
+      "point": 0.011111111111111113,
+      "lo": -0.13492599742599745,
+      "hi": 0.15329310406718655,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.9573042695730427,
+      "p_holm": 1.0
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.36057752667922155,
+      "lo": 0.2359857574870744,
+      "hi": 0.46097520875696674,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     }
+    }
+   },
+   "Clef-flash (six-way P(flaky))": {
+    "recall5": {
+     "async wait": {
+      "point": 0.4868421052631579,
+      "lo": 0.3275862068965517,
+      "hi": 0.5909090909090909,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.3783783783783784,
+      "lo": 0.2,
+      "hi": 0.5740972222222219,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.15151515151515152,
+      "lo": 0.0,
+      "hi": 0.2857142857142857,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.05,
+      "lo": 0.0,
+      "hi": 0.12728239845261108,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.07777777777777778,
+      "lo": 0.010413981958762888,
+      "hi": 0.18181818181818182,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.3559322033898305,
+      "lo": 0.23357380215285864,
+      "hi": 0.44508758635274215,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.02962962962962963,
+      "lo": 0.006024096385542169,
+      "hi": 0.08,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.10726600072753778,
+      "lo": 0.0732559095472512,
+      "hi": 0.19284028586945212,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.038036934295520027,
+      "lo": 0.023503957602119027,
+      "hi": 0.09576361020347125,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.0763008918980805,
+      "lo": 0.010720960333406604,
+      "hi": 0.2591915267832743,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.03276308997654979,
+      "lo": 0.006027665103597283,
+      "hi": 0.10259105285821776,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.025013628356252465,
+      "lo": 0.009590773138067162,
+      "hi": 0.2657572449602064,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.1444049492969418,
+      "lo": 0.10622131143465263,
+      "hi": 0.2156753241359183,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.029776699947442576,
+      "lo": 0.01790222604213083,
+      "hi": 0.10721317991049942,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.40906432748538013,
+      "lo": 0.22221765350877198,
+      "hi": 0.5312593482905982,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     },
+     "concurrency − test order dependency": {
+      "point": 0.3006006006006006,
+      "lo": 0.08333333333333334,
+      "hi": 0.5070725703324807,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.008799120087991202,
+      "p_holm": 0.07039296070392961
+     },
+     "time − test order dependency": {
+      "point": 0.07373737373737374,
+      "lo": -0.08851297659838157,
+      "hi": 0.2116414141414141,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.5135486451354865,
+      "p_holm": 1.0
+     },
+     "unordered collections − test order dependency": {
+      "point": -0.027777777777777776,
+      "lo": -0.14814814814814814,
+      "hi": 0.07000438596491221,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.47775222477752227,
+      "p_holm": 1.0
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.3263025737602009,
+      "lo": 0.18873469465427525,
+      "hi": 0.4168172221593628,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     }
+    }
+   },
+   "Length-only": {
+    "recall5": {
+     "async wait": {
+      "point": 0.18421052631578946,
+      "lo": 0.0833118556701031,
+      "hi": 0.3023332313341492,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.24324324324324326,
+      "lo": 0.1111111111111111,
+      "hi": 0.4591001228501237,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.15151515151515152,
+      "lo": 0.05,
+      "hi": 0.3333333333333333,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.1,
+      "lo": 0.0,
+      "hi": 0.23076923076923078,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.044444444444444446,
+      "lo": 0.0,
+      "hi": 0.15789473684210525,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.23163841807909605,
+      "lo": 0.14795918367346939,
+      "hi": 0.32353239268680445,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.02962962962962963,
+      "lo": 0.005951500422654269,
+      "hi": 0.0594059405940594,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.051045744012933394,
+      "lo": 0.027795048330102927,
+      "hi": 0.10488521412589935,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.03829631834808303,
+      "lo": 0.022167731527717574,
+      "hi": 0.08511359821074178,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.015150005377691872,
+      "lo": 0.009782077176425664,
+      "hi": 0.043791145927504875,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.01403383262284245,
+      "lo": 0.00906983739080463,
+      "hi": 0.036350618726942896,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.020429354262612446,
+      "lo": 0.005654428779558572,
+      "hi": 0.05390882862839774,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.11141984798109163,
+      "lo": 0.06405046641038324,
+      "hi": 0.17253302885676516,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.02142066602522993,
+      "lo": 0.014036297482347304,
+      "hi": 0.04303763415108304,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.139766081871345,
+      "lo": -1.0088781275212536e-05,
+      "hi": 0.26595337411939185,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": false,
+      "p": 0.050594940505949405,
+      "p_holm": null
+     },
+     "concurrency − test order dependency": {
+      "point": 0.1987987987987988,
+      "lo": 0.02606903208015446,
+      "hi": 0.41517645055049146,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.031596840315968405,
+      "p_holm": null
+     },
+     "time − test order dependency": {
+      "point": 0.10707070707070707,
+      "lo": -0.046153846153846156,
+      "hi": 0.28595986928930206,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.132986701329867,
+      "p_holm": null
+     },
+     "unordered collections − test order dependency": {
+      "point": 0.05555555555555556,
+      "lo": -0.0943781554198977,
+      "hi": 0.19091447290356475,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.45615438456154384,
+      "p_holm": null
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.2020087884494664,
+      "lo": 0.11171623467112597,
+      "hi": 0.3025244300358032,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00039996000399960006,
+      "p_holm": null
+     }
+    }
+   }
+  },
+  "conflicts_left_out": {
+   "Kev-4B (six-way head)": {
+    "recall5": {
+     "async wait": {
+      "point": 0.5131578947368421,
+      "lo": 0.38792827144120245,
+      "hi": 0.657897584871269,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.5013513513513517,
+      "lo": 0.3225716845878136,
+      "hi": 0.6777824858757061,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.32323232323232326,
+      "lo": 0.16666666666666666,
+      "hi": 0.5252622377622376,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.08875000000000029,
+      "lo": 0.011494252873563218,
+      "hi": 0.18918918918918917,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.12403100775193798,
+      "lo": 0.010252525252525256,
+      "hi": 0.30770833333333314,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.43867521367521384,
+      "lo": 0.34343131917982217,
+      "hi": 0.5483969315499606,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.13333333333333333,
+      "lo": 0.0440251572327044,
+      "hi": 0.24603174603174602,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.13510191056368348,
+      "lo": 0.09426736208118908,
+      "hi": 0.2520014209933735,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.07610732597620047,
+      "lo": 0.041388732835456535,
+      "hi": 0.2528949706923566,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.10371403673137299,
+      "lo": 0.03012368486706437,
+      "hi": 0.21590962205002412,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.015258726306205206,
+      "lo": 0.010074212148890276,
+      "hi": 0.0683766545469412,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.012511012868551483,
+      "lo": 0.0063578042074425535,
+      "hi": 0.045079456410245244,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.178011702972069,
+      "lo": 0.1353435389921629,
+      "hi": 0.27044260647525753,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.026133230952448655,
+      "lo": 0.015675054168528484,
+      "hi": 0.10707873419423262,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.3891268869849041,
+      "lo": 0.16160421785421789,
+      "hi": 0.5848609235121528,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0047995200479952005,
+      "p_holm": 0.071992800719928
+     },
+     "concurrency − test order dependency": {
+      "point": 0.3773203435994137,
+      "lo": 0.11572712418300653,
+      "hi": 0.5641903811821424,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.012798720127987202,
+      "p_holm": 0.14078592140785923
+     },
+     "time − test order dependency": {
+      "point": 0.19920131548038525,
+      "lo": -0.03471308246017547,
+      "hi": 0.44602640589000003,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.0861913808619138,
+      "p_holm": 0.6033396660333966
+     },
+     "unordered collections − test order dependency": {
+      "point": -0.0352810077519377,
+      "lo": -0.22884129481311977,
+      "hi": 0.10978601095793561,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.6539346065393461,
+      "p_holm": 1.0
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.30534188034188053,
+      "lo": 0.17322982061367018,
+      "hi": 0.43921462137284933,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     }
+    }
+   },
+   "Jev (six-way P(flaky))": {
+    "recall5": {
+     "async wait": {
+      "point": 0.526555023923445,
+      "lo": 0.3866659416971917,
+      "hi": 0.6640664859693877,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.5135135135135135,
+      "lo": 0.3061127569307293,
+      "hi": 0.7138592989340271,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.3333333333333333,
+      "lo": 0.1945916626685858,
+      "hi": 0.5466934156378597,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.06976744186046512,
+      "lo": 0.0,
+      "hi": 0.3333333333333333,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.4391899766899767,
+      "lo": 0.34108157789470445,
+      "hi": 0.5459366574094047,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.06371900826446283,
+      "lo": 0.0,
+      "hi": 0.14893617021276595,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.10998538175411467,
+      "lo": 0.07034639472131102,
+      "hi": 0.21479456579349152,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.05879993920197743,
+      "lo": 0.03318348466585374,
+      "hi": 0.15429770763754777,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.03246625554107035,
+      "lo": 0.022236496569340184,
+      "hi": 0.0804419388344904,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.009258156600333424,
+      "lo": 0.0066737400034707515,
+      "hi": 0.019015368356310604,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.012313477433818804,
+      "lo": 0.0056773032560493986,
+      "hi": 0.04816286684729147,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.15046210521315162,
+      "lo": 0.10209502642380867,
+      "hi": 0.2442976662421248,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.016021152711994304,
+      "lo": 0.012542785383620747,
+      "hi": 0.03622126220153515,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.45678758206297987,
+      "lo": 0.17377001366472444,
+      "hi": 0.6,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.004399560043995601,
+      "p_holm": 0.07039296070392961
+     },
+     "concurrency − test order dependency": {
+      "point": 0.44374607165304836,
+      "lo": 0.08395263576169983,
+      "hi": 0.6593197816239225,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.021597840215978402,
+      "p_holm": 0.21597840215978403
+     },
+     "time − test order dependency": {
+      "point": 0.2635658914728682,
+      "lo": -0.007708333333333346,
+      "hi": 0.47075689339985516,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": false,
+      "p": 0.05399460053994601,
+      "p_holm": 0.48595140485951405
+     },
+     "unordered collections − test order dependency": {
+      "point": -0.06976744186046512,
+      "lo": -0.3333333333333333,
+      "hi": 0.0,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.0887911208879112,
+      "p_holm": 0.6033396660333966
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.37547096842551386,
+      "lo": 0.26017927355613424,
+      "hi": 0.487338065599294,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     }
+    }
+   },
+   "Clef (six-way P(flaky))": {
+    "recall5": {
+     "async wait": {
+      "point": 0.4868421052631579,
+      "lo": 0.3333333333333333,
+      "hi": 0.6190476190476191,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.4864864864864865,
+      "lo": 0.36666666666666664,
+      "hi": 0.6285714285714286,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.30303030303030304,
+      "lo": 0.09523809523809523,
+      "hi": 0.5,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.1,
+      "lo": 0.01851010101010102,
+      "hi": 0.21212121212121213,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.06976744186046512,
+      "lo": 0.0,
+      "hi": 0.2857142857142857,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.41025641025641024,
+      "lo": 0.30978212631849755,
+      "hi": 0.503030303030303,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.12727272727272726,
+      "lo": 0.03389830508474576,
+      "hi": 0.23214285714285715,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.14573723998265703,
+      "lo": 0.08253967750791527,
+      "hi": 0.25965067781141404,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.09394706695509597,
+      "lo": 0.040820742434297994,
+      "hi": 0.20867179875479527,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.03750097809953518,
+      "lo": 0.019309773033372696,
+      "hi": 0.13108650726114776,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.021378105225793524,
+      "lo": 0.007436336121190113,
+      "hi": 0.09782740160762436,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.018736094081546553,
+      "lo": 0.006520520687680314,
+      "hi": 0.07375834668669336,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.17194798037776324,
+      "lo": 0.11662393266843862,
+      "hi": 0.25807885197898583,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.023487874289493907,
+      "lo": 0.01341349868298681,
+      "hi": 0.08569174351497365,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.4170746634026928,
+      "lo": 0.12029804077501445,
+      "hi": 0.5818910381677949,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0105989401059894,
+      "p_holm": 0.12718728127187282
+     },
+     "concurrency − test order dependency": {
+      "point": 0.4167190446260214,
+      "lo": 0.14813801489588083,
+      "hi": 0.5841564537121255,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0059994000599940004,
+      "p_holm": 0.08399160083991601
+     },
+     "time − test order dependency": {
+      "point": 0.2332628611698379,
+      "lo": -0.09074532006442597,
+      "hi": 0.44737302171512694,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.1581841815818418,
+      "p_holm": 0.790920907909209
+     },
+     "unordered collections − test order dependency": {
+      "point": 0.03023255813953489,
+      "lo": -0.23529411764705882,
+      "hi": 0.17333397683397683,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.8561143885611439,
+      "p_holm": 1.0
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.282983682983683,
+      "lo": 0.1428116463274528,
+      "hi": 0.41361629712886305,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.000999900009999,
+      "p_holm": 0.016998300169983
+     }
+    }
+   },
+   "Clef-flash (six-way P(flaky))": {
+    "recall5": {
+     "async wait": {
+      "point": 0.4868421052631579,
+      "lo": 0.32691831683168315,
+      "hi": 0.5930281828931809,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.3783783783783784,
+      "lo": 0.2,
+      "hi": 0.5789473684210527,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.15151515151515152,
+      "lo": 0.0,
+      "hi": 0.2903225806451613,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.05,
+      "lo": 0.0,
+      "hi": 0.1289333536214242,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.06976744186046512,
+      "lo": 0.0,
+      "hi": 0.3157894736842105,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.36538461538461536,
+      "lo": 0.23809523809523808,
+      "hi": 0.4429530201342282,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.07272727272727272,
+      "lo": 0.017241379310344827,
+      "hi": 0.15384615384615385,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.10726600072753778,
+      "lo": 0.0732559095472512,
+      "hi": 0.19284028586945212,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.038036934295520027,
+      "lo": 0.023503957602119027,
+      "hi": 0.09576361020347125,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.0763008918980805,
+      "lo": 0.010720960333406604,
+      "hi": 0.2591915267832743,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.03276308997654979,
+      "lo": 0.006027665103597283,
+      "hi": 0.10259105285821776,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.09177529804850663,
+      "lo": 0.006186820447103622,
+      "hi": 0.34164926479835706,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.13622187118073875,
+      "lo": 0.09736616286339703,
+      "hi": 0.21046810744345823,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.04391767895905851,
+      "lo": 0.010685913274928193,
+      "hi": 0.14150594511834622,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.4170746634026928,
+      "lo": 0.12314847125290798,
+      "hi": 0.5480536215027723,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.009599040095990401,
+      "p_holm": 0.12478752124787522
+     },
+     "concurrency − test order dependency": {
+      "point": 0.30861093651791327,
+      "lo": -0.015967007370324002,
+      "hi": 0.5291600200874393,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": false,
+      "p": 0.061193880611938804,
+      "p_holm": 0.48955104489551043
+     },
+     "time − test order dependency": {
+      "point": 0.0817477096546864,
+      "lo": -0.1944534632034632,
+      "hi": 0.22270514048531287,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.5773422657734226,
+      "p_holm": 1.0
+     },
+     "unordered collections − test order dependency": {
+      "point": -0.019767441860465113,
+      "lo": -0.2727272727272727,
+      "hi": 0.08334330143540655,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.6615338466153384,
+      "p_holm": 1.0
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.29265734265734267,
+      "lo": 0.14163587465393426,
+      "hi": 0.38791155651449766,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.00019998000199980003,
+      "p_holm": 0.003999600039996
+     }
+    }
+   },
+   "Length-only": {
+    "recall5": {
+     "async wait": {
+      "point": 0.18421052631578946,
+      "lo": 0.0847457627118644,
+      "hi": 0.3050847457627119,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.24324324324324326,
+      "lo": 0.1111111111111111,
+      "hi": 0.4666666666666667,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.15151515151515152,
+      "lo": 0.05,
+      "hi": 0.3333333333333333,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.1,
+      "lo": 0.0,
+      "hi": 0.23076923076923078,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.09302325581395349,
+      "lo": 0.0,
+      "hi": 0.32142857142857145,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.1987179487179487,
+      "lo": 0.12675821596244133,
+      "hi": 0.30303030303030304,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.05454545454545454,
+      "lo": 0.0,
+      "hi": 0.11429742388758765,
+      "dropped": 0
+     }
+    },
+    "auprc_fold": {
+     "async wait": {
+      "point": 0.051045744012933394,
+      "lo": 0.027795048330102927,
+      "hi": 0.10488521412589935,
+      "dropped": 0
+     },
+     "concurrency": {
+      "point": 0.03829631834808303,
+      "lo": 0.022167731527717574,
+      "hi": 0.08511359821074178,
+      "dropped": 0
+     },
+     "time": {
+      "point": 0.015150005377691872,
+      "lo": 0.009782077176425664,
+      "hi": 0.043791145927504875,
+      "dropped": 0
+     },
+     "unordered collections": {
+      "point": 0.01403383262284245,
+      "lo": 0.00906983739080463,
+      "hi": 0.036350618726942896,
+      "dropped": 0
+     },
+     "test order dependency": {
+      "point": 0.054093137588831115,
+      "lo": 0.004857159853762636,
+      "hi": 0.15675789039727114,
+      "dropped": 0
+     },
+     "mapped cue": {
+      "point": 0.08268868106604602,
+      "lo": 0.05289059938702367,
+      "hi": 0.13672517398107062,
+      "dropped": 0
+     },
+     "nothing visible": {
+      "point": 0.014082193525139845,
+      "lo": 0.010170271551348316,
+      "hi": 0.03998415133251018,
+      "dropped": 0
+     }
+    },
+    "gap5": {
+     "async wait − test order dependency": {
+      "point": 0.09118727050183598,
+      "lo": -0.15556150600454394,
+      "hi": 0.23639692352099284,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.3541645835416458,
+      "p_holm": null
+     },
+     "concurrency − test order dependency": {
+      "point": 0.15021998742928977,
+      "lo": -0.1277204775588396,
+      "hi": 0.3888888888888889,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.21257874212578742,
+      "p_holm": null
+     },
+     "time − test order dependency": {
+      "point": 0.05849189570119803,
+      "lo": -0.20439905365892208,
+      "hi": 0.2608772378516623,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.5255474452554745,
+      "p_holm": null
+     },
+     "unordered collections − test order dependency": {
+      "point": 0.0069767441860465185,
+      "lo": -0.25942097163783695,
+      "hi": 0.1679129482584967,
+      "dropped": 0,
+      "verdict": "level",
+      "stable": true,
+      "p": 0.9699030096990301,
+      "p_holm": null
+     },
+     "mapped cue − nothing visible": {
+      "point": 0.14417249417249417,
+      "lo": 0.053709931445474805,
+      "hi": 0.26875060747902596,
+      "dropped": 0,
+      "verdict": "ahead",
+      "stable": true,
+      "p": 0.0035996400359964,
+      "p_holm": null
+     }
+    }
+   }
+  }
+ },
+ "gaps": {
+  "async wait − test order dependency": {
+   "per_labelling": {
+    "published": {
+     "models": {
+      "Kev-4B (six-way head)": true,
+      "Jev (six-way P(flaky))": true,
+      "Clef (six-way P(flaky))": true,
+      "Clef-flash (six-way P(flaky))": true
+     },
+     "ok": true
+    },
+    "flaky_wins": {
+     "models": {
+      "Kev-4B (six-way head)": true,
+      "Jev (six-way P(flaky))": true,
+      "Clef (six-way P(flaky))": true,
+      "Clef-flash (six-way P(flaky))": true
+     },
+     "ok": true
+    },
+    "conflicts_left_out": {
+     "models": {
+      "Kev-4B (six-way head)": false,
+      "Jev (six-way P(flaky))": false,
+      "Clef (six-way P(flaky))": false,
+      "Clef-flash (six-way P(flaky))": false
+     },
+     "ok": false
+    }
+   },
+   "counts": false,
+   "length_only": {
+    "published": false,
+    "flaky_wins": false,
+    "conflicts_left_out": false
+   }
+  },
+  "concurrency − test order dependency": {
+   "per_labelling": {
+    "published": {
+     "models": {
+      "Kev-4B (six-way head)": true,
+      "Jev (six-way P(flaky))": true,
+      "Clef (six-way P(flaky))": true,
+      "Clef-flash (six-way P(flaky))": false
+     },
+     "ok": true
+    },
+    "flaky_wins": {
+     "models": {
+      "Kev-4B (six-way head)": true,
+      "Jev (six-way P(flaky))": true,
+      "Clef (six-way P(flaky))": true,
+      "Clef-flash (six-way P(flaky))": false
+     },
+     "ok": true
+    },
+    "conflicts_left_out": {
+     "models": {
+      "Kev-4B (six-way head)": false,
+      "Jev (six-way P(flaky))": false,
+      "Clef (six-way P(flaky))": false,
+      "Clef-flash (six-way P(flaky))": false
+     },
+     "ok": false
+    }
+   },
+   "counts": false,
+   "length_only": {
+    "published": true,
+    "flaky_wins": true,
+    "conflicts_left_out": false
+   }
+  },
+  "time − test order dependency": {
+   "per_labelling": {
+    "published": {
+     "models": {
+      "Kev-4B (six-way head)": false,
+      "Jev (six-way P(flaky))": false,
+      "Clef (six-way P(flaky))": false,
+      "Clef-flash (six-way P(flaky))": false
+     },
+     "ok": false
+    },
+    "flaky_wins": {
+     "models": {
+      "Kev-4B (six-way head)": false,
+      "Jev (six-way P(flaky))": false,
+      "Clef (six-way P(flaky))": false,
+      "Clef-flash (six-way P(flaky))": false
+     },
+     "ok": false
+    },
+    "conflicts_left_out": {
+     "models": {
+      "Kev-4B (six-way head)": false,
+      "Jev (six-way P(flaky))": false,
+      "Clef (six-way P(flaky))": false,
+      "Clef-flash (six-way P(flaky))": false
+     },
+     "ok": false
+    }
+   },
+   "counts": false,
+   "length_only": {
+    "published": false,
+    "flaky_wins": false,
+    "conflicts_left_out": false
+   }
+  },
+  "unordered collections − test order dependency": {
+   "per_labelling": {
+    "published": {
+     "models": {
+      "Kev-4B (six-way head)": false,
+      "Jev (six-way P(flaky))": false,
+      "Clef (six-way P(flaky))": false,
+      "Clef-flash (six-way P(flaky))": false
+     },
+     "ok": false
+    },
+    "flaky_wins": {
+     "models": {
+      "Kev-4B (six-way head)": false,
+      "Jev (six-way P(flaky))": false,
+      "Clef (six-way P(flaky))": false,
+      "Clef-flash (six-way P(flaky))": false
+     },
+     "ok": false
+    },
+    "conflicts_left_out": {
+     "models": {
+      "Kev-4B (six-way head)": false,
+      "Jev (six-way P(flaky))": false,
+      "Clef (six-way P(flaky))": false,
+      "Clef-flash (six-way P(flaky))": false
+     },
+     "ok": false
+    }
+   },
+   "counts": false,
+   "length_only": {
+    "published": false,
+    "flaky_wins": false,
+    "conflicts_left_out": false
+   }
+  },
+  "mapped cue − nothing visible": {
+   "per_labelling": {
+    "published": {
+     "models": {
+      "Kev-4B (six-way head)": true,
+      "Jev (six-way P(flaky))": true,
+      "Clef (six-way P(flaky))": true,
+      "Clef-flash (six-way P(flaky))": true
+     },
+     "ok": true
+    },
+    "flaky_wins": {
+     "models": {
+      "Kev-4B (six-way head)": true,
+      "Jev (six-way P(flaky))": true,
+      "Clef (six-way P(flaky))": true,
+      "Clef-flash (six-way P(flaky))": true
+     },
+     "ok": true
+    },
+    "conflicts_left_out": {
+     "models": {
+      "Kev-4B (six-way head)": true,
+      "Jev (six-way P(flaky))": true,
+      "Clef (six-way P(flaky))": true,
+      "Clef-flash (six-way P(flaky))": true
+     },
+     "ok": true
+    }
+   },
+   "counts": true,
+   "length_only": {
+    "published": true,
+    "flaky_wins": true,
+    "conflicts_left_out": true
+   }
+  }
+ }
+}

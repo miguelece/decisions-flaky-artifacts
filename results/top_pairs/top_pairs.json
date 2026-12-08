@@ -1,0 +1,4457 @@
+{
+ "models": [
+  "Kev-4B",
+  "Jev",
+  "Clef",
+  "Clef-flash"
+ ],
+ "alpha": 0.05,
+ "thresholds": {
+  "fb_macro_f1": 0.12,
+  "fb_top1": 0.11,
+  "rf_idodtd": 0.05,
+  "rf_four_way": 0.05,
+  "fb_det_auprc": 0.03
+ },
+ "thresholds_status": "approved, 2026-11-02 (rerun noise)",
+ "tables": {
+  "fb_macro_f1": {
+   "raw": [
+    {
+     "a": "Kev-4B",
+     "b": "Jev",
+     "a_value": 0.6399678564073837,
+     "b_value": 0.6590630926739305,
+     "diff": {
+      "point": -0.019095236266546745,
+      "lo": -0.06289200396393364,
+      "hi": 0.03681831327779505,
+      "dropped": 0
+     },
+     "p": 0.5414585414585414,
+     "per_seed": {
+      "42": {
+       "point": -0.04309400227818272,
+       "lo": -0.09556482141853621,
+       "hi": 0.017454150516798737,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.018559943304064852,
+       "lo": -0.07647883384061062,
+       "hi": 0.04878244009942327,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.004368236782607227,
+       "lo": -0.037547872890449314,
+       "hi": 0.05754228626387562,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 0.5414585414585414,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef",
+     "a_value": 0.6399678564073837,
+     "b_value": 0.6884538254786807,
+     "diff": {
+      "point": -0.048485969071296986,
+      "lo": -0.09552983237352905,
+      "hi": 0.014620575287475146,
+      "dropped": 0
+     },
+     "p": 0.11588411588411589,
+     "per_seed": {
+      "42": {
+       "point": -0.07248473508293296,
+       "lo": -0.12754918570494347,
+       "hi": -0.005224051976785058,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.04795067610881509,
+       "lo": -0.10185834999327698,
+       "hi": 0.02395446469621357,
+       "dropped": 0
+      },
+      "44": {
+       "point": -0.025022496022143015,
+       "lo": -0.07616986747075918,
+       "hi": 0.037208012265459424,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 1,
+     "p_holm": 0.46353646353646355,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef-flash",
+     "a_value": 0.6399678564073837,
+     "b_value": 0.5891134726856528,
+     "diff": {
+      "point": 0.0508543837217309,
+      "lo": -0.019908375087027287,
+      "hi": 0.11802635238038475,
+      "dropped": 0
+     },
+     "p": 0.15784215784215785,
+     "per_seed": {
+      "42": {
+       "point": 0.026855617710094926,
+       "lo": -0.04628416174976296,
+       "hi": 0.09445341862821383,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.05138967668421279,
+       "lo": -0.027399062560993406,
+       "hi": 0.12703945498423974,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.07431785677088487,
+       "lo": 0.00048175125179604483,
+       "hi": 0.1398962663337735,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 1,
+     "k_behind": 0,
+     "p_holm": 0.4735264735264736,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef",
+     "a_value": 0.6590630926739305,
+     "b_value": 0.6884538254786807,
+     "diff": {
+      "point": -0.02939073280475024,
+      "lo": -0.08255388416532643,
+      "hi": 0.022464532710904574,
+      "dropped": 0
+     },
+     "p": 0.24775224775224775,
+     "p_holm": 0.4955044955044955,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef-flash",
+     "a_value": 0.6590630926739305,
+     "b_value": 0.5891134726856528,
+     "diff": {
+      "point": 0.06994961998827764,
+      "lo": -0.004901886666580437,
+      "hi": 0.1292984743583303,
+      "dropped": 0
+     },
+     "p": 0.06993006993006994,
+     "p_holm": 0.3496503496503497,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Clef",
+     "b": "Clef-flash",
+     "a_value": 0.6884538254786807,
+     "b_value": 0.5891134726856528,
+     "diff": {
+      "point": 0.09934035279302789,
+      "lo": 0.028073243424376032,
+      "hi": 0.15612792347371227,
+      "dropped": 0
+     },
+     "p": 0.015984015984015984,
+     "p_holm": 0.0959040959040959,
+     "excludes_zero": true,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    }
+   ],
+   "bcts": [
+    {
+     "a": "Kev-4B",
+     "b": "Jev",
+     "a_value": 0.5768847349678381,
+     "b_value": 0.5758994685636284,
+     "diff": {
+      "point": 0.000985266404209706,
+      "lo": -0.05795905376257353,
+      "hi": 0.08917718867451299,
+      "dropped": 0
+     },
+     "p": 0.8711288711288712,
+     "per_seed": {
+      "42": {
+       "point": -0.023033621990923847,
+       "lo": -0.09393496873431448,
+       "hi": 0.07559559618201886,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.03851993500831752,
+       "lo": -0.021261333009532667,
+       "hi": 0.1229455892617995,
+       "dropped": 0
+      },
+      "44": {
+       "point": -0.012530513804764554,
+       "lo": -0.0930905903384379,
+       "hi": 0.09878106476755108,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef",
+     "a_value": 0.5768847349678381,
+     "b_value": 0.5526014626598617,
+     "diff": {
+      "point": 0.024283272307976445,
+      "lo": -0.034933373446885595,
+      "hi": 0.10987062319232972,
+      "dropped": 0
+     },
+     "p": 0.35364635364635366,
+     "per_seed": {
+      "42": {
+       "point": 0.00026438391284289153,
+       "lo": -0.05150957066170173,
+       "hi": 0.08272136020939248,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.06181794091208426,
+       "lo": -0.03216217866893574,
+       "hi": 0.1691468020961653,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.010767492099002185,
+       "lo": -0.04399394386177041,
+       "hi": 0.1082742878672633,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef-flash",
+     "a_value": 0.5768847349678381,
+     "b_value": 0.41313304531358347,
+     "diff": {
+      "point": 0.16375168965425463,
+      "lo": 0.0782823750601881,
+      "hi": 0.26690711406522466,
+      "dropped": 0
+     },
+     "p": 0.001998001998001998,
+     "per_seed": {
+      "42": {
+       "point": 0.13973280125912108,
+       "lo": 0.055492837948918995,
+       "hi": 0.24722045017544184,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.20128635825836244,
+       "lo": 0.0856183337891258,
+       "hi": 0.31189393598854603,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.15023590944528037,
+       "lo": 0.0689234061203311,
+       "hi": 0.26520419850407906,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 3,
+     "k_behind": 0,
+     "p_holm": 0.011988011988011988,
+     "excludes_zero": true,
+     "holm": true,
+     "above_threshold": true,
+     "meaningful": true,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef",
+     "a_value": 0.5758994685636284,
+     "b_value": 0.5526014626598617,
+     "diff": {
+      "point": 0.02329800590376674,
+      "lo": -0.05203738804328957,
+      "hi": 0.10030664608747279,
+      "dropped": 0
+     },
+     "p": 0.5534465534465535,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef-flash",
+     "a_value": 0.5758994685636284,
+     "b_value": 0.41313304531358347,
+     "diff": {
+      "point": 0.16276642325004492,
+      "lo": 0.07245273689473924,
+      "hi": 0.24317502866563215,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.015984015984015984,
+     "excludes_zero": true,
+     "holm": true,
+     "above_threshold": true,
+     "meaningful": true,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Clef",
+     "b": "Clef-flash",
+     "a_value": 0.5526014626598617,
+     "b_value": 0.41313304531358347,
+     "diff": {
+      "point": 0.13946841734627818,
+      "lo": 0.06678497237650757,
+      "hi": 0.21602980976287342,
+      "dropped": 0
+     },
+     "p": 0.001998001998001998,
+     "p_holm": 0.011988011988011988,
+     "excludes_zero": true,
+     "holm": true,
+     "above_threshold": true,
+     "meaningful": true,
+     "p_ci_disagree": false
+    }
+   ]
+  },
+  "fb_top1": {
+   "raw": [
+    {
+     "a": "Kev-4B",
+     "b": "Jev",
+     "a_value": 0.6714975845410628,
+     "b_value": 0.6963768115942028,
+     "diff": {
+      "point": -0.02487922705314005,
+      "lo": -0.07229327319462626,
+      "hi": 0.02364525788862086,
+      "dropped": 0
+     },
+     "p": 0.3156843156843157,
+     "per_seed": {
+      "42": {
+       "point": -0.047826086956521685,
+       "lo": -0.11277072877641914,
+       "hi": 0.011696837323082354,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.015217391304347738,
+       "lo": -0.06953107888116017,
+       "hi": 0.03983270372369127,
+       "dropped": 0
+      },
+      "44": {
+       "point": -0.01159420289855062,
+       "lo": -0.05871690815993036,
+       "hi": 0.03758183142440946,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 0.9470529470529472,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef",
+     "a_value": 0.6714975845410628,
+     "b_value": 0.7137681159420289,
+     "diff": {
+      "point": -0.04227053140096615,
+      "lo": -0.09565714996578964,
+      "hi": 0.009177512267975196,
+      "dropped": 0
+     },
+     "p": 0.11788211788211789,
+     "per_seed": {
+      "42": {
+       "point": -0.06521739130434778,
+       "lo": -0.1339008235137573,
+       "hi": -0.0031733630952381947,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.032608695652173836,
+       "lo": -0.08696892048272437,
+       "hi": 0.024652808153267397,
+       "dropped": 0
+      },
+      "44": {
+       "point": -0.02898550724637672,
+       "lo": -0.08335176991150446,
+       "hi": 0.02150886747660939,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 1,
+     "p_holm": 0.5894105894105894,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef-flash",
+     "a_value": 0.6714975845410628,
+     "b_value": 0.6521739130434783,
+     "diff": {
+      "point": 0.019323671497584516,
+      "lo": -0.05958855119365888,
+      "hi": 0.08577935772154016,
+      "dropped": 0
+     },
+     "p": 0.6233766233766234,
+     "per_seed": {
+      "42": {
+       "point": -0.0036231884057971175,
+       "lo": -0.0913267036694419,
+       "hi": 0.0735873794620199,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.02898550724637683,
+       "lo": -0.050985876488507324,
+       "hi": 0.09723646161934803,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.03260869565217395,
+       "lo": -0.04812883739354336,
+       "hi": 0.09712288074192138,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 0.9470529470529472,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef",
+     "a_value": 0.6963768115942028,
+     "b_value": 0.7137681159420289,
+     "diff": {
+      "point": -0.017391304347826098,
+      "lo": -0.061161118041478287,
+      "hi": 0.021570537305831455,
+      "dropped": 0
+     },
+     "p": 0.41358641358641357,
+     "p_holm": 0.9470529470529472,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef-flash",
+     "a_value": 0.6963768115942028,
+     "b_value": 0.6521739130434783,
+     "diff": {
+      "point": 0.04420289855072457,
+      "lo": -0.02598790503210399,
+      "hi": 0.09097367868025635,
+      "dropped": 0
+     },
+     "p": 0.17782217782217782,
+     "p_holm": 0.7112887112887113,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Clef",
+     "b": "Clef-flash",
+     "a_value": 0.7137681159420289,
+     "b_value": 0.6521739130434783,
+     "diff": {
+      "point": 0.061594202898550665,
+      "lo": 0.0,
+      "hi": 0.1111217948717948,
+      "dropped": 0
+     },
+     "p": 0.057942057942057944,
+     "p_holm": 0.34765234765234765,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    }
+   ],
+   "bcts": [
+    {
+     "a": "Kev-4B",
+     "b": "Jev",
+     "a_value": 0.5942028985507246,
+     "b_value": 0.6123188405797102,
+     "diff": {
+      "point": -0.018115942028985588,
+      "lo": -0.11954779486484655,
+      "hi": 0.08994708994709,
+      "dropped": 0
+     },
+     "p": 0.8691308691308691,
+     "per_seed": {
+      "42": {
+       "point": -0.03985507246376818,
+       "lo": -0.17271775641620996,
+       "hi": 0.09454513148542999,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.0253623188405796,
+       "lo": -0.04205482077822497,
+       "hi": 0.11112459546925559,
+       "dropped": 0
+      },
+      "44": {
+       "point": -0.03985507246376818,
+       "lo": -0.16821928311290016,
+       "hi": 0.09326424870466321,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef",
+     "a_value": 0.5942028985507246,
+     "b_value": 0.5615942028985508,
+     "diff": {
+      "point": 0.032608695652173836,
+      "lo": -0.044120672960542194,
+      "hi": 0.12190592334494779,
+      "dropped": 0
+     },
+     "p": 0.3776223776223776,
+     "per_seed": {
+      "42": {
+       "point": 0.010869565217391242,
+       "lo": -0.06289970208540217,
+       "hi": 0.1160436248834039,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.07608695652173902,
+       "lo": -0.03893774319066156,
+       "hi": 0.18275520278317553,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.010869565217391242,
+       "lo": -0.062023189933460704,
+       "hi": 0.11121794871794867,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef-flash",
+     "a_value": 0.5942028985507246,
+     "b_value": 0.44565217391304346,
+     "diff": {
+      "point": 0.14855072463768115,
+      "lo": 0.039065065681444855,
+      "hi": 0.27648144983671297,
+      "dropped": 0
+     },
+     "p": 0.005994005994005994,
+     "per_seed": {
+      "42": {
+       "point": 0.12681159420289856,
+       "lo": 0.022377808758405834,
+       "hi": 0.2685885106827093,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.19202898550724634,
+       "lo": 0.04563843412406727,
+       "hi": 0.3164704256495301,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.12681159420289856,
+       "lo": 0.027128033205619382,
+       "hi": 0.26193609022556386,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 3,
+     "k_behind": 0,
+     "p_holm": 0.023976023976023976,
+     "excludes_zero": true,
+     "holm": true,
+     "above_threshold": true,
+     "meaningful": true,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef",
+     "a_value": 0.6123188405797102,
+     "b_value": 0.5615942028985508,
+     "diff": {
+      "point": 0.050724637681159424,
+      "lo": -0.042268611670020176,
+      "hi": 0.1423214285714286,
+      "dropped": 0
+     },
+     "p": 0.4015984015984016,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef-flash",
+     "a_value": 0.6123188405797102,
+     "b_value": 0.44565217391304346,
+     "diff": {
+      "point": 0.16666666666666674,
+      "lo": 0.05171638152646041,
+      "hi": 0.2650645593125189,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.023976023976023976,
+     "excludes_zero": true,
+     "holm": true,
+     "above_threshold": true,
+     "meaningful": true,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Clef",
+     "b": "Clef-flash",
+     "a_value": 0.5615942028985508,
+     "b_value": 0.44565217391304346,
+     "diff": {
+      "point": 0.11594202898550732,
+      "lo": 0.05585165330790443,
+      "hi": 0.20183706774876495,
+      "dropped": 0
+     },
+     "p": 0.003996003996003996,
+     "p_holm": 0.023976023976023976,
+     "excludes_zero": true,
+     "holm": true,
+     "above_threshold": true,
+     "meaningful": true,
+     "p_ci_disagree": false
+    }
+   ]
+  },
+  "rf_idodtd": {
+   "raw": [
+    {
+     "a": "Kev-4B",
+     "b": "Jev",
+     "a_value": 0.547479634178242,
+     "b_value": 0.5264919282365097,
+     "diff": {
+      "point": 0.02098770594173227,
+      "lo": -0.0666152395352462,
+      "hi": 0.12140683348814829,
+      "dropped": 0
+     },
+     "p": 0.6833166833166833,
+     "per_seed": {
+      "42": {
+       "point": 0.01002580977376566,
+       "lo": -0.08537686353418275,
+       "hi": 0.10345196842818861,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.000921038456071499,
+       "lo": -0.09049876142825787,
+       "hi": 0.1236186919630893,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.052016269595359654,
+       "lo": -0.05882854074260895,
+       "hi": 0.1777463098064599,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef",
+     "a_value": 0.547479634178242,
+     "b_value": 0.5755061173770692,
+     "diff": {
+      "point": -0.02802648319882728,
+      "lo": -0.10259315375621304,
+      "hi": 0.06264690824598225,
+      "dropped": 0
+     },
+     "p": 0.5094905094905094,
+     "per_seed": {
+      "42": {
+       "point": -0.03898837936679389,
+       "lo": -0.1320727160378397,
+       "hi": 0.061755099617724074,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.04809315068448805,
+       "lo": -0.11628098423908732,
+       "hi": 0.06425111311473895,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.0030020804548001045,
+       "lo": -0.0931120549164355,
+       "hi": 0.11256894092819686,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef-flash",
+     "a_value": 0.547479634178242,
+     "b_value": 0.5366443628675795,
+     "diff": {
+      "point": 0.01083527131066242,
+      "lo": -0.07129782602123676,
+      "hi": 0.1110317292760037,
+      "dropped": 0
+     },
+     "p": 0.8031968031968032,
+     "per_seed": {
+      "42": {
+       "point": -0.0001266248573041917,
+       "lo": -0.09366195773138089,
+       "hi": 0.10504467785142452,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.009231396174998352,
+       "lo": -0.09162051142688302,
+       "hi": 0.11231575061972539,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.0418638349642898,
+       "lo": -0.06441619550037389,
+       "hi": 0.1582703431176974,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef",
+     "a_value": 0.5264919282365097,
+     "b_value": 0.5755061173770692,
+     "diff": {
+      "point": -0.04901418914055955,
+      "lo": -0.09539095020138982,
+      "hi": 0.004130921057790773,
+      "dropped": 0
+     },
+     "p": 0.07392607392607392,
+     "p_holm": 0.4435564435564435,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef-flash",
+     "a_value": 0.5264919282365097,
+     "b_value": 0.5366443628675795,
+     "diff": {
+      "point": -0.010152434631069851,
+      "lo": -0.02911628643858603,
+      "hi": 0.01449559700129714,
+      "dropped": 0
+     },
+     "p": 0.4095904095904096,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Clef",
+     "b": "Clef-flash",
+     "a_value": 0.5755061173770692,
+     "b_value": 0.5366443628675795,
+     "diff": {
+      "point": 0.0388617545094897,
+      "lo": -0.0040671365193157335,
+      "hi": 0.08089681260975487,
+      "dropped": 0
+     },
+     "p": 0.08791208791208792,
+     "p_holm": 0.4435564435564435,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    }
+   ],
+   "bcts": [
+    {
+     "a": "Kev-4B",
+     "b": "Jev",
+     "a_value": 0.578606412688468,
+     "b_value": 0.5784884630531772,
+     "diff": {
+      "point": 0.00011794963529077052,
+      "lo": -0.044067717921609066,
+      "hi": 0.09068312282510144,
+      "dropped": 0
+     },
+     "p": 0.973026973026973,
+     "per_seed": {
+      "42": {
+       "point": -0.006313990983522588,
+       "lo": -0.045832139729761655,
+       "hi": 0.07976511655303299,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.012250108111666491,
+       "lo": -0.04482572263879862,
+       "hi": 0.12174757581602345,
+       "dropped": 0
+      },
+      "44": {
+       "point": -0.00558226822227148,
+       "lo": -0.06922734251447485,
+       "hi": 0.08853422733619157,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef",
+     "a_value": 0.578606412688468,
+     "b_value": 0.5490564646911397,
+     "diff": {
+      "point": 0.029549947997328352,
+      "lo": -0.05661599479792866,
+      "hi": 0.09922900276355998,
+      "dropped": 0
+     },
+     "p": 0.5094905094905094,
+     "per_seed": {
+      "42": {
+       "point": 0.023118007378514993,
+       "lo": -0.07549521108302466,
+       "hi": 0.11395116364895509,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.04168210647370407,
+       "lo": -0.05403389638864723,
+       "hi": 0.11994407969283771,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.0238497301397661,
+       "lo": -0.06529710324710199,
+       "hi": 0.08630897537482268,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef-flash",
+     "a_value": 0.578606412688468,
+     "b_value": 0.5305608873463544,
+     "diff": {
+      "point": 0.04804552534211359,
+      "lo": -0.012036916496661389,
+      "hi": 0.11716426985322796,
+      "dropped": 0
+     },
+     "p": 0.10789210789210789,
+     "per_seed": {
+      "42": {
+       "point": 0.041613584723300234,
+       "lo": -0.015342411125983453,
+       "hi": 0.1077573770450593,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.060177683818489314,
+       "lo": -0.00421033968166051,
+       "hi": 0.14783085123212322,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.04234530748455134,
+       "lo": -0.040386983848834795,
+       "hi": 0.11663193615767382,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 0.6473526473526473,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef",
+     "a_value": 0.5784884630531772,
+     "b_value": 0.5490564646911397,
+     "diff": {
+      "point": 0.02943199836203758,
+      "lo": -0.07765159909605013,
+      "hi": 0.0970204736882096,
+      "dropped": 0
+     },
+     "p": 0.6493506493506493,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef-flash",
+     "a_value": 0.5784884630531772,
+     "b_value": 0.5305608873463544,
+     "diff": {
+      "point": 0.04792757570682282,
+      "lo": -0.012235986671142231,
+      "hi": 0.09066284851261944,
+      "dropped": 0
+     },
+     "p": 0.10989010989010989,
+     "p_holm": 0.6473526473526473,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Clef",
+     "b": "Clef-flash",
+     "a_value": 0.5490564646911397,
+     "b_value": 0.5305608873463544,
+     "diff": {
+      "point": 0.01849557734478524,
+      "lo": -0.053046664538014675,
+      "hi": 0.11783310330690093,
+      "dropped": 0
+     },
+     "p": 0.6333666333666333,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    }
+   ]
+  },
+  "rf_four_way": {
+   "raw": [
+    {
+     "a": "Kev-4B",
+     "b": "Jev",
+     "a_value": 0.39407182867417023,
+     "b_value": 0.37431569473822995,
+     "diff": {
+      "point": 0.01975613393594028,
+      "lo": -0.039126873124504837,
+      "hi": 0.11523784768193794,
+      "dropped": 0
+     },
+     "p": 0.48151848151848153,
+     "per_seed": {
+      "42": {
+       "point": 0.017160185079940937,
+       "lo": -0.04754010949156685,
+       "hi": 0.2702273812487872,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.00040237540477389144,
+       "lo": -0.06603851673166815,
+       "hi": 0.08639475152232716,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.042510592132653735,
+       "lo": -0.03717487024070748,
+       "hi": 0.128900760268267,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef",
+     "a_value": 0.39407182867417023,
+     "b_value": 0.39425080055921174,
+     "diff": {
+      "point": -0.0001789718850415123,
+      "lo": -0.0512659826143686,
+      "hi": 0.11014446219499138,
+      "dropped": 0
+     },
+     "p": 0.8671328671328671,
+     "per_seed": {
+      "42": {
+       "point": -0.002774920741040854,
+       "lo": -0.0811133234548584,
+       "hi": 0.271584206048483,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.020337481225755683,
+       "lo": -0.0745495790437364,
+       "hi": 0.055290738851963554,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.022575486311671944,
+       "lo": -0.034868729570942156,
+       "hi": 0.08195259432394211,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef-flash",
+     "a_value": 0.39407182867417023,
+     "b_value": 0.40382454846457183,
+     "diff": {
+      "point": -0.009752719790401598,
+      "lo": -0.07933909562078872,
+      "hi": 0.12434467461314774,
+      "dropped": 0
+     },
+     "p": 1.0,
+     "per_seed": {
+      "42": {
+       "point": -0.01234866864640094,
+       "lo": -0.1067953144969153,
+       "hi": 0.28687117146245206,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.02991122913111577,
+       "lo": -0.09524051466787258,
+       "hi": 0.05970794197026617,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.013001738406311858,
+       "lo": -0.06330811465789725,
+       "hi": 0.10103885404525297,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef",
+     "a_value": 0.37431569473822995,
+     "b_value": 0.39425080055921174,
+     "diff": {
+      "point": -0.01993510582098179,
+      "lo": -0.07761946760285117,
+      "hi": 0.03313075578760377,
+      "dropped": 0
+     },
+     "p": 0.5354645354645354,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef-flash",
+     "a_value": 0.37431569473822995,
+     "b_value": 0.40382454846457183,
+     "diff": {
+      "point": -0.029508853726341877,
+      "lo": -0.08484062367168906,
+      "hi": 0.030058576358784388,
+      "dropped": 0
+     },
+     "p": 0.4855144855144855,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Clef",
+     "b": "Clef-flash",
+     "a_value": 0.39425080055921174,
+     "b_value": 0.40382454846457183,
+     "diff": {
+      "point": -0.009573747905360086,
+      "lo": -0.05801482474681584,
+      "hi": 0.053849136767367446,
+      "dropped": 0
+     },
+     "p": 0.8451548451548452,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    }
+   ],
+   "bcts": [
+    {
+     "a": "Kev-4B",
+     "b": "Jev",
+     "a_value": 0.4175063559613723,
+     "b_value": 0.5404850694538859,
+     "diff": {
+      "point": -0.12297871349251355,
+      "lo": -0.16570371822060273,
+      "hi": 0.08497203576799016,
+      "dropped": 0
+     },
+     "p": 0.5094905094905094,
+     "per_seed": {
+      "42": {
+       "point": -0.1284752655323172,
+       "lo": -0.16633645499812091,
+       "hi": 0.039525314616823966,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.11581953582910598,
+       "lo": -0.1626238292788107,
+       "hi": 0.05846255694028276,
+       "dropped": 0
+      },
+      "44": {
+       "point": -0.12464133911611752,
+       "lo": -0.18000810672530643,
+       "hi": 0.19437187436646555,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": true,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef",
+     "a_value": 0.4175063559613723,
+     "b_value": 0.402652647329871,
+     "diff": {
+      "point": 0.014853708631501317,
+      "lo": -0.04975168120758654,
+      "hi": 0.09290980342926665,
+      "dropped": 0
+     },
+     "p": 0.5394605394605395,
+     "per_seed": {
+      "42": {
+       "point": 0.009357156591697668,
+       "lo": -0.06686330240162483,
+       "hi": 0.07836280276921735,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.022012886294908884,
+       "lo": -0.046807838329904684,
+       "hi": 0.08278549049273615,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.013191083007897342,
+       "lo": -0.05143306582491847,
+       "hi": 0.19798718008795582,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef-flash",
+     "a_value": 0.4175063559613723,
+     "b_value": 0.4523026315789474,
+     "diff": {
+      "point": -0.03479627561757509,
+      "lo": -0.08486805049131027,
+      "hi": 0.120410403687096,
+      "dropped": 0
+     },
+     "p": 0.7792207792207793,
+     "per_seed": {
+      "42": {
+       "point": -0.04029282765737874,
+       "lo": -0.09272766955037641,
+       "hi": 0.0867969093364858,
+       "dropped": 0
+      },
+      "43": {
+       "point": -0.027637097954167522,
+       "lo": -0.08106122729954562,
+       "hi": 0.10138184542783904,
+       "dropped": 0
+      },
+      "44": {
+       "point": -0.036458901241179065,
+       "lo": -0.09812006051532056,
+       "hi": 0.2311794351637765,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef",
+     "a_value": 0.5404850694538859,
+     "b_value": 0.402652647329871,
+     "diff": {
+      "point": 0.13783242212401486,
+      "lo": -0.04291321971710589,
+      "hi": 0.18824763064413153,
+      "dropped": 0
+     },
+     "p": 0.2217782217782218,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": true,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef-flash",
+     "a_value": 0.5404850694538859,
+     "b_value": 0.4523026315789474,
+     "diff": {
+      "point": 0.08818243787493846,
+      "lo": 0.016350790512162452,
+      "hi": 0.12282440282050971,
+      "dropped": 0
+     },
+     "p": 0.00999000999000999,
+     "p_holm": 0.05994005994005994,
+     "excludes_zero": true,
+     "holm": false,
+     "above_threshold": true,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Clef",
+     "b": "Clef-flash",
+     "a_value": 0.402652647329871,
+     "b_value": 0.4523026315789474,
+     "diff": {
+      "point": -0.049649984249076407,
+      "lo": -0.10159837022970286,
+      "hi": 0.08006048550228684,
+      "dropped": 0
+     },
+     "p": 0.6793206793206793,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    }
+   ]
+  },
+  "fb_det_auprc": {
+   "raw": [
+    {
+     "a": "Kev-4B",
+     "b": "Jev",
+     "a_value": 0.1608528594336797,
+     "b_value": 0.13741415073678437,
+     "diff": {
+      "point": 0.023438708696895322,
+      "lo": -0.003075951185893394,
+      "hi": 0.059975575032191863,
+      "dropped": 0
+     },
+     "p": 0.07592407592407592,
+     "per_seed": {
+      "42": {
+       "point": 0.015351453123453651,
+       "lo": -0.016022692606129357,
+       "hi": 0.05480354379126655,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.021074965974713478,
+       "lo": -0.00898539145280771,
+       "hi": 0.06526598286528547,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.03388970699251881,
+       "lo": 0.005741917242510262,
+       "hi": 0.07581166587923416,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 1,
+     "k_behind": 0,
+     "p_holm": 0.39560439560439564,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef",
+     "a_value": 0.1608528594336797,
+     "b_value": 0.15174623898032955,
+     "diff": {
+      "point": 0.009106620453350145,
+      "lo": -0.023212508129462232,
+      "hi": 0.05307836443456172,
+      "dropped": 0
+     },
+     "p": 0.4075924075924076,
+     "per_seed": {
+      "42": {
+       "point": 0.0010193648799084742,
+       "lo": -0.034800699225994956,
+       "hi": 0.049933300000187655,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.006742877731168301,
+       "lo": -0.027040743715139808,
+       "hi": 0.0580131184342494,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.019557618748973632,
+       "lo": -0.018280394754010422,
+       "hi": 0.06937196609177931,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef-flash",
+     "a_value": 0.1608528594336797,
+     "b_value": 0.11852989622420344,
+     "diff": {
+      "point": 0.04232296320947625,
+      "lo": -0.0031990999786162514,
+      "hi": 0.08445806233421882,
+      "dropped": 0
+     },
+     "p": 0.06593406593406594,
+     "per_seed": {
+      "42": {
+       "point": 0.034235707636034576,
+       "lo": -0.014945059252522751,
+       "hi": 0.08049558984319617,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.0399592204872944,
+       "lo": -0.0028173431170730283,
+       "hi": 0.08449884374418097,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.052773961505099734,
+       "lo": -0.00016754762721030793,
+       "hi": 0.10139578579545083,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 0,
+     "k_behind": 0,
+     "p_holm": 0.39560439560439564,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": true,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef",
+     "a_value": 0.13741415073678437,
+     "b_value": 0.15174623898032955,
+     "diff": {
+      "point": -0.014332088243545177,
+      "lo": -0.04438977646839287,
+      "hi": 0.02257137738344334,
+      "dropped": 0
+     },
+     "p": 0.43156843156843155,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef-flash",
+     "a_value": 0.13741415073678437,
+     "b_value": 0.11852989622420344,
+     "diff": {
+      "point": 0.018884254512580925,
+      "lo": -0.03067962070660779,
+      "hi": 0.05985695420992605,
+      "dropped": 0
+     },
+     "p": 0.41358641358641357,
+     "p_holm": 1.0,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Clef",
+     "b": "Clef-flash",
+     "a_value": 0.15174623898032955,
+     "b_value": 0.11852989622420344,
+     "diff": {
+      "point": 0.0332163427561261,
+      "lo": -0.01649726003868118,
+      "hi": 0.06600581845556411,
+      "dropped": 0
+     },
+     "p": 0.1798201798201798,
+     "p_holm": 0.7192807192807192,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": true,
+     "meaningful": false,
+     "p_ci_disagree": false
+    }
+   ],
+   "bcts": [
+    {
+     "a": "Kev-4B",
+     "b": "Jev",
+     "a_value": 0.16595263410121341,
+     "b_value": 0.11768602705614066,
+     "diff": {
+      "point": 0.048266607045072754,
+      "lo": 0.015172290131784595,
+      "hi": 0.09086830461594886,
+      "dropped": 0
+     },
+     "p": 0.00999000999000999,
+     "per_seed": {
+      "42": {
+       "point": 0.04154678596766338,
+       "lo": 0.00529202022154542,
+       "hi": 0.08802740979930361,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.04532522595169909,
+       "lo": 0.01133668083119201,
+       "hi": 0.09776926154486171,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.05792780921585579,
+       "lo": 0.020134369053654125,
+       "hi": 0.1030655690184341,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 3,
+     "k_behind": 0,
+     "p_holm": 0.04995004995004995,
+     "excludes_zero": true,
+     "holm": true,
+     "above_threshold": true,
+     "meaningful": true,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef",
+     "a_value": 0.16595263410121341,
+     "b_value": 0.12364815372543103,
+     "diff": {
+      "point": 0.04230448037578238,
+      "lo": 0.0029425718461124654,
+      "hi": 0.09698988754542662,
+      "dropped": 0
+     },
+     "p": 0.03596403596403597,
+     "per_seed": {
+      "42": {
+       "point": 0.03558465929837301,
+       "lo": -0.005170603722770239,
+       "hi": 0.09169497148951106,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.03936309928240872,
+       "lo": 0.0014519604983871859,
+       "hi": 0.10256616540446534,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.05196568254656542,
+       "lo": 0.008047513450408996,
+       "hi": 0.10917349638244782,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 2,
+     "k_behind": 0,
+     "p_holm": 0.14385614385614387,
+     "excludes_zero": true,
+     "holm": false,
+     "above_threshold": true,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Kev-4B",
+     "b": "Clef-flash",
+     "a_value": 0.16595263410121341,
+     "b_value": 0.08686388731171173,
+     "diff": {
+      "point": 0.07908874678950169,
+      "lo": 0.040926624230789646,
+      "hi": 0.13618008492590875,
+      "dropped": 0
+     },
+     "p": 0.001998001998001998,
+     "per_seed": {
+      "42": {
+       "point": 0.07236892571209232,
+       "lo": 0.03197438225523809,
+       "hi": 0.12976615375255685,
+       "dropped": 0
+      },
+      "43": {
+       "point": 0.07614736569612802,
+       "lo": 0.04128155015713553,
+       "hi": 0.1353729002761144,
+       "dropped": 0
+      },
+      "44": {
+       "point": 0.08874994896028472,
+       "lo": 0.04372133710182965,
+       "hi": 0.1483550184225595,
+       "dropped": 0
+      }
+     },
+     "k_ahead": 3,
+     "k_behind": 0,
+     "p_holm": 0.011988011988011988,
+     "excludes_zero": true,
+     "holm": true,
+     "above_threshold": true,
+     "meaningful": true,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef",
+     "a_value": 0.11768602705614066,
+     "b_value": 0.12364815372543103,
+     "diff": {
+      "point": -0.005962126669290371,
+      "lo": -0.03159863942762882,
+      "hi": 0.030291318062418086,
+      "dropped": 0
+     },
+     "p": 0.8851148851148851,
+     "p_holm": 0.8851148851148851,
+     "excludes_zero": false,
+     "holm": false,
+     "above_threshold": false,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Jev",
+     "b": "Clef-flash",
+     "a_value": 0.11768602705614066,
+     "b_value": 0.08686388731171173,
+     "diff": {
+      "point": 0.030822139744428934,
+      "lo": 0.0021726570294968287,
+      "hi": 0.07179294989005348,
+      "dropped": 0
+     },
+     "p": 0.04595404595404595,
+     "p_holm": 0.14385614385614387,
+     "excludes_zero": true,
+     "holm": false,
+     "above_threshold": true,
+     "meaningful": false,
+     "p_ci_disagree": false
+    },
+    {
+     "a": "Clef",
+     "b": "Clef-flash",
+     "a_value": 0.12364815372543103,
+     "b_value": 0.08686388731171173,
+     "diff": {
+      "point": 0.036784266413719305,
+      "lo": 0.0012810215705823611,
+      "hi": 0.07540462570670955,
+      "dropped": 0
+     },
+     "p": 0.04995004995004995,
+     "p_holm": 0.14385614385614387,
+     "excludes_zero": true,
+     "holm": false,
+     "above_threshold": true,
+     "meaningful": false,
+     "p_ci_disagree": false
+    }
+   ]
+  }
+ },
+ "groups": {
+  "pairs": [
+   [
+    "Kev-4B",
+    "RLCD Laya-512"
+   ],
+   [
+    "Kev-4B",
+    "CE-only Laya-512"
+   ],
+   [
+    "Jev",
+    "RLCD Laya-512"
+   ],
+   [
+    "Jev",
+    "CE-only Laya-512"
+   ],
+   [
+    "Clef",
+    "RLCD Laya-512"
+   ],
+   [
+    "Clef",
+    "CE-only Laya-512"
+   ],
+   [
+    "Clef-flash",
+    "RLCD Laya-512"
+   ],
+   [
+    "Clef-flash",
+    "CE-only Laya-512"
+   ],
+   [
+    "RLCD Laya-512",
+    "CodeBERT CE"
+   ],
+   [
+    "CE-only Laya-512",
+    "CodeBERT CE"
+   ]
+  ],
+  "tables": {
+   "fb_macro_f1": {
+    "raw": {
+     "rows": [
+      {
+       "a": "Kev-4B",
+       "b": "RLCD Laya-512",
+       "a_value": 0.6399678564073837,
+       "b_value": 0.41086150436508034,
+       "diff": {
+        "point": 0.2291063520423034,
+        "lo": 0.15801414002195469,
+        "hi": 0.2862664819621932,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.09965877713703541,
+         "lo": 0.014404033261903022,
+         "hi": 0.18879061034109296,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.24398382579143257,
+         "lo": 0.15093122654040658,
+         "hi": 0.3376338467298991,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.34367645319844187,
+         "lo": 0.20651227446286274,
+         "hi": 0.4605782108280764,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Kev-4B",
+       "b": "CE-only Laya-512",
+       "a_value": 0.6399678564073837,
+       "b_value": 0.3982477300973804,
+       "diff": {
+        "point": 0.24172012631000334,
+        "lo": 0.1695606730006573,
+        "hi": 0.3084829357832984,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.1546540920789296,
+         "lo": 0.06190862525597775,
+         "hi": 0.2479642177644349,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.13982645764054236,
+         "lo": 0.06685910823187745,
+         "hi": 0.21701999568074692,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.43067982921053777,
+         "lo": 0.29694425360015914,
+         "hi": 0.5507873813829917,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "RLCD Laya-512",
+       "a_value": 0.6590630926739305,
+       "b_value": 0.41086150436508034,
+       "diff": {
+        "point": 0.24820158830885014,
+        "lo": 0.17169766895895813,
+        "hi": 0.30710373129058066,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.14275277941521813,
+         "lo": 0.04555644354312666,
+         "hi": 0.2264631723256513,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.2625437690954974,
+         "lo": 0.16933965025893877,
+         "hi": 0.35335555298462124,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.33930821641583464,
+         "lo": 0.19983034960499707,
+         "hi": 0.45307759196875563,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "CE-only Laya-512",
+       "a_value": 0.6590630926739305,
+       "b_value": 0.3982477300973804,
+       "diff": {
+        "point": 0.2608153625765501,
+        "lo": 0.18128231902810968,
+        "hi": 0.33073341198742834,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.19774809435711233,
+         "lo": 0.1097974486148312,
+         "hi": 0.2876841599803658,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1583864009446072,
+         "lo": 0.08317206772596515,
+         "hi": 0.23676350397430984,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.42631159242793054,
+         "lo": 0.285442217730434,
+         "hi": 0.5414197088514234,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "RLCD Laya-512",
+       "a_value": 0.6884538254786807,
+       "b_value": 0.41086150436508034,
+       "diff": {
+        "point": 0.2775923211136004,
+        "lo": 0.20362065244904629,
+        "hi": 0.3299835380341413,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.17214351221996838,
+         "lo": 0.0936972793108519,
+         "hi": 0.2446916530700932,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.29193450190024767,
+         "lo": 0.20585751245716008,
+         "hi": 0.38298816649566103,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.3686989492205849,
+         "lo": 0.22475959423706818,
+         "hi": 0.481653844515594,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "CE-only Laya-512",
+       "a_value": 0.6884538254786807,
+       "b_value": 0.3982477300973804,
+       "diff": {
+        "point": 0.2902060953813003,
+        "lo": 0.21057546433684543,
+        "hi": 0.364597251769525,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.22713882716186257,
+         "lo": 0.13805177981233457,
+         "hi": 0.31530321561799834,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.18777713374935745,
+         "lo": 0.10618386788668746,
+         "hi": 0.2721641757496683,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.4557023252326808,
+         "lo": 0.31664582403140523,
+         "hi": 0.5716968788458737,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5891134726856528,
+       "b_value": 0.41086150436508034,
+       "diff": {
+        "point": 0.1782519683205725,
+        "lo": 0.11087338645926934,
+        "hi": 0.24068110120868386,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.07280315942694049,
+         "lo": -0.027376403560469297,
+         "hi": 0.1745846941233804,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.19259414910721978,
+         "lo": 0.09528171273245518,
+         "hi": 0.30023536639211573,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.269358596427557,
+         "lo": 0.1595069621140216,
+         "hi": 0.36887134352814854,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5891134726856528,
+       "b_value": 0.3982477300973804,
+       "diff": {
+        "point": 0.19086574258827244,
+        "lo": 0.12382328244700368,
+        "hi": 0.27254888245101005,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.12779847436883468,
+         "lo": 0.04040332178831468,
+         "hi": 0.22684310746616088,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.08843678095632956,
+         "lo": -0.0008688884040486231,
+         "hi": 0.18854344702272657,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.3563619724396529,
+         "lo": 0.24643093338602612,
+         "hi": 0.4656549511009137,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "RLCD Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.41086150436508034,
+       "b_value": 0.22140139185555943,
+       "diff": {
+        "point": 0.1894601125095209,
+        "lo": 0.10720005151378183,
+        "hi": 0.27620068566538547,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.31891770904865036,
+         "lo": 0.20697162727211277,
+         "hi": 0.4151264702336971,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1643630946222041,
+         "lo": 0.05082519400835041,
+         "hi": 0.2822518207174739,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.08509953385770849,
+         "lo": -0.03428796616980848,
+         "hi": 0.23271558759257743,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "CE-only Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.3982477300973804,
+       "b_value": 0.22140139185555943,
+       "diff": {
+        "point": 0.17684633824182097,
+        "lo": 0.10750851425503431,
+        "hi": 0.24219162080924428,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.26392239410675616,
+         "lo": 0.1765688296923913,
+         "hi": 0.33831407134425334,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.2685204627730943,
+         "lo": 0.16972080507868798,
+         "hi": 0.3846290841474376,
+         "dropped": 0
+        },
+        "44": {
+         "point": -0.0019038421543874084,
+         "lo": -0.11790991596341727,
+         "hi": 0.1098825090135372,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      }
+     ],
+     "verdict": {
+      "top_minus_laya": {
+       "pairs": 8,
+       "ahead_holm": 8,
+       "ahead_raw": 8
+      },
+      "laya_minus_codebert": {
+       "pairs": 2,
+       "ahead_holm": 2,
+       "ahead_raw": 2
+      }
+     }
+    },
+    "bcts": {
+     "rows": [
+      {
+       "a": "Kev-4B",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5768847349678381,
+       "b_value": 0.3267318997321757,
+       "diff": {
+        "point": 0.2501528352356624,
+        "lo": 0.1873484159401516,
+        "hi": 0.3058215102442623,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.16117378096737267,
+         "lo": 0.07237136094341208,
+         "hi": 0.2239920328602214,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.3279142135148093,
+         "lo": 0.24954956325762492,
+         "hi": 0.40035171455064994,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.26137051122480515,
+         "lo": 0.1704602343242932,
+         "hi": 0.3599629728735435,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Kev-4B",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5768847349678381,
+       "b_value": 0.2768956063967594,
+       "diff": {
+        "point": 0.2999891285710787,
+        "lo": 0.2337465456618854,
+        "hi": 0.38064715612006544,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.2402405385838099,
+         "lo": 0.1527494423023002,
+         "hi": 0.33114935191975886,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.2798417540003205,
+         "lo": 0.20119576503425218,
+         "hi": 0.3531588182158136,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.37988509312910557,
+         "lo": 0.27767411935542996,
+         "hi": 0.5070254198993215,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5758994685636284,
+       "b_value": 0.3267318997321757,
+       "diff": {
+        "point": 0.2491675688314527,
+        "lo": 0.1454620636662253,
+        "hi": 0.3135491112080621,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.18420740295829652,
+         "lo": 0.04223264639308404,
+         "hi": 0.26270670709311617,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.2893942785064918,
+         "lo": 0.1951835517488469,
+         "hi": 0.3534843582386987,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.2739010250295697,
+         "lo": 0.17257425115420444,
+         "hi": 0.34708634555757734,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5758994685636284,
+       "b_value": 0.2768956063967594,
+       "diff": {
+        "point": 0.29900386216686897,
+        "lo": 0.2135705832875871,
+        "hi": 0.36784556105945315,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.26327416057473374,
+         "lo": 0.1522811252530637,
+         "hi": 0.3354958904976076,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.241321818992003,
+         "lo": 0.13627085868604297,
+         "hi": 0.32008734946339507,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.3924156069338701,
+         "lo": 0.3123292382996757,
+         "hi": 0.47769571390367416,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5526014626598617,
+       "b_value": 0.3267318997321757,
+       "diff": {
+        "point": 0.22586956292768595,
+        "lo": 0.11243525264643786,
+        "hi": 0.30605312058367273,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.16090939705452978,
+         "lo": 0.02067256041410356,
+         "hi": 0.2466313300079657,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.26609627260272506,
+         "lo": 0.15813087424946423,
+         "hi": 0.3447818756709595,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.25060301912580296,
+         "lo": 0.13356551867301134,
+         "hi": 0.34548013397034877,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5526014626598617,
+       "b_value": 0.2768956063967594,
+       "diff": {
+        "point": 0.27570585626310223,
+        "lo": 0.16728516404365726,
+        "hi": 0.3660374149627133,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.239976154670967,
+         "lo": 0.11805714927604669,
+         "hi": 0.3324525259021782,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.21802381308823626,
+         "lo": 0.10148460185891588,
+         "hi": 0.3156622928420754,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.3691176010301034,
+         "lo": 0.2582719426370892,
+         "hi": 0.47686396023549055,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "RLCD Laya-512",
+       "a_value": 0.41313304531358347,
+       "b_value": 0.3267318997321757,
+       "diff": {
+        "point": 0.08640114558140777,
+        "lo": -0.02937836386373073,
+        "hi": 0.18544811960816768,
+        "dropped": 0
+       },
+       "p": 0.17582417582417584,
+       "per_seed": {
+        "42": {
+         "point": 0.021440979708251595,
+         "lo": -0.1270983799103396,
+         "hi": 0.12917862463955104,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.12662785525644688,
+         "lo": 0.02141075856564883,
+         "hi": 0.2148118844721989,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.11113460177952478,
+         "lo": -0.006276111015371881,
+         "hi": 0.22427608059326148,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.17582417582417584,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": false,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "CE-only Laya-512",
+       "a_value": 0.41313304531358347,
+       "b_value": 0.2768956063967594,
+       "diff": {
+        "point": 0.13623743891682405,
+        "lo": 0.028283979576959016,
+        "hi": 0.23883363045019343,
+        "dropped": 0
+       },
+       "p": 0.011988011988011988,
+       "per_seed": {
+        "42": {
+         "point": 0.10050773732468882,
+         "lo": -0.028575574063525074,
+         "hi": 0.20881038082368306,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.07855539574195808,
+         "lo": -0.0422002366803751,
+         "hi": 0.19444957542956492,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.2296491836838252,
+         "lo": 0.11920561320066275,
+         "hi": 0.34585956751393415,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.023976023976023976,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "RLCD Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.3267318997321757,
+       "b_value": 0.154907923463422,
+       "diff": {
+        "point": 0.1718239762687537,
+        "lo": 0.11695371199230438,
+        "hi": 0.2572997240355107,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.27220147867288447,
+         "lo": 0.1839311868612524,
+         "hi": 0.419771933169126,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.16093571698488882,
+         "lo": 0.10444759111434684,
+         "hi": 0.23991190252781883,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.08233473314848785,
+         "lo": 0.021892402668065095,
+         "hi": 0.14804195681484555,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "CE-only Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.2768956063967594,
+       "b_value": 0.154907923463422,
+       "diff": {
+        "point": 0.12198768293333742,
+        "lo": 0.08363669300477007,
+        "hi": 0.1794926334212015,
+        "dropped": 0
+       },
+       "p": 0.001998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.19313472105644724,
+         "lo": 0.12607643510314626,
+         "hi": 0.2923802471828266,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.2090081764993776,
+         "lo": 0.14405400574626603,
+         "hi": 0.2958429777778518,
+         "dropped": 0
+        },
+        "44": {
+         "point": -0.036179848755812566,
+         "lo": -0.10839289878290095,
+         "hi": 0.018963821763274272,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.01998001998001998,
+       "excludes_zero": true,
+       "holm": true,
+       "above_threshold": true,
+       "meaningful": true,
+       "p_ci_disagree": false
+      }
+     ],
+     "verdict": {
+      "top_minus_laya": {
+       "pairs": 8,
+       "ahead_holm": 7,
+       "ahead_raw": 7
+      },
+      "laya_minus_codebert": {
+       "pairs": 2,
+       "ahead_holm": 2,
+       "ahead_raw": 2
+      }
+     }
+    }
+   },
+   "rf_idodtd": {
+    "raw": {
+     "rows": [
+      {
+       "a": "Kev-4B",
+       "b": "RLCD Laya-512",
+       "a_value": 0.547479634178242,
+       "b_value": 0.3701065609484719,
+       "diff": {
+        "point": 0.17737307322977008,
+        "lo": 0.02574417903096681,
+        "hi": 0.2988494763366508,
+        "dropped": 0
+       },
+       "p": 0.029970029970029972,
+       "per_seed": {
+        "42": {
+         "point": 0.11836368315194307,
+         "lo": -0.04108451494163807,
+         "hi": 0.28173377325676974,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1710777248734684,
+         "lo": -0.02084210935668487,
+         "hi": 0.3071928891953853,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.2426778116638988,
+         "lo": 0.07176192757487679,
+         "hi": 0.35723704828038894,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.26973026973026976,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Kev-4B",
+       "b": "CE-only Laya-512",
+       "a_value": 0.547479634178242,
+       "b_value": 0.42587838949451173,
+       "diff": {
+        "point": 0.12160124468373024,
+        "lo": -0.017029154913912103,
+        "hi": 0.2548140327486789,
+        "dropped": 0
+       },
+       "p": 0.10789210789210789,
+       "per_seed": {
+        "42": {
+         "point": 0.09841241291465896,
+         "lo": -0.06082643336543448,
+         "hi": 0.24837078143228541,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.14044655842384735,
+         "lo": 0.0032132815607443074,
+         "hi": 0.29460479123032424,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.12594476271268434,
+         "lo": -0.05845523855367618,
+         "hi": 0.25675151846186145,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.7272727272727273,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5264919282365097,
+       "b_value": 0.3701065609484719,
+       "diff": {
+        "point": 0.1563853672880378,
+        "lo": -0.025755463583200335,
+        "hi": 0.2968707750032765,
+        "dropped": 0
+       },
+       "p": 0.11388611388611389,
+       "per_seed": {
+        "42": {
+         "point": 0.10833787337817741,
+         "lo": -0.06991954386225334,
+         "hi": 0.27147774277866943,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1701566864173969,
+         "lo": -0.03623578245146299,
+         "hi": 0.31835807372169006,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.19066154206853914,
+         "lo": -0.0071237159496964015,
+         "hi": 0.3270099652553935,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.7272727272727273,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5264919282365097,
+       "b_value": 0.42587838949451173,
+       "diff": {
+        "point": 0.10061353874199797,
+        "lo": -0.08386725538614749,
+        "hi": 0.2557583581362536,
+        "dropped": 0
+       },
+       "p": 0.2957042957042957,
+       "per_seed": {
+        "42": {
+         "point": 0.0883866031408933,
+         "lo": -0.08967133827644728,
+         "hi": 0.24060457215722028,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.13952551996777585,
+         "lo": -0.03555675458904842,
+         "hi": 0.29593844313905304,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.07392849311732469,
+         "lo": -0.1825439151579276,
+         "hi": 0.24860419290350907,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.9110889110889111,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5755061173770692,
+       "b_value": 0.3701065609484719,
+       "diff": {
+        "point": 0.20539955642859736,
+        "lo": 0.02621906587917847,
+        "hi": 0.32764570271738835,
+        "dropped": 0
+       },
+       "p": 0.02197802197802198,
+       "per_seed": {
+        "42": {
+         "point": 0.15735206251873696,
+         "lo": -0.01100815740039027,
+         "hi": 0.3030519245860094,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.21917087555795645,
+         "lo": 0.005175101196934458,
+         "hi": 0.34348174178523144,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.23967573120909869,
+         "lo": 0.04495499285749716,
+         "hi": 0.34788959100900213,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.2197802197802198,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5755061173770692,
+       "b_value": 0.42587838949451173,
+       "diff": {
+        "point": 0.14962772788255752,
+        "lo": -0.027950155200194875,
+        "hi": 0.28679526136434963,
+        "dropped": 0
+       },
+       "p": 0.1038961038961039,
+       "per_seed": {
+        "42": {
+         "point": 0.13740079228145285,
+         "lo": -0.031563914135482776,
+         "hi": 0.27648537057401695,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1885397091083354,
+         "lo": 0.007013028581179827,
+         "hi": 0.3296409602142994,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.12294268225788424,
+         "lo": -0.12391796468510541,
+         "hi": 0.28628053668731507,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.7272727272727273,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5366443628675795,
+       "b_value": 0.3701065609484719,
+       "diff": {
+        "point": 0.16653780191910766,
+        "lo": -0.016748024186670516,
+        "hi": 0.3004574589771627,
+        "dropped": 0
+       },
+       "p": 0.07992007992007992,
+       "per_seed": {
+        "42": {
+         "point": 0.11849030800924726,
+         "lo": -0.05016680499652502,
+         "hi": 0.26926551023527573,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.18030912104846675,
+         "lo": -0.028377945911315344,
+         "hi": 0.3241916027870131,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.200813976699609,
+         "lo": 0.0033390920711261363,
+         "hi": 0.33246102931413424,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.6393606393606394,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5366443628675795,
+       "b_value": 0.42587838949451173,
+       "diff": {
+        "point": 0.11076597337306782,
+        "lo": -0.06982868264540891,
+        "hi": 0.25364893815222395,
+        "dropped": 0
+       },
+       "p": 0.22777222777222778,
+       "per_seed": {
+        "42": {
+         "point": 0.09853903777196316,
+         "lo": -0.07654506462266572,
+         "hi": 0.24281077278242882,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1496779545988457,
+         "lo": -0.029887228156673516,
+         "hi": 0.2976938109433797,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.08408092774839454,
+         "lo": -0.16452211359236094,
+         "hi": 0.2500533720863848,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.9110889110889111,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "RLCD Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.3701065609484719,
+       "b_value": 0.38363035466230383,
+       "diff": {
+        "point": -0.013523793713831944,
+        "lo": -0.07334106008504658,
+        "hi": 0.13690018166749893,
+        "dropped": 0
+       },
+       "p": 0.971028971028971,
+       "per_seed": {
+        "42": {
+         "point": 0.017792717911629508,
+         "lo": -0.0974320581332716,
+         "hi": 0.1957616454976583,
+         "dropped": 0
+        },
+        "43": {
+         "point": -0.04341835242612052,
+         "lo": -0.1142171369404396,
+         "hi": 0.14494431873890062,
+         "dropped": 0
+        },
+        "44": {
+         "point": -0.014945746627004708,
+         "lo": -0.057376349127193985,
+         "hi": 0.10146524763445659,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.971028971028971,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": false,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "CE-only Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.42587838949451173,
+       "b_value": 0.38363035466230383,
+       "diff": {
+        "point": 0.042248034832207904,
+        "lo": -0.050497305920644234,
+        "hi": 0.21805958670562361,
+        "dropped": 0
+       },
+       "p": 0.4155844155844156,
+       "per_seed": {
+        "42": {
+         "point": 0.03774398814891361,
+         "lo": -0.06546745146334858,
+         "hi": 0.2302944655252719,
+         "dropped": 0
+        },
+        "43": {
+         "point": -0.012787185976499471,
+         "lo": -0.11194469884961386,
+         "hi": 0.17408385678357793,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.10178730232420974,
+         "lo": -0.02732432117521103,
+         "hi": 0.3435654120028687,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.9110889110889111,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": false,
+       "meaningful": false,
+       "p_ci_disagree": false
+      }
+     ],
+     "verdict": {
+      "top_minus_laya": {
+       "pairs": 8,
+       "ahead_holm": 0,
+       "ahead_raw": 2
+      },
+      "laya_minus_codebert": {
+       "pairs": 2,
+       "ahead_holm": 0,
+       "ahead_raw": 0
+      }
+     }
+    },
+    "bcts": {
+     "rows": [
+      {
+       "a": "Kev-4B",
+       "b": "RLCD Laya-512",
+       "a_value": 0.578606412688468,
+       "b_value": 0.4117650581772423,
+       "diff": {
+        "point": 0.16684135451122573,
+        "lo": 0.0199761961207535,
+        "hi": 0.27625339488343376,
+        "dropped": 0
+       },
+       "p": 0.01998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.1510180279334356,
+         "lo": 0.00831454718762812,
+         "hi": 0.2971333950057046,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.16310563157331337,
+         "lo": 0.0015262125493588979,
+         "hi": 0.3027188411914729,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.18640040402692826,
+         "lo": -0.006464221536893109,
+         "hi": 0.27279846457144846,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.1998001998001998,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Kev-4B",
+       "b": "CE-only Laya-512",
+       "a_value": 0.578606412688468,
+       "b_value": 0.45361312649857605,
+       "diff": {
+        "point": 0.12499328618989197,
+        "lo": 0.014006266058246288,
+        "hi": 0.21430631286517546,
+        "dropped": 0
+       },
+       "p": 0.027972027972027972,
+       "per_seed": {
+        "42": {
+         "point": 0.1555499909519063,
+         "lo": 0.015326561498065348,
+         "hi": 0.31338715183077065,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1559415335067707,
+         "lo": -0.014928788668377387,
+         "hi": 0.2861146362302292,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.06348833411099897,
+         "lo": -0.06356269125692059,
+         "hi": 0.12663716576842407,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.2517482517482518,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5784884630531772,
+       "b_value": 0.4117650581772423,
+       "diff": {
+        "point": 0.16672340487593496,
+        "lo": -0.00041036841305367984,
+        "hi": 0.28468571583956065,
+        "dropped": 0
+       },
+       "p": 0.053946053946053944,
+       "per_seed": {
+        "42": {
+         "point": 0.1573320189169582,
+         "lo": -0.003086653474853542,
+         "hi": 0.2898730122463651,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.15085552346164688,
+         "lo": -0.03811728169340804,
+         "hi": 0.28947925076923625,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.19198267224919974,
+         "lo": -0.005587000212954372,
+         "hi": 0.29941366376468265,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.3836163836163836,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5784884630531772,
+       "b_value": 0.45361312649857605,
+       "diff": {
+        "point": 0.1248753365546012,
+        "lo": -0.016476184724392422,
+        "hi": 0.2256730130901858,
+        "dropped": 0
+       },
+       "p": 0.0899100899100899,
+       "per_seed": {
+        "42": {
+         "point": 0.1618639819354289,
+         "lo": 0.016190583023391568,
+         "hi": 0.28802846985541475,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1436914253951042,
+         "lo": -0.04663469012022848,
+         "hi": 0.2740563741544943,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.06907060233327045,
+         "lo": -0.08414362695303244,
+         "hi": 0.15515970805080004,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.3836163836163836,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5490564646911397,
+       "b_value": 0.4117650581772423,
+       "diff": {
+        "point": 0.13729140651389737,
+        "lo": 0.001946711888781307,
+        "hi": 0.24566382063227235,
+        "dropped": 0
+       },
+       "p": 0.04795204795204795,
+       "per_seed": {
+        "42": {
+         "point": 0.1279000205549206,
+         "lo": 0.00013100715111522275,
+         "hi": 0.24351783058113413,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1214235250996093,
+         "lo": -0.018088181496692037,
+         "hi": 0.2573119813018646,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.16255067388716216,
+         "lo": -0.006340684500882637,
+         "hi": 0.26167984266912203,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.3836163836163836,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5490564646911397,
+       "b_value": 0.45361312649857605,
+       "diff": {
+        "point": 0.09544333819256362,
+        "lo": -0.0038421595672750155,
+        "hi": 0.18250835776026825,
+        "dropped": 0
+       },
+       "p": 0.059940059940059943,
+       "per_seed": {
+        "42": {
+         "point": 0.1324319835733913,
+         "lo": 0.011128932248638625,
+         "hi": 0.25809245481744136,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.11425942703306663,
+         "lo": -0.01780479358203676,
+         "hi": 0.22172631292050862,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.039638603971232866,
+         "lo": -0.06722753547003914,
+         "hi": 0.13791450842679195,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.3836163836163836,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5305608873463544,
+       "b_value": 0.4117650581772423,
+       "diff": {
+        "point": 0.11879582916911213,
+        "lo": -0.042722461159839284,
+        "hi": 0.25455077212340577,
+        "dropped": 0
+       },
+       "p": 0.15584415584415584,
+       "per_seed": {
+        "42": {
+         "point": 0.10940444321013537,
+         "lo": -0.04111282915897633,
+         "hi": 0.2547785850916379,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.10292794775482406,
+         "lo": -0.063700794740873,
+         "hi": 0.25792315137825733,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.14405509654237691,
+         "lo": -0.05027799905635891,
+         "hi": 0.2680367823367668,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.4675324675324675,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5305608873463544,
+       "b_value": 0.45361312649857605,
+       "diff": {
+        "point": 0.07694776084777838,
+        "lo": -0.047949870880758624,
+        "hi": 0.1882779375280835,
+        "dropped": 0
+       },
+       "p": 0.23376623376623376,
+       "per_seed": {
+        "42": {
+         "point": 0.11393640622860607,
+         "lo": -0.02638257441927158,
+         "hi": 0.2559139806276561,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.09576384968828139,
+         "lo": -0.07651103729919187,
+         "hi": 0.23149023530957688,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.021143026626447625,
+         "lo": -0.10560592499266046,
+         "hi": 0.11979252813847709,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.4675324675324675,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "RLCD Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.4117650581772423,
+       "b_value": 0.34901610133479527,
+       "diff": {
+        "point": 0.06274895684244702,
+        "lo": -0.04078049894899174,
+        "hi": 0.15414935920997153,
+        "dropped": 0
+       },
+       "p": 0.24175824175824176,
+       "per_seed": {
+        "42": {
+         "point": 0.08844915278068016,
+         "lo": -0.0352724728503649,
+         "hi": 0.20029350919484157,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.060909617991222964,
+         "lo": -0.0891329109316525,
+         "hi": 0.17235873834699197,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.038888099755437944,
+         "lo": -0.05409835373460237,
+         "hi": 0.14771264727071867,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.4675324675324675,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "CE-only Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.45361312649857605,
+       "b_value": 0.34901610133479527,
+       "diff": {
+        "point": 0.10459702516378078,
+        "lo": -0.006929336715081172,
+        "hi": 0.18435738900584575,
+        "dropped": 0
+       },
+       "p": 0.06993006993006994,
+       "per_seed": {
+        "42": {
+         "point": 0.08391718976220947,
+         "lo": -0.049696658020782485,
+         "hi": 0.19267741558956766,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.06807371605776563,
+         "lo": -0.04809870118985399,
+         "hi": 0.18363562243339204,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.16180016967136723,
+         "lo": 0.01870025458617066,
+         "hi": 0.2490067931861194,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.3836163836163836,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      }
+     ],
+     "verdict": {
+      "top_minus_laya": {
+       "pairs": 8,
+       "ahead_holm": 0,
+       "ahead_raw": 3
+      },
+      "laya_minus_codebert": {
+       "pairs": 2,
+       "ahead_holm": 0,
+       "ahead_raw": 0
+      }
+     }
+    }
+   },
+   "rf_four_way": {
+    "raw": {
+     "rows": [
+      {
+       "a": "Kev-4B",
+       "b": "RLCD Laya-512",
+       "a_value": 0.39407182867417023,
+       "b_value": 0.26599697697876684,
+       "diff": {
+        "point": 0.1280748516954034,
+        "lo": 0.01503214896688418,
+        "hi": 0.24630595647442613,
+        "dropped": 0
+       },
+       "p": 0.03196803196803197,
+       "per_seed": {
+        "42": {
+         "point": 0.07937819496359827,
+         "lo": -0.03828911292894661,
+         "hi": 0.35012792018216343,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.12121377540397438,
+         "lo": -0.022187510215300407,
+         "hi": 0.22294047638328585,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.18363258471863753,
+         "lo": 0.06335209586506774,
+         "hi": 0.2782564085423527,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.3196803196803197,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Kev-4B",
+       "b": "CE-only Laya-512",
+       "a_value": 0.39407182867417023,
+       "b_value": 0.30177161019454707,
+       "diff": {
+        "point": 0.09230021847962316,
+        "lo": -0.0020056759567592774,
+        "hi": 0.20780867283447363,
+        "dropped": 0
+       },
+       "p": 0.059940059940059943,
+       "per_seed": {
+        "42": {
+         "point": 0.07601167713920043,
+         "lo": -0.04598945967610096,
+         "hi": 0.34442723843125955,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.10363236034475581,
+         "lo": 0.005808432838452679,
+         "hi": 0.21946701218264847,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.0972566179549132,
+         "lo": -0.019201075013843154,
+         "hi": 0.19902087751943082,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.4195804195804196,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "RLCD Laya-512",
+       "a_value": 0.37431569473822995,
+       "b_value": 0.26599697697876684,
+       "diff": {
+        "point": 0.10831871775946311,
+        "lo": -0.016415035582274445,
+        "hi": 0.21252695518502354,
+        "dropped": 0
+       },
+       "p": 0.11388611388611389,
+       "per_seed": {
+        "42": {
+         "point": 0.06221800988365733,
+         "lo": -0.05830809992777641,
+         "hi": 0.18538621978071937,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.12161615080874827,
+         "lo": -0.029952346532118,
+         "hi": 0.2274132581570915,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.1411219925859838,
+         "lo": 0.008120339458592009,
+         "hi": 0.23751810619261535,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.45554445554445555,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "CE-only Laya-512",
+       "a_value": 0.37431569473822995,
+       "b_value": 0.30177161019454707,
+       "diff": {
+        "point": 0.07254408454368289,
+        "lo": -0.04759278722323476,
+        "hi": 0.1840229671501498,
+        "dropped": 0
+       },
+       "p": 0.24575424575424576,
+       "per_seed": {
+        "42": {
+         "point": 0.05885149205925949,
+         "lo": -0.07080494251094177,
+         "hi": 0.17163823313252513,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1040347357495297,
+         "lo": -0.019050007405462963,
+         "hi": 0.2172162221351468,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.05474602582225946,
+         "lo": -0.10929131029867054,
+         "hi": 0.18292956006936734,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.4915084915084915,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "RLCD Laya-512",
+       "a_value": 0.39425080055921174,
+       "b_value": 0.26599697697876684,
+       "diff": {
+        "point": 0.1282538235804449,
+        "lo": 0.014946116151348509,
+        "hi": 0.21424814267821,
+        "dropped": 0
+       },
+       "p": 0.03196803196803197,
+       "per_seed": {
+        "42": {
+         "point": 0.08215311570463912,
+         "lo": -0.025350263993116715,
+         "hi": 0.18192935050351827,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.14155125662973006,
+         "lo": -0.0018972556190051842,
+         "hi": 0.22971625485531494,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.16105709840696558,
+         "lo": 0.04245598238869003,
+         "hi": 0.24590479823842734,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.3196803196803197,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "CE-only Laya-512",
+       "a_value": 0.39425080055921174,
+       "b_value": 0.30177161019454707,
+       "diff": {
+        "point": 0.09247919036466468,
+        "lo": -0.009123090448065727,
+        "hi": 0.18273807542667173,
+        "dropped": 0
+       },
+       "p": 0.06993006993006994,
+       "per_seed": {
+        "42": {
+         "point": 0.07878659788024128,
+         "lo": -0.03498730721343194,
+         "hi": 0.17880465141041163,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.1239698415705115,
+         "lo": 0.024379186199934313,
+         "hi": 0.2189930161133983,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.07468113164324125,
+         "lo": -0.056292741090540784,
+         "hi": 0.17882040834920862,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.4195804195804196,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "RLCD Laya-512",
+       "a_value": 0.40382454846457183,
+       "b_value": 0.26599697697876684,
+       "diff": {
+        "point": 0.137827571485805,
+        "lo": 0.008506273794844633,
+        "hi": 0.22928556192629648,
+        "dropped": 0
+       },
+       "p": 0.04795204795204795,
+       "per_seed": {
+        "42": {
+         "point": 0.09172686360999921,
+         "lo": -0.028440647535995095,
+         "hi": 0.2032297260000093,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.15112500453509015,
+         "lo": -0.0028169793308527166,
+         "hi": 0.24943076467120864,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.17063084631232567,
+         "lo": 0.03611920063795637,
+         "hi": 0.2617429218386827,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.3836163836163836,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "CE-only Laya-512",
+       "a_value": 0.40382454846457183,
+       "b_value": 0.30177161019454707,
+       "diff": {
+        "point": 0.10205293827002476,
+        "lo": -0.011411399927376697,
+        "hi": 0.20774611330366863,
+        "dropped": 0
+       },
+       "p": 0.08591408591408592,
+       "per_seed": {
+        "42": {
+         "point": 0.08836034578560137,
+         "lo": -0.04630144318028669,
+         "hi": 0.19386914342885103,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.13354358947587158,
+         "lo": 0.016148599520353895,
+         "hi": 0.24164875654213291,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.08425487954860134,
+         "lo": -0.06644187728555784,
+         "hi": 0.1976040169166823,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.42957042957042957,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "RLCD Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.26599697697876684,
+       "b_value": 0.2505734939193865,
+       "diff": {
+        "point": 0.01542348305938035,
+        "lo": -0.02912722728489634,
+        "hi": 0.09583263305966294,
+        "dropped": 0
+       },
+       "p": 0.5254745254745254,
+       "per_seed": {
+        "42": {
+         "point": 0.09818520934836752,
+         "lo": 0.009581572409791789,
+         "hi": 0.167416818097303,
+         "dropped": 0
+        },
+        "43": {
+         "point": -0.03173910440766031,
+         "lo": -0.08430775711757789,
+         "hi": 0.10706444892010139,
+         "dropped": 0
+        },
+        "44": {
+         "point": -0.020175655762566302,
+         "lo": -0.0737540644996055,
+         "hi": 0.049049146395657585,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.5254745254745254,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": false,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "CE-only Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.30177161019454707,
+       "b_value": 0.2505734939193865,
+       "diff": {
+        "point": 0.05119811627516058,
+        "lo": -0.014462891726215739,
+        "hi": 0.14359911555132135,
+        "dropped": 0
+       },
+       "p": 0.15184815184815184,
+       "per_seed": {
+        "42": {
+         "point": 0.10155172717276537,
+         "lo": 0.02107336002596705,
+         "hi": 0.18713177967963812,
+         "dropped": 0
+        },
+        "43": {
+         "point": -0.014157689348441749,
+         "lo": -0.08352485426773963,
+         "hi": 0.10393340797598892,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.06620031100115803,
+         "lo": -0.022606859291790814,
+         "hi": 0.22795188346305154,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.45554445554445555,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      }
+     ],
+     "verdict": {
+      "top_minus_laya": {
+       "pairs": 8,
+       "ahead_holm": 0,
+       "ahead_raw": 3
+      },
+      "laya_minus_codebert": {
+       "pairs": 2,
+       "ahead_holm": 0,
+       "ahead_raw": 0
+      }
+     }
+    },
+    "bcts": {
+     "rows": [
+      {
+       "a": "Kev-4B",
+       "b": "RLCD Laya-512",
+       "a_value": 0.4175063559613723,
+       "b_value": 0.2921904044990376,
+       "diff": {
+        "point": 0.1253159514623347,
+        "lo": 0.01742780414395836,
+        "hi": 0.21796885353306822,
+        "dropped": 0
+       },
+       "p": 0.01998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.11645907063990613,
+         "lo": 0.011473171797682228,
+         "hi": 0.2277875163184022,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.11867470641619743,
+         "lo": 0.002552019483044561,
+         "hi": 0.22577463083561947,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.14081407733090046,
+         "lo": -0.004941224339104377,
+         "hi": 0.32615782126436377,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.1998001998001998,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Kev-4B",
+       "b": "CE-only Laya-512",
+       "a_value": 0.4175063559613723,
+       "b_value": 0.320473864453016,
+       "diff": {
+        "point": 0.0970324915083563,
+        "lo": 0.019707339340954318,
+        "hi": 0.1714997630976108,
+        "dropped": 0
+       },
+       "p": 0.01998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.11696838328223291,
+         "lo": 0.010196041286760315,
+         "hi": 0.234495512617639,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.12003485764368271,
+         "lo": 0.0006258756900058097,
+         "hi": 0.217250807519103,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.05409423359915333,
+         "lo": -0.019299919966783024,
+         "hi": 0.2431793766258612,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.1998001998001998,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "RLCD Laya-512",
+       "a_value": 0.5404850694538859,
+       "b_value": 0.2921904044990376,
+       "diff": {
+        "point": 0.24829466495484825,
+        "lo": 0.0369237453379358,
+        "hi": 0.33385124663651927,
+        "dropped": 0
+       },
+       "p": 0.01998001998001998,
+       "per_seed": {
+        "42": {
+         "point": 0.24493433617222332,
+         "lo": 0.04313727781118702,
+         "hi": 0.3390639547245488,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.2344942422453034,
+         "lo": 0.01319277081271368,
+         "hi": 0.33889595545972545,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.265455416447018,
+         "lo": 0.027841606244629603,
+         "hi": 0.34306874113402713,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 3,
+       "k_behind": 0,
+       "p_holm": 0.1998001998001998,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Jev",
+       "b": "CE-only Laya-512",
+       "a_value": 0.5404850694538859,
+       "b_value": 0.320473864453016,
+       "diff": {
+        "point": 0.22001120500086985,
+        "lo": 0.026282447917132544,
+        "hi": 0.2920009831102209,
+        "dropped": 0
+       },
+       "p": 0.02197802197802198,
+       "per_seed": {
+        "42": {
+         "point": 0.2454436488145501,
+         "lo": 0.046230971054197934,
+         "hi": 0.3360337176530819,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.2358543934727887,
+         "lo": 0.012549349747374153,
+         "hi": 0.3278849183468727,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.17873557271527085,
+         "lo": -0.031344849064951795,
+         "hi": 0.2465442931517198,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.1998001998001998,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "RLCD Laya-512",
+       "a_value": 0.402652647329871,
+       "b_value": 0.2921904044990376,
+       "diff": {
+        "point": 0.11046224283083339,
+        "lo": 0.01068622913917232,
+        "hi": 0.19226866793670777,
+        "dropped": 0
+       },
+       "p": 0.03596403596403597,
+       "per_seed": {
+        "42": {
+         "point": 0.10710191404820846,
+         "lo": 0.013935260065801732,
+         "hi": 0.19894380248782503,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.09666182012128854,
+         "lo": -0.010114092077670469,
+         "hi": 0.19879036189448582,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.1276229943230031,
+         "lo": -1.8168430951034874e-05,
+         "hi": 0.20082126556027932,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.1998001998001998,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef",
+       "b": "CE-only Laya-512",
+       "a_value": 0.402652647329871,
+       "b_value": 0.320473864453016,
+       "diff": {
+        "point": 0.08217878287685498,
+        "lo": 0.010908548230051551,
+        "hi": 0.14826594844779364,
+        "dropped": 0
+       },
+       "p": 0.023976023976023976,
+       "per_seed": {
+        "42": {
+         "point": 0.10761122669053524,
+         "lo": 0.014612323846332043,
+         "hi": 0.20726056603915927,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.09802197134877383,
+         "lo": 0.0015306526774717486,
+         "hi": 0.1778402855622762,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.04090315059125599,
+         "lo": -0.036638101201580515,
+         "hi": 0.1201885301338885,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 2,
+       "k_behind": 0,
+       "p_holm": 0.1998001998001998,
+       "excludes_zero": true,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "RLCD Laya-512",
+       "a_value": 0.4523026315789474,
+       "b_value": 0.2921904044990376,
+       "diff": {
+        "point": 0.1601122270799098,
+        "lo": -0.006327760984749859,
+        "hi": 0.2539926987863794,
+        "dropped": 0
+       },
+       "p": 0.06793206793206794,
+       "per_seed": {
+        "42": {
+         "point": 0.15675189829728486,
+         "lo": -0.0032273122206390448,
+         "hi": 0.26050023387352406,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.14631180437036495,
+         "lo": -0.03219426287829273,
+         "hi": 0.25495495805041923,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.17727297857207952,
+         "lo": -0.015828761573043894,
+         "hi": 0.26402136275387145,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.27172827172827174,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "Clef-flash",
+       "b": "CE-only Laya-512",
+       "a_value": 0.4523026315789474,
+       "b_value": 0.320473864453016,
+       "diff": {
+        "point": 0.1318287671259314,
+        "lo": -0.01704125119701994,
+        "hi": 0.2150629236963375,
+        "dropped": 0
+       },
+       "p": 0.0919080919080919,
+       "per_seed": {
+        "42": {
+         "point": 0.15726121093961165,
+         "lo": 0.001951316255374054,
+         "hi": 0.26131681268033097,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.14767195559785024,
+         "lo": -0.02337615420624402,
+         "hi": 0.24609857737698426,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.0905531348403324,
+         "lo": -0.061556779193673875,
+         "hi": 0.1646096182938622,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.27172827172827174,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "RLCD Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.2921904044990376,
+       "b_value": 0.24629241959769033,
+       "diff": {
+        "point": 0.04589798490134728,
+        "lo": -0.03356320894587448,
+        "hi": 0.10910976062982558,
+        "dropped": 0
+       },
+       "p": 0.26573426573426573,
+       "per_seed": {
+        "42": {
+         "point": 0.059912955365229836,
+         "lo": -0.026845948454706458,
+         "hi": 0.13280217115440002,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.04742841326859415,
+         "lo": -0.06702043290219058,
+         "hi": 0.12842880319696012,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.030352586070217902,
+         "lo": -0.042505367676294294,
+         "hi": 0.10701452656712648,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 0,
+       "k_behind": 0,
+       "p_holm": 0.27172827172827174,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": false,
+       "meaningful": false,
+       "p_ci_disagree": false
+      },
+      {
+       "a": "CE-only Laya-512",
+       "b": "CodeBERT CE",
+       "a_value": 0.320473864453016,
+       "b_value": 0.24629241959769033,
+       "diff": {
+        "point": 0.07418144485532568,
+        "lo": -0.00854413943469874,
+        "hi": 0.1272818676905546,
+        "dropped": 0
+       },
+       "p": 0.08191808191808192,
+       "per_seed": {
+        "42": {
+         "point": 0.05940364272290305,
+         "lo": -0.036707991525215214,
+         "hi": 0.13716184477747498,
+         "dropped": 0
+        },
+        "43": {
+         "point": 0.046068262041108865,
+         "lo": -0.042158691286707316,
+         "hi": 0.11864376726596586,
+         "dropped": 0
+        },
+        "44": {
+         "point": 0.11707242980196503,
+         "lo": 0.005802490982594956,
+         "hi": 0.17499971384038243,
+         "dropped": 0
+        }
+       },
+       "k_ahead": 1,
+       "k_behind": 0,
+       "p_holm": 0.27172827172827174,
+       "excludes_zero": false,
+       "holm": false,
+       "above_threshold": true,
+       "meaningful": false,
+       "p_ci_disagree": false
+      }
+     ],
+     "verdict": {
+      "top_minus_laya": {
+       "pairs": 8,
+       "ahead_holm": 0,
+       "ahead_raw": 6
+      },
+      "laya_minus_codebert": {
+       "pairs": 2,
+       "ahead_holm": 0,
+       "ahead_raw": 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

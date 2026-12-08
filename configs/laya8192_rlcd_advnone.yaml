@@ -1,0 +1,12 @@
+# The Laya context-length comparison (approved 2026-10-16): laya512_rlcd_advnone at max_len 8192.
+# head_max_len 256 as the pilot's 1,024/8,192 settings; everything else as laya512_rlcd_advnone.
+# max_tokens caps padded tokens per forward pass (12 GB card); with adv_norm none the split leaves the
+# gradient unchanged (per-item advantage, pieces weighted by size).
+name: laya8192_rlcd_advnone
+model: laya
+task: binary
+dataset: flakebench
+seed: 42
+laya: {max_len: 8192, head_max_len: 256, epochs: 3, micro_batch: 4, grad_accum: 4, rl_weight: 1.0, weighted: false,
+       adv_norm: none, max_tokens: 16384}
+calibration: [raw, ts, platt, platt_em, known_prior]

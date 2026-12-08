@@ -1,0 +1,10 @@
+# CodeBERT CE with trained weights saved (src/pipeline.py WEIGHTS), so the models can be reused for later scoring:
+# configs/codebert_ce.yaml with save_weights on. Nothing else changed.
+name: codebert_ce_saved
+model: codebert
+task: binary
+dataset: flakebench
+seed: 42
+codebert: {loss: ce, weighted: false, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, platt, platt_em, known_prior]
+save_weights: true

@@ -1,0 +1,12 @@
+# FL (project decision, 2026-11-12: "Run now, hold numbers"): FlakyLens's recipe on FlakeBench's binary task, as added for E6
+# (configs/codebert_focal_idoft.yaml) and E17 (configs/codebert_focal_reproflake.yaml): focal loss, gamma 2,
+# alpha = balanced class weights; patience 5 (project decision, 2026-11-12: "Patience 5", as every CodeBERT run here).
+# HELD: these predictions and their scores stay out of results/final, numbers.tex, the tables and the curated
+# repository until the hold was lifted (the working notes).
+name: codebert_focal_flakebench
+model: codebert
+task: binary
+dataset: flakebench
+seed: 42
+codebert: {loss: focal, weighted: true, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, platt, platt_em, known_prior]

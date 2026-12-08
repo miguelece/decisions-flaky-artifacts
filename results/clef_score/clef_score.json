@@ -1,0 +1,69 @@
+{
+ "definition": "Clef's FlakeBench detection score is P(flaky) = 1 \u2212 P(not flaky) from its six-way answer, the same score as Clef-flash and Jev and as the first preliminary analysis. On IDoFT every hosted model was asked only whether the test is flaky, so Clef, Clef-flash and Jev all use P(flaky) from that binary answer there.",
+ "checks": [
+  [
+   "Usefulness: FlakeBench detection row",
+   true,
+   "rows: ['Clef (six-way P(flaky))']"
+  ],
+  [
+   "Worked examples: FlakeBench detection examples carry a Clef score",
+   true,
+   "9 examples"
+  ],
+  [
+   "Decision analysis: Clef primary calibration",
+   true,
+   "primary: platt"
+  ],
+  [
+   "Prevalence experiment: Clef question",
+   true,
+   "question: category"
+  ],
+  [
+   "Report package tables.md: no binary Clef row",
+   true,
+   ""
+  ],
+  [
+   "Report package usefulness-detection.tex: no binary Clef row",
+   true,
+   ""
+  ]
+ ],
+ "values": {
+  "pooled_auprc": {
+   "point": 0.12658052058371844,
+   "lo": 0.08387902773533074,
+   "hi": 0.18888106342041072
+  },
+  "fold_auprc": {
+   "point": 0.15174623898032955,
+   "lo": 0.11003562752420025,
+   "hi": 0.2181743329823132
+  },
+  "top1_per_100": {
+   "point": 21.924482338611448,
+   "lo": 10.957779633857053,
+   "hi": 35.018687557234976
+  },
+  "top5_per_100": {
+   "point": 18.757612667478686,
+   "lo": 11.772606679223118,
+   "hi": 25.811434044957682
+  },
+  "top10_per_100": {
+   "point": 13.763702801461632,
+   "lo": 9.354174705268965,
+   "hi": 18.81531817227044
+  },
+  "binary_fold_auprc_names_in_input": 0.12581971092752553,
+  "sixway_fold_auprc_names_in_input": 0.15174623898032955,
+  "decisions_aurc": {
+   "raw": 0.06662069714073192,
+   "platt": 0.01197968022371949
+  }
+ },
+ "all_ok": true
+}

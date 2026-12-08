@@ -1,0 +1,582 @@
+{
+ "n_test": 2038,
+ "n_flaky": 69,
+ "flaky_rate": 0.033856722276741906,
+ "methods": {
+  "raw": {
+   "detection": {
+    "overall": {
+     "auprc": 0.10072983931103537,
+     "mcc": -0.007187537240211842,
+     "f1_flaky": 0.0,
+     "brier_skill": -1.1304778878589312,
+     "brier_resolution": 0.0009521627750891601,
+     "brier_reliability": 0.03837201056830651,
+     "ece_flaky_class": 0.19458429429897905,
+     "ece_flaky_class_mass": 0.19458429429897905,
+     "ece_top_label": 0.19300466718451326,
+     "signed_gap_flaky_class": 0.19458429429897908,
+     "signed_gap_top_label": -0.19300466718451337,
+     "nll": 0.29541643703485476,
+     "aurc": 0.012285320164225372,
+     "n_pred_flaky": 3,
+     "mean_p_on_flaky": 0.2702921467903829,
+     "mean_p_on_nonflaky": 0.2269744203416876,
+     "auprc_nonflaky_positive": 0.9880837545357463
+    },
+    "flaky_only": {
+     "mean_p_on_flaky": 0.2702921467903829,
+     "ece_flaky_class": 0.7297078532096171,
+     "signed_gap_flaky_class": -0.7297078532096171,
+     "nll": 1.3296616867812954
+    },
+    "per_category": {
+     "async wait": {
+      "auprc": 0.09365622911696396,
+      "brier_skill": -6.079918717973836,
+      "ece_flaky_class": 0.21970902207751702,
+      "mean_p_on_flaky": 0.3256109481930267
+     },
+     "concurrency": {
+      "auprc": 0.042516659752034724,
+      "brier_skill": -12.662733128520753,
+      "ece_flaky_class": 0.22327775320962417,
+      "mean_p_on_flaky": 0.3134355553305075
+     },
+     "test order dependency": {
+      "auprc": 0.02433817974051356,
+      "brier_skill": -3.1392103380113188,
+      "ece_flaky_class": 0.2122004356706363,
+      "mean_p_on_flaky": 0.24253457509396822
+     },
+     "time": {
+      "auprc": 0.00906103865114105,
+      "brier_skill": -20.61350019512424,
+      "ece_flaky_class": 0.2245240334876546,
+      "mean_p_on_flaky": 0.2595616903694255
+     },
+     "unordered collections": {
+      "auprc": 0.008385822854288141,
+      "brier_skill": -10.145427642068235,
+      "ece_flaky_class": 0.22196649139106656,
+      "mean_p_on_flaky": 0.2359052810137759
+     }
+    },
+    "ci": {
+     "auprc": [
+      0.054247965918762533,
+      0.22589281865462493,
+      0
+     ],
+     "auprc_nonflaky_positive": [
+      0.9708839721297446,
+      0.9969650991459795,
+      0
+     ],
+     "brier_skill": [
+      -2.825148967947068,
+      -0.40156598521205483,
+      0
+     ],
+     "ece_flaky_class": [
+      0.16581655457219882,
+      0.21415153830138298,
+      0
+     ],
+     "signed_gap_flaky_class": [
+      0.16479626878790246,
+      0.21415153830138298,
+      0
+     ]
+    }
+   },
+   "calibration_params": {}
+  },
+  "ts": {
+   "detection": {
+    "overall": {
+     "auprc": 0.10085903063771953,
+     "mcc": -0.007187537240211842,
+     "f1_flaky": 0.0,
+     "brier_skill": -0.006567338251958876,
+     "brier_resolution": 0.0012713759020306907,
+     "brier_reliability": 0.0016745372926469941,
+     "ece_flaky_class": 0.015218776653000393,
+     "ece_flaky_class_mass": 0.011794839314098521,
+     "ece_top_label": 0.013398894594275844,
+     "signed_gap_flaky_class": -0.008821116846856394,
+     "signed_gap_top_label": 0.010640998905581012,
+     "nll": 0.1396733815661817,
+     "aurc": 0.012285320164225372,
+     "n_pred_flaky": 3,
+     "mean_p_on_flaky": 0.05248622004610941,
+     "mean_p_on_nonflaky": 0.024073648899403312,
+     "auprc_nonflaky_positive": 0.9880824846005091
+    },
+    "flaky_only": {
+     "mean_p_on_flaky": 0.05248622004610941,
+     "ece_flaky_class": 0.9475137799538906,
+     "signed_gap_flaky_class": -0.9475137799538906,
+     "nll": 3.3901170250953023
+    },
+    "per_category": {
+     "async wait": {
+      "auprc": 0.09369768848678155,
+      "brier_skill": -0.13382017339304952,
+      "ece_flaky_class": 0.01883929880478717,
+      "mean_p_on_flaky": 0.09740871872731119
+     },
+     "concurrency": {
+      "auprc": 0.04268863612481767,
+      "brier_skill": -0.43954131581361855,
+      "ece_flaky_class": 0.020702983695447097,
+      "mean_p_on_flaky": 0.09994252495426768
+     },
+     "test order dependency": {
+      "auprc": 0.024370718475222916,
+      "brier_skill": -0.12374727093396687,
+      "ece_flaky_class": 0.009147944461434483,
+      "mean_p_on_flaky": 0.029524209849413386
+     },
+     "time": {
+      "auprc": 0.00906103865114105,
+      "brier_skill": -0.9226493009850725,
+      "ece_flaky_class": 0.021563474089746466,
+      "mean_p_on_flaky": 0.033056634046880064
+     },
+     "unordered collections": {
+      "auprc": 0.008396247100106892,
+      "brier_skill": -0.45664506550866535,
+      "ece_flaky_class": 0.019006303537705282,
+      "mean_p_on_flaky": 0.021246001819362675
+     }
+    }
+   },
+   "calibration_params": {
+    "temperature": 0.30327635496279703
+   }
+  },
+  "platt": {
+   "detection": {
+    "overall": {
+     "auprc": 0.10072983931103537,
+     "mcc": 0.0854720000328443,
+     "f1_flaky": 0.09900990099009901,
+     "brier_skill": -0.1663558152840492,
+     "brier_resolution": 0.0021161853095802694,
+     "brier_reliability": 0.007815518693630829,
+     "ece_flaky_class": 0.02603381556808282,
+     "ece_flaky_class_mass": 0.023400626001689594,
+     "ece_top_label": 0.021989366874696825,
+     "signed_gap_flaky_class": -0.0007773601586240492,
+     "signed_gap_top_label": 0.0183001984234743,
+     "nll": 0.15556302222795246,
+     "aurc": 0.01270148688178556,
+     "n_pred_flaky": 32,
+     "mean_p_on_flaky": 0.10108358446528469,
+     "mean_p_on_nonflaky": 0.030696278653438058,
+     "auprc_nonflaky_positive": 0.9880837545357463
+    },
+    "flaky_only": {
+     "mean_p_on_flaky": 0.10108358446528469,
+     "ece_flaky_class": 0.8989164155347154,
+     "signed_gap_flaky_class": -0.8989164155347154,
+     "nll": 3.3415667531002406
+    },
+    "per_category": {
+     "async wait": {
+      "auprc": 0.09365622911696396,
+      "brier_skill": -0.9061579775673139,
+      "ece_flaky_class": 0.025589942404652143,
+      "mean_p_on_flaky": 0.22343552931537672
+     },
+     "concurrency": {
+      "auprc": 0.042516659752034724,
+      "brier_skill": -2.2096754422923457,
+      "ece_flaky_class": 0.027420143970484763,
+      "mean_p_on_flaky": 0.2210814951286028
+     },
+     "test order dependency": {
+      "auprc": 0.02433817974051356,
+      "brier_skill": -0.6254881165289594,
+      "ece_flaky_class": 0.0205120616277705,
+      "mean_p_on_flaky": 0.041628336800750385
+     },
+     "time": {
+      "auprc": 0.00906103865114105,
+      "brier_skill": -3.9701405491911723,
+      "ece_flaky_class": 0.028188286190396775,
+      "mean_p_on_flaky": 0.0405408542447378
+     },
+     "unordered collections": {
+      "auprc": 0.008385822854288141,
+      "brier_skill": -1.9975706039521386,
+      "ece_flaky_class": 0.025578860632341147,
+      "mean_p_on_flaky": 0.017959252278359282
+     }
+    },
+    "ci": {
+     "auprc": [
+      0.054247965918762533,
+      0.22589281865462493,
+      0
+     ],
+     "auprc_nonflaky_positive": [
+      0.9708839721297446,
+      0.9969650991459795,
+      0
+     ],
+     "brier_skill": [
+      -0.8835344782567507,
+      0.06933872900785422,
+      0
+     ],
+     "ece_flaky_class": [
+      0.008997748620470746,
+      0.05469034549949469,
+      0
+     ],
+     "signed_gap_flaky_class": [
+      -0.033340690051933984,
+      0.028041383783151366,
+      0
+     ]
+    }
+   },
+   "calibration_params": {
+    "a": 5.681329258571387,
+    "b": 2.53471312110768
+   }
+  },
+  "platt_em": {
+   "detection": {
+    "overall": {
+     "auprc": 0.10072983931103537,
+     "mcc": 0.069792451509873,
+     "f1_flaky": 0.09090909090909091,
+     "brier_skill": -0.2194534656671412,
+     "brier_resolution": 0.002217472412344151,
+     "brier_reliability": 0.009704151683507644,
+     "ece_flaky_class": 0.02658160309376149,
+     "ece_flaky_class_mass": 0.025921841854729285,
+     "ece_top_label": 0.015744033957183115,
+     "signed_gap_flaky_class": 0.010106137521497298,
+     "signed_gap_top_label": 0.014546952812697356,
+     "nll": 0.157459409771456,
+     "aurc": 0.013255569128513549,
+     "n_pred_flaky": 41,
+     "mean_p_on_flaky": 0.13153160025678692,
+     "mean_p_on_nonflaky": 0.04089417361660396,
+     "auprc_nonflaky_positive": 0.9880837545357463
+    },
+    "flaky_only": {
+     "mean_p_on_flaky": 0.13153160025678692,
+     "ece_flaky_class": 0.868468399743213,
+     "signed_gap_flaky_class": -0.8684683997432131,
+     "nll": 2.961439565310877
+    },
+    "per_category": {
+     "async wait": {
+      "auprc": 0.09365622911696396,
+      "brier_skill": -1.2263994325305383,
+      "ece_flaky_class": 0.03485383613118459,
+      "mean_p_on_flaky": 0.2915148043317634
+     },
+     "concurrency": {
+      "auprc": 0.042516659752034724,
+      "brier_skill": -2.9698747669329806,
+      "ece_flaky_class": 0.037768085546467586,
+      "mean_p_on_flaky": 0.268359659284152
+     },
+     "test order dependency": {
+      "auprc": 0.02433817974051356,
+      "brier_skill": -0.8218709839252465,
+      "ece_flaky_class": 0.026118970992166365,
+      "mean_p_on_flaky": 0.05637317207491209
+     },
+     "time": {
+      "auprc": 0.00906103865114105,
+      "brier_skill": -5.241570308186744,
+      "ece_flaky_class": 0.03840997729808563,
+      "mean_p_on_flaky": 0.06013346706557138
+     },
+     "unordered collections": {
+      "auprc": 0.008385822854288141,
+      "brier_skill": -2.6348064144609533,
+      "ece_flaky_class": 0.03577227469815808,
+      "mean_p_on_flaky": 0.02727037765616469
+     }
+    },
+    "ci": {
+     "auprc": [
+      0.054247965918762533,
+      0.22589281865462493,
+      0
+     ],
+     "auprc_nonflaky_positive": [
+      0.9708839721297446,
+      0.9969650991459795,
+      0
+     ],
+     "brier_skill": [
+      -1.077588537672843,
+      0.0774148247824111,
+      0
+     ],
+     "ece_flaky_class": [
+      0.01315474356177326,
+      0.05359437120485591,
+      0
+     ],
+     "signed_gap_flaky_class": [
+      -0.022090539785403505,
+      0.04034691687544288,
+      0
+     ]
+    }
+   },
+   "calibration_params": {
+    "base": "platt",
+    "a": 5.681329258571387,
+    "b": 2.53471312110768,
+    "source_prior": [
+     0.9709536837511292,
+     0.029046316248869934
+    ],
+    "tol": 1e-08,
+    "max_iter": 1000,
+    "em": {
+     "source_prior": [
+      0.9709536837511292,
+      0.029046316248869934
+     ],
+     "estimated_prior": [
+      0.956037146397097,
+      0.04396285360290688
+     ],
+     "n_iter": 37,
+     "converged": true,
+     "tol": 1e-08,
+     "max_iter": 1000
+    }
+   }
+  },
+  "known_prior": {
+   "detection": {
+    "overall": {
+     "auprc": 0.10072983931103537,
+     "mcc": 0.0,
+     "f1_flaky": 0.0,
+     "brier_skill": -0.011483571054054398,
+     "brier_resolution": 0.0,
+     "brier_reliability": 0.0005485885903046599,
+     "ece_flaky_class": 0.023421968113390042,
+     "ece_flaky_class_mass": 0.025259808321093438,
+     "ece_top_label": 0.023421968113389813,
+     "signed_gap_flaky_class": -0.023421968113390042,
+     "signed_gap_top_label": 0.023421968113389813,
+     "nll": 0.1581878408322902,
+     "aurc": 0.012279771451596045,
+     "n_pred_flaky": 0,
+     "mean_p_on_flaky": 0.013128200918644447,
+     "mean_p_on_nonflaky": 0.010340367253186709,
+     "auprc_nonflaky_positive": 0.9880837545357463
+    },
+    "flaky_only": {
+     "mean_p_on_flaky": 0.013128200918644447,
+     "ece_flaky_class": 0.9868717990813556,
+     "signed_gap_flaky_class": -0.9868717990813556,
+     "nll": 4.3755307848839164
+    },
+    "per_category": {
+     "async wait": {
+      "auprc": 0.09365622911696396,
+      "brier_skill": 0.011258041117582107,
+      "ece_flaky_class": 0.0023327027204094013,
+      "mean_p_on_flaky": 0.01688948615550178
+     },
+     "concurrency": {
+      "auprc": 0.042516659752034724,
+      "brier_skill": -0.00030321992275306187,
+      "ece_flaky_class": 0.00631783658146785,
+      "mean_p_on_flaky": 0.01627247500466379
+     },
+     "test order dependency": {
+      "auprc": 0.02433817974051356,
+      "brier_skill": -0.0002674791941845722,
+      "ece_flaky_class": 0.0046536372937870055,
+      "mean_p_on_flaky": 0.011239864273171652
+     },
+     "time": {
+      "auprc": 0.00906103865114105,
+      "brier_skill": -0.02397428047784378,
+      "ece_flaky_class": 0.00781212453677638,
+      "mean_p_on_flaky": 0.012190142814389068
+     },
+     "unordered collections": {
+      "auprc": 0.008385822854288141,
+      "brier_skill": -0.006549712429202659,
+      "ece_flaky_class": 0.005289272745891186,
+      "mean_p_on_flaky": 0.010728764259403303
+     }
+    }
+   },
+   "calibration_params": {
+    "base": "raw",
+    "source_prior": [
+     0.5,
+     0.5
+    ],
+    "target_prior": [
+     0.9661432777232581,
+     0.033856722276741906
+    ]
+   }
+  }
+ },
+ "baselines": {
+  "length": {
+   "detection": {
+    "overall": {
+     "auprc": 0.08439304146119736,
+     "mcc": 0.0,
+     "f1_flaky": 0.0,
+     "brier_skill": 0.016221363467388117,
+     "brier_resolution": 0.0005403809673167467,
+     "brier_reliability": 0.0002521681326917714,
+     "ece_flaky_class": 0.004269499940763512,
+     "ece_flaky_class_mass": 0.012829659916279518,
+     "ece_top_label": 0.004269499940763652,
+     "signed_gap_flaky_class": -0.0028110794444389034,
+     "signed_gap_top_label": 0.002811079444438813,
+     "nll": 0.13874748437351514,
+     "aurc": 0.0146185541584379,
+     "n_pred_flaky": 0,
+     "mean_p_on_flaky": 0.05145759348958663,
+     "mean_p_on_nonflaky": 0.03033034339332252,
+     "auprc_nonflaky_positive": 0.985642726991498
+    },
+    "flaky_only": {
+     "mean_p_on_flaky": 0.05145759348958663,
+     "ece_flaky_class": 0.9485424065104133,
+     "signed_gap_flaky_class": -0.9485424065104133,
+     "nll": 3.205583126573903
+    },
+    "per_category": {
+     "async wait": {
+      "auprc": 0.03828876553052113,
+      "brier_skill": -0.1009619479212076,
+      "ece_flaky_class": 0.022526572788068827,
+      "mean_p_on_flaky": 0.062175052679036516
+     },
+     "concurrency": {
+      "auprc": 0.053372212644026626,
+      "brier_skill": -0.2551385407303768,
+      "ece_flaky_class": 0.026532395045516462,
+      "mean_p_on_flaky": 0.09176235794175183
+     },
+     "test order dependency": {
+      "auprc": 0.02194921395422516,
+      "brier_skill": -0.05916890755075932,
+      "ece_flaky_class": 0.015408351864518109,
+      "mean_p_on_flaky": 0.0360283078573219
+     },
+     "time": {
+      "auprc": 0.018315057454922706,
+      "brier_skill": -0.559598966181851,
+      "ece_flaky_class": 0.0278807648430573,
+      "mean_p_on_flaky": 0.06323673174861283
+     },
+     "unordered collections": {
+      "auprc": 0.013165902937923578,
+      "brier_skill": -0.26225708224947764,
+      "ece_flaky_class": 0.025338599035559475,
+      "mean_p_on_flaky": 0.04246413499201576
+     }
+    }
+   },
+   "auprc_difference_model_minus_baseline": {
+    "point": 0.016336797849838006,
+    "lo": -0.005721717886728492,
+    "hi": 0.11611158496460577,
+    "n_resamples": 1000,
+    "dropped": 0,
+    "excludes_zero": false
+   }
+  },
+  "length+boundary": {
+   "detection": {
+    "overall": {
+     "auprc": 0.13910984032580792,
+     "mcc": 0.2051052293619872,
+     "f1_flaky": 0.08333333333333333,
+     "brier_skill": 0.0516959425008342,
+     "brier_resolution": 0.0019273380035835354,
+     "brier_reliability": 0.0003992350394984062,
+     "ece_flaky_class": 0.004783206920879928,
+     "ece_flaky_class_mass": 0.012500577401347879,
+     "ece_top_label": 0.00434908625768341,
+     "signed_gap_flaky_class": -0.003456816839077042,
+     "signed_gap_top_label": 0.002659530263413812,
+     "nll": 0.139487226421008,
+     "aurc": 0.016755730485618694,
+     "n_pred_flaky": 3,
+     "mean_p_on_flaky": 0.07793416806764457,
+     "mean_p_on_nonflaky": 0.028734154233262324,
+     "auprc_nonflaky_positive": 0.9838127220339045
+    },
+    "flaky_only": {
+     "mean_p_on_flaky": 0.07793416806764457,
+     "ece_flaky_class": 0.9220658319323554,
+     "signed_gap_flaky_class": -0.9220658319323555,
+     "nll": 3.27513824422844
+    },
+    "per_category": {
+     "async wait": {
+      "auprc": 0.18054411297456457,
+      "brier_skill": 0.018026392160803373,
+      "ece_flaky_class": 0.022201112555797407,
+      "mean_p_on_flaky": 0.1427406087163594
+     },
+     "concurrency": {
+      "auprc": 0.04154486727282019,
+      "brier_skill": -0.25077613119948716,
+      "ece_flaky_class": 0.024875034585476036,
+      "mean_p_on_flaky": 0.07504921127407645
+     },
+     "test order dependency": {
+      "auprc": 0.05880688996499245,
+      "brier_skill": -0.022553956660872565,
+      "ece_flaky_class": 0.014399166805038851,
+      "mean_p_on_flaky": 0.05964412384267207
+     },
+     "time": {
+      "auprc": 0.01874236693725219,
+      "brier_skill": -0.5091042070207155,
+      "ece_flaky_class": 0.02627929064684701,
+      "mean_p_on_flaky": 0.05955401031649703
+     },
+     "unordered collections": {
+      "auprc": 0.013381021751088313,
+      "brier_skill": -0.23701886294781915,
+      "ece_flaky_class": 0.023741116768794333,
+      "mean_p_on_flaky": 0.04061204001504666
+     }
+    }
+   },
+   "auprc_difference_model_minus_baseline": {
+    "point": -0.038380001014772555,
+    "lo": -0.14635247890813355,
+    "hi": 0.07938652623799196,
+    "n_resamples": 1000,
+    "dropped": 0,
+    "excludes_zero": false
+   }
+  }
+ },
+ "truncation": {
+  "all": 0.07654563297350343,
+  "flaky": 0.15942028985507245,
+  "nonflaky": 0.07364144235652616
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "n_test": 8210,
+ "n_flaky": 276,
+ "models": {
+  "clef": {
+   "flakebench": {
+    "auprc_binary": 0.1159865497561961,
+    "auprc_sixway": 0.12658052058371844,
+    "difference_sixway_minus_binary": {
+     "point": 0.010593970827522337,
+     "lo": -0.02044783887368827,
+     "hi": 0.040707258621418246,
+     "n_resamples": 1000,
+     "dropped": 0,
+     "excludes_zero": false
+    },
+    "chosen": "binary"
+   },
+   "idoft": {
+    "chosen": "binary",
+    "reason": "six-way not asked"
+   }
+  },
+  "clef-flash": {
+   "flakebench": {
+    "auprc_binary": 0.07481444129982266,
+    "auprc_sixway": 0.10042389673370666,
+    "difference_sixway_minus_binary": {
+     "point": 0.025609455433884,
+     "lo": 0.010570206345942024,
+     "hi": 0.051421054995246296,
+     "n_resamples": 1000,
+     "dropped": 0,
+     "excludes_zero": true
+    },
+    "chosen": "six-way"
+   },
+   "idoft": {
+    "chosen": "binary",
+    "reason": "six-way not asked"
+   }
+  },
+  "jev": {
+   "flakebench": {
+    "auprc_binary": 0.10039643093300339,
+    "auprc_sixway": 0.13007089691198276,
+    "difference_sixway_minus_binary": {
+     "point": 0.029674465978979367,
+     "lo": 0.00868601726457666,
+     "hi": 0.053010685321526994,
+     "n_resamples": 1000,
+     "dropped": 0,
+     "excludes_zero": true
+    },
+    "chosen": "six-way"
+   },
+   "idoft": {
+    "chosen": "binary",
+    "reason": "six-way not asked"
+   }
+  }
+ }
+}

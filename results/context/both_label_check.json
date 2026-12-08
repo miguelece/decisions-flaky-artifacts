@@ -1,0 +1,1259 @@
+{
+ "pairs": 44,
+ "context_differs": 40,
+ "by_pr": {
+  "Adyen/adyen-java-api-library#681": {
+   "pairs": 39,
+   "context_differs": 38
+  },
+  "alibaba/nacos#7296": {
+   "pairs": 2,
+   "context_differs": 0
+  },
+  "alibaba/Sentinel#1859": {
+   "pairs": 2,
+   "context_differs": 2
+  },
+  "apache/hbase#2740": {
+   "pairs": 1,
+   "context_differs": 0
+  }
+ },
+ "flaky_code_post_fix": 42,
+ "flaky_code_pre_pr": 2,
+ "fix_wholly_outside_test_method": 2,
+ "fix_partly_outside_test_method": 38,
+ "fix_in_test_method_only": 4,
+ "method": "Per pair: the test method at both commits against the shown code (token level, local clones read with lazy fetching off), the PR's files, patch and commits and the commit comparisons (read-only GitHub GETs), then a review (2026-10-27): per PR an origin lens and a fix-location lens, each told to refute, and a critic that re-checked all 44 pairs. Verdict ids: A1 shown code = method at the PR head, not at detection; A2 that change comes from the PR's commits; A3 the shown code is the PR's post-fix version; P1 the context difference is exactly the listed piece; P2 it is part of the PR's change; P3 (pairs that do not differ) the change lies in the test method; P4 the resolver missed nothing.",
+ "rows": [
+  {
+   "tests": [
+    "idoft-00112",
+    "idoft-03812"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson JsonElement trees (assertJsonStringEquals) instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00113",
+    "idoft-03227"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00114",
+    "idoft-03228"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00115",
+    "idoft-03229"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00116",
+    "idoft-03230"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00117",
+    "idoft-03231"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00118",
+    "idoft-03232"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00120",
+    "idoft-03235"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00121",
+    "idoft-03236"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00122",
+    "idoft-03237"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00123",
+    "idoft-03238"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00124",
+    "idoft-03239"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00125",
+    "idoft-03240"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00126",
+    "idoft-03241"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 1 call",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00127",
+    "idoft-03811"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00128",
+    "idoft-03242"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00129",
+    "idoft-03243"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00130",
+    "idoft-03244"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00131",
+    "idoft-03245"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00132",
+    "idoft-03246"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00133",
+    "idoft-03247"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00134",
+    "idoft-03248"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00135",
+    "idoft-03249"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00136",
+    "idoft-03250"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00137",
+    "idoft-03251"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00138",
+    "idoft-03252"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00139",
+    "idoft-03253"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00140",
+    "idoft-03254"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 1 call",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00141",
+    "idoft-03255"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": false,
+   "difference": null,
+   "fix_location": "test method only",
+   "fix_approach": "loosen contains() checks to accept the field with or without a trailing comma (field order varies)",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P3": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00142",
+    "idoft-03256"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00143",
+    "idoft-03257"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00144",
+    "idoft-03258"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 1 call",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00145",
+    "idoft-03259"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 1 call",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00146",
+    "idoft-03260"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00147",
+    "idoft-03261"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00148",
+    "idoft-03262"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00149",
+    "idoft-03263"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00234",
+    "idoft-03234"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 1 call",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00281",
+    "idoft-03324"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "alibaba/nacos#7296",
+   "commits": {
+    "flaky": "63bd28ae9df8a164f5b8e981f4c533a5bce54eee",
+    "twin": "dd232376c82dd5141b66b2503032c4e1d27a88eb"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": false,
+   "difference": null,
+   "fix_location": "test method only",
+   "fix_approach": "use LinkedHashMap instead of HashMap for the input map and expect the query string in insertion order (the PR also edits the import line). Both rows' shown code is already the post-fix method (LinkedHashMap): compare_to_shown det=false, fix=true. This is the both-label artifact: the flaky row's input equals the fixed twin's.",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P3": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00283",
+    "idoft-03325"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "alibaba/nacos#7296",
+   "commits": {
+    "flaky": "63bd28ae9df8a164f5b8e981f4c533a5bce54eee",
+    "twin": "dd232376c82dd5141b66b2503032c4e1d27a88eb"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": false,
+   "difference": null,
+   "fix_location": "test method only",
+   "fix_approach": "use LinkedHashMap instead of HashMap so the map iteration order is the same each time (the PR also adds an import). Both rows' shown code is the post-fix method: compare_to_shown det=false, fix=true. This is the both-label artifact.",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P3": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00319",
+    "idoft-03327"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "alibaba/Sentinel#1859",
+   "commits": {
+    "flaky": "7e2fa454fa0546c04142a268454faabac79370d0",
+    "twin": "d8fc788b88e4b1ddc068eac7f1a960a111e11967"
+   },
+   "flaky_code": "pre-PR: the PR leaves the test method unchanged; the detection commit is the PR's own 2nd of 4 commits, which had added the reset inside the method for a while",
+   "context_differs": true,
+   "difference": "the twin's setUp adds `Tracer.exceptionPredicate = null;`, which the PR adds (also to tearDown, which the context does not collect)",
+   "fix_location": "test method + setup (setUp and tearDown); the test method itself is unchanged by the PR",
+   "fix_approach": "reset the shared static Tracer.exceptionPredicate in @Before/@After so setExceptionPredicate cannot leak into the other tests (order-dependent pollution); an earlier PR commit reset it inside the test methods instead",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "refuted",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00320",
+    "idoft-03328"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "alibaba/Sentinel#1859",
+   "commits": {
+    "flaky": "7e2fa454fa0546c04142a268454faabac79370d0",
+    "twin": "d8fc788b88e4b1ddc068eac7f1a960a111e11967"
+   },
+   "flaky_code": "pre-PR: the PR leaves the test method unchanged; the detection commit is the PR's own 2nd of 4 commits, which had added the reset inside the method for a while",
+   "context_differs": true,
+   "difference": "the twin's setUp adds `Tracer.exceptionPredicate = null;`, which the PR adds (also to tearDown, which the context does not collect)",
+   "fix_location": "test method + setup (setUp and tearDown); the test method itself is unchanged by the PR",
+   "fix_approach": "reset the shared static Tracer.exceptionPredicate in @Before/@After to stop the order-dependent leak from setExceptionPredicate; an intermediate PR commit (the detection_sha) reset it inside the test method instead",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "refuted",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-00772",
+    "idoft-03378"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "apache/hbase#2740",
+   "commits": {
+    "flaky": "7d0a687e5798a2f4ca3190b409169f7e17a75b34",
+    "twin": "087876ca3e8be27f8580e0ab5d36c1a55167df0b"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": false,
+   "difference": null,
+   "fix_location": "test method only",
+   "fix_approach": "Assert on the array length plus hamcrest arrayContainingInAnyOrder instead of an order-sensitive assertArrayEquals over HashSet iteration order. Supporting changes outside the method: two static imports and a hamcrest-library test dependency in hbase-common/pom.xml. An earlier PR commit that made the ClassFinder callee ordered (LinkedHashSet plus Arrays.sort) was reverted before the head.",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P3": "holds",
+    "P4": "holds"
+   }
+  },
+  {
+   "tests": [
+    "idoft-03218",
+    "idoft-03233"
+   ],
+   "labels": [
+    "flaky",
+    "non-flaky"
+   ],
+   "pr": "Adyen/adyen-java-api-library#681",
+   "commits": {
+    "flaky": "6fb5cd049b57a22d2ec4465d204c15f1c90dd325",
+    "twin": "2a22815196aa9cf02cdb30239f758e35775f6540"
+   },
+   "flaky_code": "post-fix: the test method at the PR head; the test file at the detection commit equals the PR base's",
+   "context_differs": true,
+   "difference": "the twin's callees add the private helper assertJsonStringEquals(String, String) in CheckoutTest.java, which the PR adds; the flaky row's call to it resolves as a library call, as no such method exists at its detection commit",
+   "fix_location": "test method + helper method in test class",
+   "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
+   "verdicts": {
+    "A1": "holds",
+    "A2": "holds",
+    "A3": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P4": "holds"
+   }
+  }
+ ]
+}

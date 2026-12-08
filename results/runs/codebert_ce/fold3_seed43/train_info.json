@@ -1,0 +1,86 @@
+{
+ "best_epoch": 2,
+ "best_val_loss": 0.16271528601646423,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.17363269273823606,
+   "val_loss": 0.16475291550159454,
+   "seconds": 56.18314639899995
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.1520009776492722,
+   "val_loss": 0.16271528601646423,
+   "seconds": 56.91281406200005
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.11519945354431474,
+   "val_loss": 0.1789882630109787,
+   "seconds": 56.76433649400008
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.07488530036743755,
+   "val_loss": 0.1985664814710617,
+   "seconds": 57.018818431
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.061910870592066604,
+   "val_loss": 0.23239094018936157,
+   "seconds": 56.56674723600008
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.036214169436909714,
+   "val_loss": 0.25948667526245117,
+   "seconds": 56.68799472599994
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.02868653952467755,
+   "val_loss": 0.351599782705307,
+   "seconds": 56.46933510600002
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 2,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_ce",
+  "model": "codebert",
+  "task": "binary",
+  "dataset": "flakebench",
+  "seed": 43,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "platt",
+   "platt_em",
+   "known_prior"
+  ],
+  "keep_comments": false
+ },
+ "fold": 3,
+ "wall_seconds": 432.594260384,
+ "peak_GiB": 3.211276054382324,
+ "torch": "2.14.1+cu130"
+}

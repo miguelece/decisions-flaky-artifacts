@@ -1,0 +1,93 @@
+{
+ "best_epoch": 2,
+ "best_val_ce": 0.17018766701221466,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.23841862420740356,
+   "val_ce": 0.248517706990242,
+   "sigma": 0.4,
+   "rl_weight": 1.0,
+   "seconds": 275.2400449939996,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.9660682678222656,
+   "val_mean_p_flaky_on_flaky": 0.004160301294177771,
+   "val_mean_p_flaky_on_nonflaky": 0.001971055055037141
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.18060292876871986,
+   "val_ce": 0.17018766701221466,
+   "sigma": 0.25,
+   "rl_weight": 1.0,
+   "seconds": 269.8878546800006,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.9512002468109131,
+   "val_mean_p_flaky_on_flaky": 0.12437768280506134,
+   "val_mean_p_flaky_on_nonflaky": 0.019527262076735497
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.1134719309790003,
+   "val_ce": 0.2372508943080902,
+   "sigma": 0.09999999999999998,
+   "rl_weight": 1.0,
+   "seconds": 268.64430425499813,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.9462151527404785,
+   "val_mean_p_flaky_on_flaky": 0.15170840919017792,
+   "val_mean_p_flaky_on_nonflaky": 0.02569480612874031
+  }
+ ],
+ "class_weights": null,
+ "train_prior": [
+  0.9656932816009802,
+  0.005513579742699612,
+  0.004288339799877476,
+  0.0028588931999183175,
+  0.004900959771288544,
+  0.016744945885235858
+ ],
+ "selection": "lowest unweighted validation cross-entropy over epochs",
+ "rl_class_weights": null,
+ "loss_terms": "soft CE + RLCD REINFORCE x1 (adv_norm none)",
+ "max_len": 512,
+ "head_max_len": 192,
+ "epochs": 3,
+ "micro_batch": 4,
+ "grad_accum": 4,
+ "rl_weight": 1.0,
+ "weighted": false,
+ "adv_norm": "none",
+ "config": {
+  "name": "laya512_rlcd_advnone_sixway_xrf",
+  "model": "laya",
+  "task": "sixway",
+  "dataset": "flakebench",
+  "seed": 43,
+  "laya": {
+   "max_len": 512,
+   "head_max_len": 192,
+   "epochs": 3,
+   "micro_batch": 4,
+   "grad_accum": 4,
+   "rl_weight": 1.0,
+   "weighted": false,
+   "adv_norm": "none"
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts",
+   "bcts_em"
+  ],
+  "extra_test": "reproflake",
+  "keep_comments": false,
+  "save_weights": false,
+  "train_subsample": null
+ },
+ "fold": 4,
+ "wall_seconds": 894.656873082,
+ "peak_GiB": 7.810951232910156,
+ "torch": "2.14.1+cu130"
+}

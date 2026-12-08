@@ -1,0 +1,104 @@
+{
+ "best_epoch": 5,
+ "best_val_loss": 0.34269312024116516,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.40632368118285916,
+   "val_loss": 0.3848663568496704,
+   "seconds": 27.632604660000084
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.34946268008395376,
+   "val_loss": 0.4507933259010315,
+   "seconds": 29.517660344999967
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.31872800165250215,
+   "val_loss": 0.37043213844299316,
+   "seconds": 27.52672776999998
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.28328848930076606,
+   "val_loss": 0.3888421952724457,
+   "seconds": 27.809354901999995
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.23553345710521453,
+   "val_loss": 0.34269312024116516,
+   "seconds": 28.22166555000001
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.20258563178982045,
+   "val_loss": 0.4058537781238556,
+   "seconds": 28.662475252000036
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.18429979367939808,
+   "val_loss": 0.4389839172363281,
+   "seconds": 27.682941571000015
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.167813154206732,
+   "val_loss": 0.582096517086029,
+   "seconds": 27.485846194000032
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.15190581369720527,
+   "val_loss": 0.4557327330112457,
+   "seconds": 27.650451319000013
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.1302075163357079,
+   "val_loss": 0.5414035320281982,
+   "seconds": 28.3366710250001
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 2,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_ce_idoft",
+  "model": "codebert",
+  "task": "binary",
+  "dataset": "idoft",
+  "seed": 42,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "platt",
+   "platt_em",
+   "known_prior"
+  ],
+  "keep_comments": false
+ },
+ "fold": 4,
+ "wall_seconds": 308.97415693799996,
+ "peak_GiB": 3.211276054382324,
+ "torch": "2.14.1+cu130"
+}

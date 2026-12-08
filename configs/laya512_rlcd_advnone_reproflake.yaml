@@ -1,0 +1,11 @@
+# ReproFlake: RLCD Laya-512 (adv_norm none) on ReproFlake's four-way Choice question
+# (src/pipeline.py::FOURWAY_QUESTION and REPROFLAKE_DEFINITIONS, 2026-10-20); otherwise
+# configs/laya512_rlcd_advnone_sixway.yaml.
+name: laya512_rlcd_advnone_reproflake
+model: laya
+task: fourway
+dataset: reproflake
+seed: 42
+laya: {max_len: 512, head_max_len: 192, epochs: 3, micro_batch: 4, grad_accum: 4, rl_weight: 1.0, weighted: false,
+       adv_norm: none}
+calibration: [raw, ts, bcts]

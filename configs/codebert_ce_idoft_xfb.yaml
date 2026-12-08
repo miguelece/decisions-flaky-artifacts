@@ -1,0 +1,10 @@
+# configs/codebert_ce_idoft.yaml, also scoring all 8,210 FlakeBench tests (predictions_extra_flakebench.jsonl) for the IDoFT -> FlakeBench transfer.
+# Training is unchanged.
+name: codebert_ce_idoft_xfb
+model: codebert
+task: binary
+dataset: idoft
+seed: 42
+codebert: {loss: ce, weighted: false, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, platt, platt_em, known_prior]
+extra_test: flakebench

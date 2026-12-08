@@ -1,0 +1,11 @@
+# Balanced training (the prevalence experiment): configs/codebert_ce.yaml trained on a balanced subsample of each training fold (every
+# flaky training test plus as many non-flaky ones, drawn per fold and seed; src/data/resample.py::balanced_subsample).
+# Validation and test stay at the natural mix; known-prior correction moves from the 50% training share.
+name: codebert_ce_balanced
+model: codebert
+task: binary
+dataset: flakebench
+seed: 42
+codebert: {loss: ce, weighted: false, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, platt, platt_em, known_prior]
+train_subsample: balanced

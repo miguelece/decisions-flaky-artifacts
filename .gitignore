@@ -1,0 +1,35 @@
+# Data and model outputs (never committed), except the frozen fold files (test ids only)
+/data/*
+!/data/processed/
+/data/processed/*
+!/data/processed/folds/
+/predictions/
+/checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+outputs/
+runs/
+!/results/runs/
+wandb/
+
+# Secrets (API keys go in .env; see .env.example)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+notebooks/.ipynb_checkpoints/
+
+# Session scratch
+.scratch/

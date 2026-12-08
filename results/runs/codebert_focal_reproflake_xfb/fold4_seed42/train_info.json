@@ -1,0 +1,119 @@
+{
+ "best_epoch": 7,
+ "best_val_loss": 4.215552806854248,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.8346442656986641,
+   "val_loss": 7.2377095222473145,
+   "seconds": 11.365074990999801
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6302529648949803,
+   "val_loss": 6.640754222869873,
+   "seconds": 8.557319010000356
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.434317700166815,
+   "val_loss": 5.943401336669922,
+   "seconds": 7.425026429999889
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.3325622015145812,
+   "val_loss": 5.258013725280762,
+   "seconds": 9.15826188200026
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.23558948823052492,
+   "val_loss": 5.950797080993652,
+   "seconds": 9.03892899900029
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.12290059560274874,
+   "val_loss": 5.993558406829834,
+   "seconds": 7.494688476000192
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.06571383767053587,
+   "val_loss": 4.215552806854248,
+   "seconds": 7.698370207999687
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.015286672826392771,
+   "val_loss": 5.514954566955566,
+   "seconds": 10.614869949999957
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.0016611912648446065,
+   "val_loss": 5.975140571594238,
+   "seconds": 7.546201036000184
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.00019302813973622155,
+   "val_loss": 5.528703689575195,
+   "seconds": 7.759641388000091
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.00044430715439277495,
+   "val_loss": 6.137916088104248,
+   "seconds": 7.688932976999695
+  },
+  {
+   "epoch": 12,
+   "train_loss": 7.63955997374271e-05,
+   "val_loss": 5.773123264312744,
+   "seconds": 7.490821692999816
+  }
+ ],
+ "class_weights": [
+  0.37594935297966003,
+  1.6318681240081787,
+  1.4850000143051147,
+  18.5625
+ ],
+ "weighted": true,
+ "loss": "focal",
+ "num_labels": 4,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_focal_reproflake_xfb",
+  "model": "codebert",
+  "task": "fourway",
+  "dataset": "reproflake",
+  "seed": 42,
+  "codebert": {
+   "loss": "focal",
+   "weighted": true,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts"
+  ],
+  "extra_test": "flakebench",
+  "keep_comments": false,
+  "save_weights": false,
+  "train_subsample": null
+ },
+ "fold": 4,
+ "wall_seconds": 109.22031268699993,
+ "peak_GiB": 3.211298942565918,
+ "torch": "2.14.1+cu130"
+}

@@ -1,0 +1,10 @@
+# ReproFlake: FlakyLens's recipe on ReproFlake's four-way head, as added for the IDoFT -> FlakeBench transfer
+# (configs/codebert_focal_idoft.yaml): focal loss, gamma 2, alpha = balanced class weights; patience 5.
+# The balanced alpha is FlakyLens's loss, not added class weighting (the comparison keeps each model's own recipe).
+name: codebert_focal_reproflake
+model: codebert
+task: fourway
+dataset: reproflake
+seed: 42
+codebert: {loss: focal, weighted: true, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, bcts]

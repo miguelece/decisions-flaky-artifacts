@@ -1,0 +1,1034 @@
+[
+ {
+  "model": "CodeBERT CE",
+  "dataset": "FlakeBench",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/runs/codebert_ce",
+  "seeds": 3,
+  "train_per_fold": [
+   4969,
+   4967,
+   4952,
+   4897
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "code only (src/models/codebert.py)",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.08867235079171741,
+   "flaky": 0.1956521739130435
+  },
+  "train_gpu_hours": 2.353472957973333,
+  "train_gpu_hours_per_run": 0.19612274649777775,
+  "inference": "inside training run"
+ },
+ {
+  "model": "RLCD Laya-512",
+  "dataset": "FlakeBench",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/runs/laya512_rlcd_advnone",
+  "seeds": 3,
+  "train_per_fold": [
+   4969,
+   4967,
+   4952,
+   4897
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.06504263093788064,
+   "flaky": 0.14130434782608695
+  },
+  "train_gpu_hours": 7.554934688409164,
+  "train_gpu_hours_per_run": 0.6295778907007636,
+  "inference": "inside training run"
+ },
+ {
+  "model": "CE-only Laya-512",
+  "dataset": "FlakeBench",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/runs/laya512_ce",
+  "seeds": 3,
+  "train_per_fold": [
+   4969,
+   4967,
+   4952,
+   4897
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.06504263093788064,
+   "flaky": 0.14130434782608695
+  },
+  "train_gpu_hours": 2.6901682321072227,
+  "train_gpu_hours_per_run": 0.22418068600893523,
+  "inference": "inside training run"
+ },
+ {
+  "model": "Kev-4B",
+  "dataset": "FlakeBench",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/runs/kev4b",
+  "seeds": 3,
+  "train_per_fold": [
+   4969,
+   4967,
+   4952,
+   4897
+  ],
+  "kev_records_per_epoch": [
+   4897,
+   4952,
+   4967,
+   4969
+  ],
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": 7552,
+  "truncated": {
+   "all": 0.0,
+   "flaky": 0.0
+  },
+  "train_gpu_hours": 7.884676747057173,
+  "train_gpu_hours_per_run": 0.6570563955880978,
+  "inference": "92 GPU-s per 1,000 tests"
+ },
+ {
+  "model": "CodeBERT CE",
+  "dataset": "FlakeBench",
+  "task": "six-way",
+  "arm": "test only",
+  "source": "results/runs/codebert_ce_sixway",
+  "seeds": 3,
+  "train_per_fold": [
+   4969,
+   4967,
+   4952,
+   4897
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "code only (src/models/codebert.py)",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.08867235079171741,
+   "flaky": 0.1956521739130435,
+   "test order dependency": 0.044444444444444446,
+   "concurrency": 0.2972972972972973,
+   "async wait": 0.39473684210526316,
+   "unordered collections": 0.1,
+   "time": 0.15151515151515152,
+   "non-flaky": 0.08495084446685153
+  },
+  "train_gpu_hours": 1.7152617405158335,
+  "train_gpu_hours_per_run": 0.14293847837631946,
+  "inference": "inside training run"
+ },
+ {
+  "model": "RLCD Laya-512",
+  "dataset": "FlakeBench",
+  "task": "six-way",
+  "arm": "test only",
+  "source": "results/runs/laya512_rlcd_advnone_sixway",
+  "seeds": 3,
+  "train_per_fold": [
+   4969,
+   4967,
+   4952,
+   4897
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:48; used at src/pipeline.py:184",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.09622411693057248,
+   "flaky": 0.2028985507246377,
+   "test order dependency": 0.044444444444444446,
+   "concurrency": 0.32432432432432434,
+   "async wait": 0.39473684210526316,
+   "unordered collections": 0.1,
+   "time": 0.18181818181818182,
+   "non-flaky": 0.09251323418200151
+  },
+  "train_gpu_hours": 2.9882413185447207,
+  "train_gpu_hours_per_run": 0.24902010987872672,
+  "inference": "inside training run"
+ },
+ {
+  "model": "CE-only Laya-512",
+  "dataset": "FlakeBench",
+  "task": "six-way",
+  "arm": "test only",
+  "source": "results/runs/laya512_ce_sixway",
+  "seeds": 3,
+  "train_per_fold": [
+   4969,
+   4967,
+   4952,
+   4897
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:48; used at src/pipeline.py:184",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.09622411693057248,
+   "flaky": 0.2028985507246377,
+   "test order dependency": 0.044444444444444446,
+   "concurrency": 0.32432432432432434,
+   "async wait": 0.39473684210526316,
+   "unordered collections": 0.1,
+   "time": 0.18181818181818182,
+   "non-flaky": 0.09251323418200151
+  },
+  "train_gpu_hours": 2.963387416818884,
+  "train_gpu_hours_per_run": 0.24694895140157366,
+  "inference": "inside training run"
+ },
+ {
+  "model": "Kev-4B",
+  "dataset": "FlakeBench",
+  "task": "six-way",
+  "arm": "test only",
+  "source": "results/runs/kev4b_sixway",
+  "seeds": 3,
+  "train_per_fold": [
+   4969,
+   4967,
+   4952,
+   4897
+  ],
+  "kev_records_per_epoch": [
+   4897,
+   4952,
+   4967,
+   4969
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:48; used at scripts/kev_data.py:40",
+  "budget_tokens": 7552,
+  "truncated": {
+   "all": 0.0,
+   "flaky": 0.0,
+   "test order dependency": 0.0,
+   "concurrency": 0.0,
+   "async wait": 0.0,
+   "unordered collections": 0.0,
+   "time": 0.0,
+   "non-flaky": 0.0
+  },
+  "train_gpu_hours": 10.043171587983768,
+  "train_gpu_hours_per_run": 0.836930965665314,
+  "inference": "106 GPU-s per 1,000 tests"
+ },
+ {
+  "model": "CodeBERT CE",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/runs/codebert_ce_idoft_xfb",
+  "seeds": 1,
+  "train_per_fold": [
+   2242,
+   2198,
+   2242,
+   2209
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "code only (src/models/codebert.py)",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.15813701597617114,
+   "flaky": 0.16240409207161124
+  },
+  "train_gpu_hours": 0.2986748950058346,
+  "train_gpu_hours_per_run": 0.07466872375145865,
+  "inference": "inside training run"
+ },
+ {
+  "model": "FlakyLens focal",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/runs/codebert_focal_idoft_xfb",
+  "seeds": 3,
+  "train_per_fold": [
+   2242,
+   2198,
+   2242,
+   2209
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "code only (src/models/codebert.py)",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.15813701597617114,
+   "flaky": 0.16240409207161124
+  },
+  "train_gpu_hours": 0.8676692143902777,
+  "train_gpu_hours_per_run": 0.07230576786585648,
+  "inference": "inside training run"
+ },
+ {
+  "model": "RLCD Laya-512",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/runs/laya512_rlcd_advnone_idoft_xfb",
+  "seeds": 3,
+  "train_per_fold": [
+   2242,
+   2198,
+   2242,
+   2209
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.12428919577579203,
+   "flaky": 0.1272378516624041
+  },
+  "train_gpu_hours": 1.7374742150463922,
+  "train_gpu_hours_per_run": 0.14478951792053268,
+  "inference": "inside training run"
+ },
+ {
+  "model": "CE-only Laya-512",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/runs/laya512_ce_idoft_xfb",
+  "seeds": 3,
+  "train_per_fold": [
+   2242,
+   2198,
+   2242,
+   2209
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.12428919577579203,
+   "flaky": 0.1272378516624041
+  },
+  "train_gpu_hours": 1.8129847632055538,
+  "train_gpu_hours_per_run": 0.1510820636004628,
+  "inference": "inside training run"
+ },
+ {
+  "model": "Kev-4B",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/runs/kev4b_idoft_xfb",
+  "seeds": 3,
+  "train_per_fold": [
+   2242,
+   2198,
+   2242,
+   2209
+  ],
+  "kev_records_per_epoch": [
+   2198,
+   2209,
+   2242
+  ],
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": 7552,
+  "truncated": {
+   "all": 0.0,
+   "flaky": 0.0
+  },
+  "train_gpu_hours": 4.63855856484837,
+  "train_gpu_hours_per_run": 0.38654654707069747,
+  "inference": "344 GPU-s per 1,000 tests"
+ },
+ {
+  "model": "Kev-4B",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "context",
+  "source": "results/runs/kev4b_idoft_context",
+  "seeds": 3,
+  "train_per_fold": [
+   2242,
+   2198,
+   2242,
+   2209
+  ],
+  "kev_records_per_epoch": [
+   2198,
+   2209,
+   2242
+  ],
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": 7552,
+  "truncated": {
+   "all": 0.0,
+   "flaky": 0.0
+  },
+  "train_gpu_hours": 15.075216400822004,
+  "train_gpu_hours_per_run": 1.2562680334018337,
+  "inference": "243 GPU-s per 1,000 tests"
+ },
+ {
+  "model": "CodeBERT CE",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "test only",
+  "source": "results/runs/codebert_ce_reproflake",
+  "seeds": 3,
+  "train_per_fold": [
+   534,
+   557,
+   589,
+   594
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "code only (src/models/codebert.py)",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.13177470775770456,
+   "flaky": 0.13177470775770456,
+   "ID": 0.15657311669128507,
+   "OD": 0.032520325203252036,
+   "NIO": 0.009523809523809525,
+   "TD": 0.3611111111111111
+  },
+  "train_gpu_hours": 0.16758618212055554,
+  "train_gpu_hours_per_run": 0.013965515176712961,
+  "inference": "inside training run"
+ },
+ {
+  "model": "FlakyLens focal",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "test only",
+  "source": "results/runs/codebert_focal_reproflake",
+  "seeds": 3,
+  "train_per_fold": [
+   534,
+   557,
+   589,
+   594
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "code only (src/models/codebert.py)",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.13177470775770456,
+   "flaky": 0.13177470775770456,
+   "ID": 0.15657311669128507,
+   "OD": 0.032520325203252036,
+   "NIO": 0.009523809523809525,
+   "TD": 0.3611111111111111
+  },
+  "train_gpu_hours": 0.24129188492000023,
+  "train_gpu_hours_per_run": 0.020107657076666684,
+  "inference": "inside training run"
+ },
+ {
+  "model": "RLCD Laya-512",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "test only",
+  "source": "results/runs/laya512_rlcd_advnone_reproflake",
+  "seeds": 3,
+  "train_per_fold": [
+   534,
+   557,
+   589,
+   594
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:60; used at src/pipeline.py:184",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.1392136025504782,
+   "flaky": 0.1392136025504782,
+   "ID": 0.16691285081240767,
+   "OD": 0.032520325203252036,
+   "NIO": 0.009523809523809525,
+   "TD": 0.3611111111111111
+  },
+  "train_gpu_hours": 0.3529895121805556,
+  "train_gpu_hours_per_run": 0.029415792681712963,
+  "inference": "inside training run"
+ },
+ {
+  "model": "CE-only Laya-512",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "test only",
+  "source": "results/runs/laya512_ce_reproflake",
+  "seeds": 3,
+  "train_per_fold": [
+   534,
+   557,
+   589,
+   594
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:60; used at src/pipeline.py:184",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.1392136025504782,
+   "flaky": 0.1392136025504782,
+   "ID": 0.16691285081240767,
+   "OD": 0.032520325203252036,
+   "NIO": 0.009523809523809525,
+   "TD": 0.3611111111111111
+  },
+  "train_gpu_hours": 0.35612668496666666,
+  "train_gpu_hours_per_run": 0.02967722374722222,
+  "inference": "inside training run"
+ },
+ {
+  "model": "Kev-4B",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "test only",
+  "source": "results/runs/kev4b_reproflake",
+  "seeds": 3,
+  "train_per_fold": [
+   534,
+   557,
+   589,
+   594
+  ],
+  "kev_records_per_epoch": [
+   534,
+   557,
+   589,
+   594
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:60; used at scripts/kev_data.py:38",
+  "budget_tokens": 7552,
+  "truncated": {
+   "all": 0.0,
+   "flaky": 0.0,
+   "ID": 0.0,
+   "OD": 0.0,
+   "NIO": 0.0,
+   "TD": 0.0
+  },
+  "train_gpu_hours": 1.383743490046925,
+  "train_gpu_hours_per_run": 0.11531195750391042,
+  "inference": "193 GPU-s per 1,000 tests"
+ },
+ {
+  "model": "Kev-4B",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "context",
+  "source": "results/runs/kev4b_reproflake_context",
+  "seeds": 3,
+  "train_per_fold": [
+   534,
+   557,
+   589,
+   594
+  ],
+  "kev_records_per_epoch": [
+   534,
+   557,
+   589,
+   594
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:60; used at scripts/kev_data.py:38",
+  "budget_tokens": 7552,
+  "truncated": {
+   "all": 0.0,
+   "flaky": 0.0,
+   "ID": 0.0,
+   "OD": 0.0,
+   "NIO": 0.0,
+   "TD": 0.0
+  },
+  "train_gpu_hours": 3.5568383982446456,
+  "train_gpu_hours_per_run": 0.2964031998537205,
+  "inference": "249 GPU-s per 1,000 tests"
+ },
+ {
+  "model": "FlakyLens focal",
+  "dataset": "FlakeBench",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/runs/codebert_focal_flakebench",
+  "seeds": 3,
+  "train_per_fold": [
+   4969,
+   4967,
+   4952,
+   4897
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "code only (src/models/codebert.py)",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.08867235079171741,
+   "flaky": 0.1956521739130435
+  },
+  "train_gpu_hours": 1.5575064207002776,
+  "train_gpu_hours_per_run": 0.12979220172502312,
+  "inference": "inside training run"
+ },
+ {
+  "model": "FlakyLens focal",
+  "dataset": "FlakeBench",
+  "task": "six-way",
+  "arm": "test only",
+  "source": "results/runs/codebert_focal_flakebench_sixway",
+  "seeds": 3,
+  "train_per_fold": [
+   4969,
+   4967,
+   4952,
+   4897
+  ],
+  "kev_records_per_epoch": null,
+  "definitions": "no",
+  "definitions_source": "code only (src/models/codebert.py)",
+  "budget_tokens": 512,
+  "truncated": {
+   "all": 0.08867235079171741,
+   "flaky": 0.1956521739130435,
+   "test order dependency": 0.044444444444444446,
+   "concurrency": 0.2972972972972973,
+   "async wait": 0.39473684210526316,
+   "unordered collections": 0.1,
+   "time": 0.15151515151515152,
+   "non-flaky": 0.08495084446685153
+  },
+  "train_gpu_hours": 1.673565048869166,
+  "train_gpu_hours_per_run": 0.1394637540724305,
+  "inference": "inside training run"
+ },
+ {
+  "model": "Clef",
+  "dataset": "FlakeBench",
+  "task": "detection (six-way answer)",
+  "arm": "test only",
+  "source": "results/hosted_zeroshot/clef/clef.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:48; used at src/api/systemone.py:54",
+  "budget_tokens": null,
+  "mean_input_tokens": 411.26930572472594,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 8210,
+  "spend_usd": 0.8103650399999951,
+  "inference": "$0.099 per 1,000 tests"
+ },
+ {
+  "model": "Clef",
+  "dataset": "FlakeBench",
+  "task": "six-way",
+  "arm": "test only",
+  "source": "results/hosted_zeroshot/clef/clef.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:48; used at src/api/systemone.py:54",
+  "budget_tokens": null,
+  "mean_input_tokens": 411.26930572472594,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 8210,
+  "spend_usd": 0.8103650399999951,
+  "inference": "$0.099 per 1,000 tests"
+ },
+ {
+  "model": "Clef",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/hosted_zeroshot/clef/clef.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": null,
+  "mean_input_tokens": 381.3926347143244,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 3693,
+  "spend_usd": 0.3380359200000011,
+  "inference": "$0.092 per 1,000 tests"
+ },
+ {
+  "model": "Clef",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "test only",
+  "source": "results/reproflake/zeroshot/main/clef.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:60; used at src/api/systemone.py:57",
+  "budget_tokens": null,
+  "mean_input_tokens": 442.07757704569605,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 941,
+  "spend_usd": 0.09983880000000007,
+  "inference": "$0.106 per 1,000 tests"
+ },
+ {
+  "model": "Clef-flash",
+  "dataset": "FlakeBench",
+  "task": "detection (six-way answer)",
+  "arm": "test only",
+  "source": "results/hosted_zeroshot/clef-flash/clef-flash.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:48; used at src/api/systemone.py:54",
+  "budget_tokens": null,
+  "mean_input_tokens": 411.26930572472594,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 8210,
+  "spend_usd": 0.3038868899999987,
+  "inference": "$0.037 per 1,000 tests"
+ },
+ {
+  "model": "Clef-flash",
+  "dataset": "FlakeBench",
+  "task": "six-way",
+  "arm": "test only",
+  "source": "results/hosted_zeroshot/clef-flash/clef-flash.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:48; used at src/api/systemone.py:54",
+  "budget_tokens": null,
+  "mean_input_tokens": 411.26930572472594,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 8210,
+  "spend_usd": 0.3038868899999987,
+  "inference": "$0.037 per 1,000 tests"
+ },
+ {
+  "model": "Clef-flash",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/hosted_zeroshot/clef-flash/clef-flash.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": null,
+  "mean_input_tokens": 381.3926347143244,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 3693,
+  "spend_usd": 0.1267634699999997,
+  "inference": "$0.034 per 1,000 tests"
+ },
+ {
+  "model": "Clef-flash",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "test only",
+  "source": "results/reproflake/zeroshot/main/clef-flash.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:60; used at src/api/systemone.py:57",
+  "budget_tokens": null,
+  "mean_input_tokens": 442.07757704569605,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 941,
+  "spend_usd": 0.037439549999999946,
+  "inference": "$0.040 per 1,000 tests"
+ },
+ {
+  "model": "Jev",
+  "dataset": "FlakeBench",
+  "task": "detection (six-way answer)",
+  "arm": "test only",
+  "source": "results/hosted_zeroshot/jev/jev.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:48; used at src/api/systemone.py:54",
+  "budget_tokens": null,
+  "mean_input_tokens": 621.0012180267966,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 8210,
+  "spend_usd": 0.2141336400000004,
+  "inference": "$0.026 per 1,000 tests"
+ },
+ {
+  "model": "Jev",
+  "dataset": "FlakeBench",
+  "task": "six-way",
+  "arm": "test only",
+  "source": "results/hosted_zeroshot/jev/jev.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:48; used at src/api/systemone.py:54",
+  "budget_tokens": null,
+  "mean_input_tokens": 621.0012180267966,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 8210,
+  "spend_usd": 0.2141336400000004,
+  "inference": "$0.026 per 1,000 tests"
+ },
+ {
+  "model": "Jev",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "test only",
+  "source": "results/hosted_zeroshot/jev/jev.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": null,
+  "mean_input_tokens": 600.0977525047387,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 3693,
+  "spend_usd": 0.09307876200000001,
+  "inference": "$0.025 per 1,000 tests"
+ },
+ {
+  "model": "Jev",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "test only",
+  "source": "results/reproflake/zeroshot/main/jev.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:60; used at src/api/systemone.py:57",
+  "budget_tokens": null,
+  "mean_input_tokens": 665.845908607864,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 941,
+  "spend_usd": 0.02631556200000002,
+  "inference": "$0.028 per 1,000 tests"
+ },
+ {
+  "model": "Jev",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "context",
+  "source": "results/context/jev/idoft_nosentence/jev.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": null,
+  "mean_input_tokens": 1220.4015705388572,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 3693,
+  "spend_usd": 0.18929160599999978,
+  "inference": "$0.051 per 1,000 tests"
+ },
+ {
+  "model": "Jev",
+  "dataset": "IDoFT",
+  "task": "detection",
+  "arm": "context + sentence",
+  "source": "results/context/jev/idoft/jev.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "no",
+  "definitions_source": "binary question",
+  "budget_tokens": null,
+  "mean_input_tokens": 1256.4015705388572,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 3693,
+  "spend_usd": 0.19487542200000005,
+  "inference": "$0.053 per 1,000 tests"
+ },
+ {
+  "model": "Jev",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "context",
+  "source": "results/context/jev/reproflake_nosentence/jev.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:60; used at src/api/systemone.py:57",
+  "budget_tokens": null,
+  "mean_input_tokens": 1185.8799149840595,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 941,
+  "spend_usd": 0.046868346000000054,
+  "inference": "$0.050 per 1,000 tests"
+ },
+ {
+  "model": "Jev",
+  "dataset": "ReproFlake",
+  "task": "four-way",
+  "arm": "context + sentence",
+  "source": "results/context/jev/reproflake/jev.jsonl",
+  "seeds": 1,
+  "train_per_fold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "definitions": "yes",
+  "definitions_source": "src/pipeline.py:60; used at src/api/systemone.py:57",
+  "budget_tokens": null,
+  "mean_input_tokens": 1221.8799149840595,
+  "truncated": {
+   "all": 0.0
+  },
+  "train_gpu_hours": 0.0,
+  "requests": 941,
+  "spend_usd": 0.04829113799999998,
+  "inference": "$0.051 per 1,000 tests"
+ }
+]

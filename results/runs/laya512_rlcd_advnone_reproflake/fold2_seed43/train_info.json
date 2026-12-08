@@ -1,0 +1,84 @@
+{
+ "best_epoch": 1,
+ "best_val_ce": 0.8384586572647095,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.3752536362542222,
+   "val_ce": 0.8384586572647095,
+   "sigma": 0.4,
+   "rl_weight": 1.0,
+   "seconds": 31.317816267000126,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.7377481460571289
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.0706074852134011,
+   "val_ce": 1.864645004272461,
+   "sigma": 0.25,
+   "rl_weight": 1.0,
+   "seconds": 31.44197423500009,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.7800701856613159
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.03195706122865465,
+   "val_ce": 1.5747255086898804,
+   "sigma": 0.09999999999999998,
+   "rl_weight": 1.0,
+   "seconds": 30.761880821999966,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.7908210754394531
+  }
+ ],
+ "class_weights": null,
+ "train_prior": [
+  0.7468581687612208,
+  0.05385996409335727,
+  0.17953321364452424,
+  0.019748653500897665
+ ],
+ "selection": "lowest unweighted validation cross-entropy over epochs",
+ "rl_class_weights": null,
+ "loss_terms": "soft CE + RLCD REINFORCE x1 (adv_norm none)",
+ "max_len": 512,
+ "head_max_len": 192,
+ "epochs": 3,
+ "micro_batch": 4,
+ "grad_accum": 4,
+ "rl_weight": 1.0,
+ "weighted": false,
+ "adv_norm": "none",
+ "config": {
+  "name": "laya512_rlcd_advnone_reproflake",
+  "model": "laya",
+  "task": "fourway",
+  "dataset": "reproflake",
+  "seed": 43,
+  "laya": {
+   "max_len": 512,
+   "head_max_len": 192,
+   "epochs": 3,
+   "micro_batch": 4,
+   "grad_accum": 4,
+   "rl_weight": 1.0,
+   "weighted": false,
+   "adv_norm": "none"
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts"
+  ],
+  "keep_comments": false,
+  "save_weights": false,
+  "extra_test": null,
+  "train_subsample": null
+ },
+ "fold": 2,
+ "wall_seconds": 101.13523181499977,
+ "peak_GiB": 7.810951232910156,
+ "torch": "2.14.1+cu130"
+}

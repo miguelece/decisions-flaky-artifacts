@@ -1,0 +1,10 @@
+# The category transfer FlakeBench <-> ReproFlake: configs/codebert_focal_reproflake.yaml, also scoring flakebench's fold-k test tests in mapped categories
+# (src/pipeline.py::transfer_rows) as predictions_extra_flakebench.jsonl. Training is unchanged.
+name: codebert_focal_reproflake_xfb
+model: codebert
+task: fourway
+dataset: reproflake
+seed: 42
+codebert: {loss: focal, weighted: true, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, bcts]
+extra_test: flakebench

@@ -1,0 +1,9 @@
+# CodeBERT with label smoothing epsilon = 0.1 (project design: "Label smoothing eps = 0.1"), same schedule as
+# configs/codebert_ce_sixway.yaml (unweighted, patience 5, max 40 epochs); smoothing also applies to the early-stopping loss.
+name: codebert_ls_sixway
+model: codebert
+task: sixway
+dataset: flakebench
+seed: 42
+codebert: {loss: ce, weighted: false, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5, label_smoothing: 0.1}
+calibration: [raw, ts, bcts, bcts_em]

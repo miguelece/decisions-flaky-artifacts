@@ -1,0 +1,572 @@
+{
+ "parts": [
+  "budget_seeds",
+  "categories",
+  "category_transfer",
+  "context"
+ ],
+ "resamples": 1000,
+ "draw_seed": 20261103,
+ "refit_max_abs_diff": 0.0,
+ "summary": {
+  "margins": {
+   "verdicts": 48,
+   "changed": 1,
+   "median_width_ratio": 1.1623847247619628
+  },
+  "sensitivities": {
+   "verdicts": 66,
+   "changed": 3,
+   "median_width_ratio": 1.106304675028226
+  },
+  "budget_seeds": {
+   "verdicts": 72,
+   "changed": 0,
+   "median_width_ratio": 1.02752214804481
+  },
+  "context": {
+   "verdicts": 126,
+   "changed": 2,
+   "median_width_ratio": 1.0791240752105766
+  },
+  "category_transfer": {
+   "verdicts": 132,
+   "changed": 5,
+   "median_width_ratio": 1.290608562119393
+  }
+ },
+ "changed": [
+  {
+   "label": "ReproFlake iDoFT-sourced ID/OD/NIO, Kev-4B minus length, BCTS",
+   "key": [
+    "sensitivities",
+    "idoft_three_way",
+    "Kev-4B",
+    "bcts",
+    "minus_length"
+   ],
+   "point": 0.0797622623612616,
+   "old": {
+    "point": 0.0797622623612616,
+    "lo": 0.02462258969004924,
+    "hi": 0.16473638364885307,
+    "dropped": 0
+   },
+   "new": {
+    "point": 0.0797622623612616,
+    "lo": -0.010511820057939263,
+    "hi": 0.16807790033653155,
+    "dropped": 0
+   },
+   "units": 3,
+   "kind": "seeds",
+   "run_term": false,
+   "no_run_term": false,
+   "width_ratio": 1.274604843310286,
+   "per_unit": [
+    {
+     "point": 0.06266106260396281,
+     "lo": 0.004935792619331553,
+     "hi": 0.11967894929751381,
+     "dropped": 0
+    },
+    {
+     "point": 0.07790020212740789,
+     "lo": 0.008326300566728343,
+     "hi": 0.15395897683739024,
+     "dropped": 0
+    },
+    {
+     "point": 0.09872552235241422,
+     "lo": 0.03478012074436851,
+     "hi": 0.3143379471717247,
+     "dropped": 0
+    }
+   ],
+   "k_above": 3,
+   "k_below": 0,
+   "old_verdict": "ahead",
+   "new_verdict": "level",
+   "changed": true
+  },
+  {
+   "label": "ReproFlake iDoFT-sourced ID/OD/NIO, Clef minus floor, BCTS",
+   "key": [
+    "sensitivities",
+    "idoft_three_way",
+    "Clef",
+    "bcts",
+    "minus_floor"
+   ],
+   "point": 0.06046239578506152,
+   "old": {
+    "point": 0.06046239578506152,
+    "lo": 0.0009261303826824817,
+    "hi": 0.17241350774905212,
+    "dropped": 0
+   },
+   "new": {
+    "point": 0.06046239578506152,
+    "lo": -0.023411912409346376,
+    "hi": 0.15481883768721502,
+    "dropped": 0
+   },
+   "units": 1,
+   "kind": "runs",
+   "run_term": false,
+   "no_run_term": true,
+   "width_ratio": 1.0393228518259106,
+   "per_unit": [
+    {
+     "point": 0.06046239578506152,
+     "lo": 0.0009261303826824817,
+     "hi": 0.17241350774905212,
+     "dropped": 0
+    }
+   ],
+   "k_above": 1,
+   "k_below": 0,
+   "old_verdict": "ahead",
+   "new_verdict": "level",
+   "changed": true
+  },
+  {
+   "label": "ReproFlake iDoFT-sourced ID/OD/NIO, Jev minus floor, BCTS",
+   "key": [
+    "sensitivities",
+    "idoft_three_way",
+    "Jev",
+    "bcts",
+    "minus_floor"
+   ],
+   "point": 0.2398093470831268,
+   "old": {
+    "point": 0.2398093470831268,
+    "lo": 0.00663519877559892,
+    "hi": 0.3027935301586361,
+    "dropped": 0
+   },
+   "new": {
+    "point": 0.2398093470831268,
+    "lo": -0.01251838110026599,
+    "hi": 0.28131791578299414,
+    "dropped": 0
+   },
+   "units": 2,
+   "kind": "runs",
+   "run_term": true,
+   "no_run_term": false,
+   "width_ratio": 0.9921594827708095,
+   "per_unit": [
+    {
+     "point": 0.2398093470831268,
+     "lo": 0.00663519877559892,
+     "hi": 0.3027935301586361,
+     "dropped": 0
+    }
+   ],
+   "k_above": 1,
+   "k_below": 0,
+   "old_verdict": "ahead",
+   "new_verdict": "level",
+   "changed": true
+  },
+  {
+   "label": "FlakeBench margin minus ReproFlake margin, CE-only Laya-512, raw",
+   "key": [
+    "margins",
+    "both",
+    "CE-only Laya-512",
+    "raw",
+    "fb_minus_rf_margin"
+   ],
+   "point": 0.12455892729562223,
+   "old": {
+    "point": 0.12455892729562223,
+    "lo": 0.04574834946287746,
+    "hi": 0.20757554372628453,
+    "dropped": 0
+   },
+   "new": {
+    "point": 0.12455892729562223,
+    "lo": -0.028602525677797353,
+    "hi": 0.2860521261274449,
+    "dropped": 0
+   },
+   "kind": "seeds",
+   "units": 3,
+   "run_term": false,
+   "no_run_term": false,
+   "old_verdict": "ahead",
+   "new_verdict": "level",
+   "changed": true,
+   "rule": "seed-mean interval, old and new"
+  },
+  {
+   "label": "Context idoft, Jev sentence arm minus test only, auprc, Platt",
+   "key": [
+    "context",
+    "idoft",
+    "Jev",
+    "platt",
+    "auprc",
+    "combined"
+   ],
+   "point": 0.0172920305968447,
+   "old": {
+    "point": 0.0172920305968447,
+    "lo": 0.0037131797337053188,
+    "hi": 0.03280159163539443,
+    "dropped": 0
+   },
+   "new": {
+    "point": 0.0172920305968447,
+    "lo": -0.013805714209415612,
+    "hi": 0.033824110871096096,
+    "dropped": 0
+   },
+   "units": 2,
+   "kind": "runs",
+   "run_term": true,
+   "no_run_term": false,
+   "width_ratio": 1.6374157943543812,
+   "per_unit": [
+    {
+     "point": 0.0172920305968447,
+     "lo": 0.0037131797337053188,
+     "hi": 0.03280159163539443,
+     "dropped": 0
+    }
+   ],
+   "k_above": 1,
+   "k_below": 0,
+   "old_verdict": "ahead",
+   "new_verdict": "level",
+   "changed": true,
+   "primary": false
+  },
+  {
+   "label": "Context idoft, Jev context minus test only, brier_skill, Platt",
+   "key": [
+    "context",
+    "idoft",
+    "Jev",
+    "platt",
+    "brier_skill",
+    "context"
+   ],
+   "point": 0.05422387191172995,
+   "old": {
+    "point": 0.05422387191172995,
+    "lo": 0.015386197559246157,
+    "hi": 0.11485259440252926,
+    "dropped": 0
+   },
+   "new": {
+    "point": 0.05422387191172995,
+    "lo": -0.00017260933511637996,
+    "hi": 0.12064290465473397,
+    "dropped": 0
+   },
+   "units": 2,
+   "kind": "runs",
+   "run_term": true,
+   "no_run_term": false,
+   "width_ratio": 1.214636478490363,
+   "per_unit": [
+    {
+     "point": 0.05422387191172995,
+     "lo": 0.015386197559246157,
+     "hi": 0.11485259440252926,
+     "dropped": 0
+    }
+   ],
+   "k_above": 1,
+   "k_below": 0,
+   "old_verdict": "ahead",
+   "new_verdict": "level",
+   "changed": true,
+   "primary": true
+  },
+  {
+   "label": "Transfer flakebench to reproflake (main), Kev-4B transfer minus floor, BCTS",
+   "key": [
+    "category_transfer",
+    "main",
+    "flakebench",
+    "reproflake",
+    "Kev-4B",
+    "bcts",
+    "transfer_minus_floor"
+   ],
+   "point": 0.14035932241711285,
+   "old": {
+    "point": 0.14035932241711285,
+    "lo": 0.04117982118273795,
+    "hi": 0.24080962219247537,
+    "dropped": 0
+   },
+   "new": {
+    "point": 0.14035932241711285,
+    "lo": -0.0024668238308697484,
+    "hi": 0.36438221034142515,
+    "dropped": 0
+   },
+   "units": 3,
+   "kind": "seeds",
+   "run_term": false,
+   "no_run_term": false,
+   "width_ratio": 1.8376466455246376,
+   "per_unit": [
+    {
+     "point": 0.10337906155872734,
+     "lo": 0.016825243114696117,
+     "hi": 0.22822817478565113,
+     "dropped": 0
+    },
+    {
+     "point": 0.13793299691060218,
+     "lo": 0.04047922661743627,
+     "hi": 0.2738069555942912,
+     "dropped": 0
+    },
+    {
+     "point": 0.1797659087820091,
+     "lo": 0.03354680018439512,
+     "hi": 0.2833850078119441,
+     "dropped": 0
+    }
+   ],
+   "k_above": 3,
+   "k_below": 0,
+   "old_verdict": "ahead",
+   "new_verdict": "level",
+   "changed": true,
+   "primary": false
+  },
+  {
+   "label": "Transfer flakebench to reproflake (main), RLCD Laya-512 in dataset minus floor, BCTS",
+   "key": [
+    "category_transfer",
+    "main",
+    "flakebench",
+    "reproflake",
+    "RLCD Laya-512",
+    "bcts",
+    "in_dataset_minus_floor"
+   ],
+   "point": 0.10720297366288312,
+   "old": {
+    "point": 0.10720297366288312,
+    "lo": 0.025901443595602078,
+    "hi": 0.21836203670267032,
+    "dropped": 0
+   },
+   "new": {
+    "point": 0.10720297366288312,
+    "lo": -0.008099709306564241,
+    "hi": 0.2063177871529156,
+    "dropped": 0
+   },
+   "units": 3,
+   "kind": "seeds",
+   "run_term": false,
+   "no_run_term": false,
+   "width_ratio": 1.114085190105367,
+   "per_unit": [
+    {
+     "point": 0.09224154734175921,
+     "lo": 0.006866739839896806,
+     "hi": 0.1794938745237029,
+     "dropped": 0
+    },
+    {
+     "point": 0.11871295924152059,
+     "lo": 0.009892934011848521,
+     "hi": 0.25915571161125234,
+     "dropped": 0
+    },
+    {
+     "point": 0.1106544144053695,
+     "lo": 0.028193966885227933,
+     "hi": 0.2641850139692288,
+     "dropped": 0
+    }
+   ],
+   "k_above": 3,
+   "k_below": 0,
+   "old_verdict": "ahead",
+   "new_verdict": "level",
+   "changed": true,
+   "primary": false
+  },
+  {
+   "label": "Transfer reproflake to flakebench (main), Kev-4B transfer minus in dataset, BCTS",
+   "key": [
+    "category_transfer",
+    "main",
+    "reproflake",
+    "flakebench",
+    "Kev-4B",
+    "bcts",
+    "transfer_minus_in_dataset"
+   ],
+   "point": -0.09752080372240735,
+   "old": {
+    "point": -0.09752080372240735,
+    "lo": -0.1718019691292527,
+    "hi": -0.03334163931610528,
+    "dropped": 0
+   },
+   "new": {
+    "point": -0.09752080372240735,
+    "lo": -0.3564477504946942,
+    "hi": 0.06439768200922875,
+    "dropped": 0
+   },
+   "units": 3,
+   "kind": "seeds",
+   "run_term": false,
+   "no_run_term": false,
+   "width_ratio": 3.0394657666340605,
+   "per_unit": [
+    {
+     "point": -0.11860999125837235,
+     "lo": -0.17795853704742262,
+     "hi": -0.03767203332761546,
+     "dropped": 0
+    },
+    {
+     "point": -0.08995771379055295,
+     "lo": -0.17886602035426463,
+     "hi": -0.020586676748899618,
+     "dropped": 0
+    },
+    {
+     "point": -0.08399470611829696,
+     "lo": -0.2030174122189338,
+     "hi": -0.01356121778038783,
+     "dropped": 0
+    }
+   ],
+   "k_above": 0,
+   "k_below": 3,
+   "old_verdict": "behind",
+   "new_verdict": "level",
+   "changed": true,
+   "primary": false
+  },
+  {
+   "label": "Transfer flakebench to reproflake (without concurrency), RLCD Laya-512 in dataset minus floor, BCTS",
+   "key": [
+    "category_transfer",
+    "without_concurrency",
+    "flakebench",
+    "reproflake",
+    "RLCD Laya-512",
+    "bcts",
+    "in_dataset_minus_floor"
+   ],
+   "point": 0.10720297366288312,
+   "old": {
+    "point": 0.10720297366288312,
+    "lo": 0.025901443595602078,
+    "hi": 0.21836203670267032,
+    "dropped": 0
+   },
+   "new": {
+    "point": 0.10720297366288312,
+    "lo": -0.008099709306564241,
+    "hi": 0.2063177871529156,
+    "dropped": 0
+   },
+   "units": 3,
+   "kind": "seeds",
+   "run_term": false,
+   "no_run_term": false,
+   "width_ratio": 1.114085190105367,
+   "per_unit": [
+    {
+     "point": 0.09224154734175921,
+     "lo": 0.006866739839896806,
+     "hi": 0.1794938745237029,
+     "dropped": 0
+    },
+    {
+     "point": 0.11871295924152059,
+     "lo": 0.009892934011848521,
+     "hi": 0.25915571161125234,
+     "dropped": 0
+    },
+    {
+     "point": 0.1106544144053695,
+     "lo": 0.028193966885227933,
+     "hi": 0.2641850139692288,
+     "dropped": 0
+    }
+   ],
+   "k_above": 3,
+   "k_below": 0,
+   "old_verdict": "ahead",
+   "new_verdict": "level",
+   "changed": true,
+   "primary": false
+  },
+  {
+   "label": "Transfer reproflake to flakebench (without concurrency), Kev-4B transfer minus in dataset, BCTS",
+   "key": [
+    "category_transfer",
+    "without_concurrency",
+    "reproflake",
+    "flakebench",
+    "Kev-4B",
+    "bcts",
+    "transfer_minus_in_dataset"
+   ],
+   "point": -0.16766401822065646,
+   "old": {
+    "point": -0.16766401822065646,
+    "lo": -0.24479427644371607,
+    "hi": -0.044462394005173246,
+    "dropped": 0
+   },
+   "new": {
+    "point": -0.16766401822065646,
+    "lo": -0.3665242451698722,
+    "hi": 0.058912130792578225,
+    "dropped": 0
+   },
+   "units": 3,
+   "kind": "seeds",
+   "run_term": false,
+   "no_run_term": false,
+   "width_ratio": 2.123657856072732,
+   "per_unit": [
+    {
+     "point": -0.16912198751341168,
+     "lo": -0.25170934953321655,
+     "hi": -0.03267421882832369,
+     "dropped": 0
+    },
+    {
+     "point": -0.16424268903986428,
+     "lo": -0.23636251289798763,
+     "hi": -0.058306818218474867,
+     "dropped": 0
+    },
+    {
+     "point": -0.16962737810869344,
+     "lo": -0.261663350699081,
+     "hi": -0.024045261088670604,
+     "dropped": 0
+    }
+   ],
+   "k_above": 0,
+   "k_below": 3,
+   "old_verdict": "behind",
+   "new_verdict": "level",
+   "changed": true,
+   "primary": false
+  }
+ ]
+}

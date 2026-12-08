@@ -1,0 +1,7269 @@
+{
+ "n_sets": 48,
+ "n_fold_seeds": 475,
+ "by_family": {
+  "CodeBERT": 186,
+  "Laya": 181,
+  "Kev": 108
+ },
+ "code": [
+  {
+   "where": "src/models/codebert.py::train",
+   "needs": [
+    "AutoModelForSequenceClassification.from_pretrained",
+    "torch.optim.AdamW"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "where": "src/pipeline.py::run_laya",
+   "needs": [
+    "L.laya_model_dir",
+    "L.load_model",
+    "L.make_optimizer"
+   ],
+   "missing": [],
+   "ok": true
+  },
+  {
+   "where": "src/models/laya_rlcd.py::make_optimizer",
+   "needs": [
+    "torch.optim.AdamW"
+   ],
+   "missing": [],
+   "ok": true
+  }
+ ],
+ "history": {
+  "laya_pins": {
+   "f2bc2d6": "7b928d828b7b0e022f929d9bd2e44165aa270148",
+   "dfb37fd": "7b928d828b7b0e022f929d9bd2e44165aa270148",
+   "0a14b7e": "7b928d828b7b0e022f929d9bd2e44165aa270148",
+   "7b8542b": "7b928d828b7b0e022f929d9bd2e44165aa270148"
+  },
+  "laya_pin_constant": true,
+  "resume_commits": [],
+  "never_resumed": true
+ },
+ "cache": {
+  "laya": {
+   "snapshots": [
+    "7b928d828b7b0e022f929d9bd2e44165aa270148"
+   ],
+   "refs": {}
+  },
+  "codebert": {
+   "snapshots": [
+    "3b0952feddeffad0063f274080e3c23d75e7eb39",
+    "99d7ef814601faaf7bdc2f774ffa7dade4f4d828"
+   ],
+   "refs": {
+    "main": "3b0952feddeffad0063f274080e3c23d75e7eb39",
+    "refs/pr/9": "99d7ef814601faaf7bdc2f774ffa7dade4f4d828"
+   }
+  },
+  "kev": {
+   "snapshots": [
+    "c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46"
+   ],
+   "refs": {}
+  },
+  "kev_base": {
+   "snapshots": [
+    "1001bb4d826a52d1f399e183466143f4da7b741b"
+   ],
+   "refs": {
+    "main": "1001bb4d826a52d1f399e183466143f4da7b741b"
+   }
+  }
+ },
+ "rows": [
+  {
+   "run": "codebert_ce",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_balanced",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_idoft",
+   "family": "CodeBERT",
+   "fold_seeds": 4,
+   "own": {
+    "ok": 4,
+    "of": 4
+   },
+   "start loss": {
+    "ok": 4,
+    "of": 4
+   },
+   "start": {
+    "ok": 0,
+    "of": 4
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_idoft_comments",
+   "family": "CodeBERT",
+   "fold_seeds": 4,
+   "own": {
+    "ok": 4,
+    "of": 4
+   },
+   "start loss": {
+    "ok": 4,
+    "of": 4
+   },
+   "start": {
+    "ok": 0,
+    "of": 4
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_idoft_comments_p20",
+   "family": "CodeBERT",
+   "fold_seeds": 1,
+   "own": {
+    "ok": 1,
+    "of": 1
+   },
+   "start loss": {
+    "ok": 1,
+    "of": 1
+   },
+   "start": {
+    "ok": 0,
+    "of": 1
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_idoft_p20",
+   "family": "CodeBERT",
+   "fold_seeds": 1,
+   "own": {
+    "ok": 1,
+    "of": 1
+   },
+   "start loss": {
+    "ok": 1,
+    "of": 1
+   },
+   "start": {
+    "ok": 0,
+    "of": 1
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_idoft_xfb",
+   "family": "CodeBERT",
+   "fold_seeds": 4,
+   "own": {
+    "ok": 4,
+    "of": 4
+   },
+   "start loss": {
+    "ok": 4,
+    "of": 4
+   },
+   "start": {
+    "ok": 0,
+    "of": 4
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_reproflake",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_reproflake_xfb",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_saved",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_sixway",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ce_sixway_xrf",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_focal_flakebench",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_focal_flakebench_sixway",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_focal_idoft_xfb",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_focal_reproflake",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_focal_reproflake_xfb",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ls",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ls_p20",
+   "family": "CodeBERT",
+   "fold_seeds": 1,
+   "own": {
+    "ok": 1,
+    "of": 1
+   },
+   "start loss": {
+    "ok": 1,
+    "of": 1
+   },
+   "start": {
+    "ok": 0,
+    "of": 1
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ls_sixway",
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 0,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "codebert_ls_sixway_p20",
+   "family": "CodeBERT",
+   "fold_seeds": 3,
+   "own": {
+    "ok": 3,
+    "of": 3
+   },
+   "start loss": {
+    "ok": 3,
+    "of": 3
+   },
+   "start": {
+    "ok": 0,
+    "of": 3
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "kev4b",
+   "family": "Kev",
+   "fold_seeds": 12,
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": true
+  },
+  {
+   "run": "kev4b_balanced",
+   "family": "Kev",
+   "fold_seeds": 12,
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": true
+  },
+  {
+   "run": "kev4b_idoft_context",
+   "family": "Kev",
+   "fold_seeds": 12,
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": true
+  },
+  {
+   "run": "kev4b_idoft_xfb",
+   "family": "Kev",
+   "fold_seeds": 12,
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": true
+  },
+  {
+   "run": "kev4b_reproflake",
+   "family": "Kev",
+   "fold_seeds": 12,
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": true
+  },
+  {
+   "run": "kev4b_reproflake_context",
+   "family": "Kev",
+   "fold_seeds": 12,
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": true
+  },
+  {
+   "run": "kev4b_reproflake_on_flakebench",
+   "family": "Kev",
+   "fold_seeds": 12,
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": true
+  },
+  {
+   "run": "kev4b_sixway",
+   "family": "Kev",
+   "fold_seeds": 12,
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": true
+  },
+  {
+   "run": "kev4b_sixway_on_reproflake",
+   "family": "Kev",
+   "fold_seeds": 12,
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": true
+  },
+  {
+   "run": "laya1024_rlcd_advnone",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_ce",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_ce_idoft",
+   "family": "Laya",
+   "fold_seeds": 4,
+   "own": {
+    "ok": 4,
+    "of": 4
+   },
+   "start loss": {
+    "ok": 4,
+    "of": 4
+   },
+   "start": {
+    "ok": 4,
+    "of": 4
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_ce_idoft_xfb",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_ce_reproflake",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_ce_reproflake_xfb",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_ce_sixway",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_ce_sixway_xrf",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_ce_weighted",
+   "family": "Laya",
+   "fold_seeds": 1,
+   "own": {
+    "ok": 1,
+    "of": 1
+   },
+   "start loss": {
+    "ok": 1,
+    "of": 1
+   },
+   "start": {
+    "ok": 1,
+    "of": 1
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_rlcd_advnone",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_rlcd_advnone_idoft",
+   "family": "Laya",
+   "fold_seeds": 4,
+   "own": {
+    "ok": 4,
+    "of": 4
+   },
+   "start loss": {
+    "ok": 4,
+    "of": 4
+   },
+   "start": {
+    "ok": 4,
+    "of": 4
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_rlcd_advnone_idoft_comments",
+   "family": "Laya",
+   "fold_seeds": 4,
+   "own": {
+    "ok": 4,
+    "of": 4
+   },
+   "start loss": {
+    "ok": 4,
+    "of": 4
+   },
+   "start": {
+    "ok": 4,
+    "of": 4
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_rlcd_advnone_idoft_xfb",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_rlcd_advnone_reproflake",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_rlcd_advnone_reproflake_xfb",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_rlcd_advnone_sixway",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya512_rlcd_advnone_sixway_xrf",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  },
+  {
+   "run": "laya8192_rlcd_advnone",
+   "family": "Laya",
+   "fold_seeds": 12,
+   "own": {
+    "ok": 12,
+    "of": 12
+   },
+   "start loss": {
+    "ok": 12,
+    "of": 12
+   },
+   "start": {
+    "ok": 12,
+    "of": 12
+   },
+   "separate_processes": false
+  }
+ ],
+ "unverified": [
+  {
+   "run": "codebert_ce",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_balanced",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_balanced",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_idoft",
+   "fold_seed": "all 4",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_idoft",
+   "fold_seed": "all 4",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_idoft_comments",
+   "fold_seed": "all 4",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_idoft_comments",
+   "fold_seed": "all 4",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_idoft_comments_p20",
+   "fold_seed": "all 1",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_idoft_comments_p20",
+   "fold_seed": "all 1",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_idoft_p20",
+   "fold_seed": "all 1",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_idoft_p20",
+   "fold_seed": "all 1",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_idoft_xfb",
+   "fold_seed": "all 4",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_idoft_xfb",
+   "fold_seed": "all 4",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_reproflake",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_reproflake",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_reproflake_xfb",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_reproflake_xfb",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_saved",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_saved",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_sixway",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_sixway",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ce_sixway_xrf",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ce_sixway_xrf",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_focal_flakebench",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_focal_flakebench",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_focal_flakebench_sixway",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_focal_flakebench_sixway",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_focal_idoft_xfb",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_focal_idoft_xfb",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_focal_reproflake",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_focal_reproflake",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_focal_reproflake_xfb",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_focal_reproflake_xfb",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ls",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ls",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ls_p20",
+   "fold_seed": "all 1",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ls_p20",
+   "fold_seed": "all 1",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ls_sixway",
+   "fold_seed": "all 12",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ls_sixway",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "codebert_ls_sixway_p20",
+   "fold_seed": "all 3",
+   "check": "start",
+   "detail": "revision neither recorded nor pinned in code; offline loading reads only the cache, which holds main 3b0952f, refs/pr/9 99d7ef8"
+  },
+  {
+   "run": "codebert_ls_sixway_p20",
+   "fold_seed": "all 3",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya1024_rlcd_advnone",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_ce",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_ce_idoft",
+   "fold_seed": "all 4",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_ce_idoft_xfb",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_ce_reproflake",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_ce_reproflake_xfb",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_ce_sixway",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_ce_sixway_xrf",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_ce_weighted",
+   "fold_seed": "all 1",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_rlcd_advnone",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_rlcd_advnone_idoft",
+   "fold_seed": "all 4",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_rlcd_advnone_idoft_comments",
+   "fold_seed": "all 4",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_rlcd_advnone_idoft_xfb",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_rlcd_advnone_reproflake",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_rlcd_advnone_reproflake_xfb",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_rlcd_advnone_sixway",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya512_rlcd_advnone_sixway_xrf",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  },
+  {
+   "run": "laya8192_rlcd_advnone",
+   "fold_seed": "all 12",
+   "check": "process",
+   "detail": "folds trained one after another in one run_model.py process"
+  }
+ ],
+ "fresh_code": true,
+ "laya_start_verified": true,
+ "kev_pins": {
+  "init_from": "jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46",
+  "base_revision": "1001bb4d826a52d1f399e183466143f4da7b741b"
+ },
+ "runs": {
+  "codebert_ce": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1619 vs set's median last 0.0284"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1618 vs set's median last 0.0284"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1678 vs set's median last 0.0284"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1698 vs set's median last 0.0284"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1695 vs set's median last 0.0284"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.173 vs set's median last 0.0284"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1716 vs set's median last 0.0284"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1736 vs set's median last 0.0284"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1768 vs set's median last 0.0284"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1682 vs set's median last 0.0284"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1715 vs set's median last 0.0284"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.175 vs set's median last 0.0284"
+     }
+    ]
+   }
+  },
+  "codebert_ce_balanced": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6567 vs set's median last 0.1469"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6772 vs set's median last 0.1469"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6827 vs set's median last 0.1469"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6764 vs set's median last 0.1469"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6765 vs set's median last 0.1469"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6628 vs set's median last 0.1469"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6824 vs set's median last 0.1469"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6918 vs set's median last 0.1469"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6968 vs set's median last 0.1469"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6848 vs set's median last 0.1469"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6823 vs set's median last 0.1469"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6889 vs set's median last 0.1469"
+     }
+    ]
+   }
+  },
+  "codebert_ce_idoft": {
+   "family": "CodeBERT",
+   "fold_seeds": 4,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4053 vs set's median last 0.1513"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4091 vs set's median last 0.1513"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4085 vs set's median last 0.1513"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4063 vs set's median last 0.1513"
+     }
+    ]
+   }
+  },
+  "codebert_ce_idoft_comments": {
+   "family": "CodeBERT",
+   "fold_seeds": 4,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4018 vs set's median last 0.1660"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.403 vs set's median last 0.1660"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.406 vs set's median last 0.1660"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4003 vs set's median last 0.1660"
+     }
+    ]
+   }
+  },
+  "codebert_ce_idoft_comments_p20": {
+   "family": "CodeBERT",
+   "fold_seeds": 1,
+   "checks": {
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4012 vs set's median last 0.0628"
+     }
+    ]
+   }
+  },
+  "codebert_ce_idoft_p20": {
+   "family": "CodeBERT",
+   "fold_seeds": 1,
+   "checks": {
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4069 vs set's median last 0.0641"
+     }
+    ]
+   }
+  },
+  "codebert_ce_idoft_xfb": {
+   "family": "CodeBERT",
+   "fold_seeds": 4,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4026 vs set's median last 0.1482"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4088 vs set's median last 0.1482"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4093 vs set's median last 0.1482"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4083 vs set's median last 0.1482"
+     }
+    ]
+   }
+  },
+  "codebert_ce_reproflake": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6962 vs set's median last 0.0532"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7014 vs set's median last 0.0532"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7143 vs set's median last 0.0532"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7099 vs set's median last 0.0532"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6704 vs set's median last 0.0532"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.646 vs set's median last 0.0532"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8381 vs set's median last 0.0532"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8223 vs set's median last 0.0532"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7738 vs set's median last 0.0532"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.785 vs set's median last 0.0532"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7594 vs set's median last 0.0532"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7489 vs set's median last 0.0532"
+     }
+    ]
+   }
+  },
+  "codebert_ce_reproflake_xfb": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6962 vs set's median last 0.0591"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.704 vs set's median last 0.0591"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7152 vs set's median last 0.0591"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7113 vs set's median last 0.0591"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6707 vs set's median last 0.0591"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6452 vs set's median last 0.0591"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8236 vs set's median last 0.0591"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8179 vs set's median last 0.0591"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7638 vs set's median last 0.0591"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7687 vs set's median last 0.0591"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7548 vs set's median last 0.0591"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7613 vs set's median last 0.0591"
+     }
+    ]
+   }
+  },
+  "codebert_ce_saved": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.163 vs set's median last 0.0356"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1619 vs set's median last 0.0356"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1679 vs set's median last 0.0356"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1681 vs set's median last 0.0356"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1679 vs set's median last 0.0356"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.172 vs set's median last 0.0356"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1703 vs set's median last 0.0356"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1735 vs set's median last 0.0356"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1769 vs set's median last 0.0356"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1699 vs set's median last 0.0356"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1718 vs set's median last 0.0356"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1756 vs set's median last 0.0356"
+     }
+    ]
+   }
+  },
+  "codebert_ce_sixway": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2363 vs set's median last 0.0585"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2338 vs set's median last 0.0585"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2419 vs set's median last 0.0585"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2409 vs set's median last 0.0585"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2436 vs set's median last 0.0585"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2472 vs set's median last 0.0585"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2433 vs set's median last 0.0585"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2453 vs set's median last 0.0585"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2521 vs set's median last 0.0585"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2367 vs set's median last 0.0585"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2403 vs set's median last 0.0585"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.245 vs set's median last 0.0585"
+     }
+    ]
+   }
+  },
+  "codebert_ce_sixway_xrf": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2372 vs set's median last 0.0547"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2338 vs set's median last 0.0547"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2417 vs set's median last 0.0547"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2425 vs set's median last 0.0547"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2436 vs set's median last 0.0547"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2477 vs set's median last 0.0547"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2435 vs set's median last 0.0547"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2446 vs set's median last 0.0547"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2538 vs set's median last 0.0547"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2375 vs set's median last 0.0547"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2401 vs set's median last 0.0547"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2458 vs set's median last 0.0547"
+     }
+    ]
+   }
+  },
+  "codebert_focal_flakebench": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.601 vs set's median last 0.0765"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.579 vs set's median last 0.0765"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5852 vs set's median last 0.0765"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5887 vs set's median last 0.0765"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5388 vs set's median last 0.0765"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5927 vs set's median last 0.0765"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5986 vs set's median last 0.0765"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5819 vs set's median last 0.0765"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6054 vs set's median last 0.0765"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5988 vs set's median last 0.0765"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6267 vs set's median last 0.0765"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.6179 vs set's median last 0.0765"
+     }
+    ]
+   }
+  },
+  "codebert_focal_flakebench_sixway": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.7471 vs set's median last 0.0163"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.7421 vs set's median last 0.0163"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.7325 vs set's median last 0.0163"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.7377 vs set's median last 0.0163"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.7764 vs set's median last 0.0163"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.7149 vs set's median last 0.0163"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.8122 vs set's median last 0.0163"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.8178 vs set's median last 0.0163"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.7749 vs set's median last 0.0163"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.935 vs set's median last 0.0163"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.8614 vs set's median last 0.0163"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.841 vs set's median last 0.0163"
+     }
+    ]
+   }
+  },
+  "codebert_focal_idoft_xfb": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2092 vs set's median last 0.0900"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2163 vs set's median last 0.0900"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2135 vs set's median last 0.0900"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2174 vs set's median last 0.0900"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2204 vs set's median last 0.0900"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.215 vs set's median last 0.0900"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2166 vs set's median last 0.0900"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2268 vs set's median last 0.0900"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2252 vs set's median last 0.0900"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2356 vs set's median last 0.0900"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2304 vs set's median last 0.0900"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.242 vs set's median last 0.0900"
+     }
+    ]
+   }
+  },
+  "codebert_focal_reproflake": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.1209 vs set's median last 0.0003"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.1461 vs set's median last 0.0003"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.0127 vs set's median last 0.0003"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.0101 vs set's median last 0.0003"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.982 vs set's median last 0.0003"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.9084 vs set's median last 0.0003"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7882 vs set's median last 0.0003"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8521 vs set's median last 0.0003"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7961 vs set's median last 0.0003"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8417 vs set's median last 0.0003"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8914 vs set's median last 0.0003"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8159 vs set's median last 0.0003"
+     }
+    ]
+   }
+  },
+  "codebert_focal_reproflake_xfb": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.1137 vs set's median last 0.0003"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.1514 vs set's median last 0.0003"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.0139 vs set's median last 0.0003"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.0074 vs set's median last 0.0003"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.9894 vs set's median last 0.0003"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.9087 vs set's median last 0.0003"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7852 vs set's median last 0.0003"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8529 vs set's median last 0.0003"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.7962 vs set's median last 0.0003"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8346 vs set's median last 0.0003"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8917 vs set's median last 0.0003"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.8157 vs set's median last 0.0003"
+     }
+    ]
+   }
+  },
+  "codebert_ls": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2829 vs set's median last 0.2177"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2834 vs set's median last 0.2177"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.287 vs set's median last 0.2177"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2862 vs set's median last 0.2177"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2865 vs set's median last 0.2177"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2895 vs set's median last 0.2177"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2876 vs set's median last 0.2177"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2901 vs set's median last 0.2177"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2913 vs set's median last 0.2177"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2855 vs set's median last 0.2177"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.288 vs set's median last 0.2177"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2907 vs set's median last 0.2177"
+     }
+    ]
+   }
+  },
+  "codebert_ls_p20": {
+   "family": "CodeBERT",
+   "fold_seeds": 1,
+   "checks": {
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2865 vs set's median last 0.2136"
+     }
+    ]
+   }
+  },
+  "codebert_ls_sixway": {
+   "family": "CodeBERT",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5533 vs set's median last 0.4507"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5553 vs set's median last 0.4507"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5584 vs set's median last 0.4507"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5583 vs set's median last 0.4507"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5597 vs set's median last 0.4507"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5635 vs set's median last 0.4507"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5609 vs set's median last 0.4507"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.563 vs set's median last 0.4507"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5668 vs set's median last 0.4507"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5572 vs set's median last 0.4507"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5591 vs set's median last 0.4507"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5645 vs set's median last 0.4507"
+     }
+    ]
+   }
+  },
+  "codebert_ls_sixway_p20": {
+   "family": "CodeBERT",
+   "fold_seeds": 3,
+   "checks": {
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5578 vs set's median last 0.4354"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5597 vs set's median last 0.4354"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.5631 vs set's median last 0.4354"
+     }
+    ]
+   }
+  },
+  "kev4b": {
+   "family": "Kev",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold1_seed42; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold1_seed43; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold1_seed44; --data fold1_train.jsonl"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold2_seed42; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold2_seed43; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold2_seed44; --data fold2_train.jsonl"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold3_seed42; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold3_seed43; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold3_seed44; --data fold3_train.jsonl"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold4_seed42; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold4_seed43; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b/fold4_seed44; --data fold4_train.jsonl"
+     }
+    ]
+   }
+  },
+  "kev4b_balanced": {
+   "family": "Kev",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold1_seed42; --data fold1_seed42_train.jsonl"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold1_seed43; --data fold1_seed43_train.jsonl"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold1_seed44; --data fold1_seed44_train.jsonl"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold2_seed42; --data fold2_seed42_train.jsonl"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold2_seed43; --data fold2_seed43_train.jsonl"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold2_seed44; --data fold2_seed44_train.jsonl"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold3_seed42; --data fold3_seed42_train.jsonl"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold3_seed43; --data fold3_seed43_train.jsonl"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold3_seed44; --data fold3_seed44_train.jsonl"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold4_seed42; --data fold4_seed42_train.jsonl"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold4_seed43; --data fold4_seed43_train.jsonl"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_balanced/fold4_seed44; --data fold4_seed44_train.jsonl"
+     }
+    ]
+   }
+  },
+  "kev4b_idoft_context": {
+   "family": "Kev",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold1_seed42; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold1_seed43; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold1_seed44; --data fold1_train.jsonl"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold2_seed42; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold2_seed43; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold2_seed44; --data fold2_train.jsonl"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold3_seed42; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold3_seed43; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold3_seed44; --data fold3_train.jsonl"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold4_seed42; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold4_seed43; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_context/fold4_seed44; --data fold4_train.jsonl"
+     }
+    ]
+   }
+  },
+  "kev4b_idoft_xfb": {
+   "family": "Kev",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold1_seed42; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold1_seed43; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold1_seed44; --data fold1_train.jsonl"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold2_seed42; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold2_seed43; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold2_seed44; --data fold2_train.jsonl"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold3_seed42; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold3_seed43; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold3_seed44; --data fold3_train.jsonl"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold4_seed42; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold4_seed43; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_idoft_xfb/fold4_seed44; --data fold4_train.jsonl"
+     }
+    ]
+   }
+  },
+  "kev4b_reproflake": {
+   "family": "Kev",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold1_seed42; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold1_seed43; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold1_seed44; --data fold1_train.jsonl"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold2_seed42; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold2_seed43; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold2_seed44; --data fold2_train.jsonl"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold3_seed42; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold3_seed43; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold3_seed44; --data fold3_train.jsonl"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold4_seed42; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold4_seed43; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold4_seed44; --data fold4_train.jsonl"
+     }
+    ]
+   }
+  },
+  "kev4b_reproflake_context": {
+   "family": "Kev",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold1_seed42; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold1_seed43; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold1_seed44; --data fold1_train.jsonl"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold2_seed42; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold2_seed43; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold2_seed44; --data fold2_train.jsonl"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold3_seed42; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold3_seed43; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold3_seed44; --data fold3_train.jsonl"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold4_seed42; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold4_seed43; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake_context/fold4_seed44; --data fold4_train.jsonl"
+     }
+    ]
+   }
+  },
+  "kev4b_reproflake_on_flakebench": {
+   "family": "Kev",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold1_seed42; --data fold1_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold1_seed43; --data fold1_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold1_seed44; --data fold1_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold2_seed42; --data fold2_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold2_seed43; --data fold2_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold2_seed44; --data fold2_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold3_seed42; --data fold3_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold3_seed43; --data fold3_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold3_seed44; --data fold3_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold4_seed42; --data fold4_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold4_seed43; --data fold4_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_reproflake/fold4_seed44; --data fold4_train.jsonl; transfer arm of kev4b_reproflake"
+     }
+    ]
+   }
+  },
+  "kev4b_sixway": {
+   "family": "Kev",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold1_seed42; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold1_seed43; --data fold1_train.jsonl"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold1_seed44; --data fold1_train.jsonl"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold2_seed42; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold2_seed43; --data fold2_train.jsonl"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold2_seed44; --data fold2_train.jsonl"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold3_seed42; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold3_seed43; --data fold3_train.jsonl"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold3_seed44; --data fold3_train.jsonl"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold4_seed42; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold4_seed43; --data fold4_train.jsonl"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold4_seed44; --data fold4_train.jsonl"
+     }
+    ]
+   }
+  },
+  "kev4b_sixway_on_reproflake": {
+   "family": "Kev",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold1_seed42; --data fold1_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold1_seed43; --data fold1_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold1_seed44; --data fold1_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold2_seed42; --data fold2_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold2_seed43; --data fold2_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold2_seed44; --data fold2_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold3_seed42; --data fold3_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold3_seed43; --data fold3_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold3_seed44; --data fold3_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold4_seed42; --data fold4_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold4_seed43; --data fold4_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "start",
+      "ok": true,
+      "detail": "--init_from jaredpalmer/kev-4b@c1b3758b14b30d9e0e7f2e90aa12a1823ff2df46, --base_revision 1001bb4d826a52d1f399e183466143f4da7b741b"
+     },
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "--out .../kev4b_sixway/fold4_seed44; --data fold4_train.jsonl; transfer arm of kev4b_sixway"
+     }
+    ]
+   }
+  },
+  "laya1024_rlcd_advnone": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1651 vs set's median last 0.1061"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.177 vs set's median last 0.1061"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.183 vs set's median last 0.1061"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1798 vs set's median last 0.1061"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1819 vs set's median last 0.1061"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2132 vs set's median last 0.1061"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1804 vs set's median last 0.1061"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1956 vs set's median last 0.1061"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.197 vs set's median last 0.1061"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1722 vs set's median last 0.1061"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1928 vs set's median last 0.1061"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.177 vs set's median last 0.1061"
+     }
+    ]
+   }
+  },
+  "laya512_ce": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1563 vs set's median last 0.0905"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1671 vs set's median last 0.0905"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1628 vs set's median last 0.0905"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1618 vs set's median last 0.0905"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.187 vs set's median last 0.0905"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2067 vs set's median last 0.0905"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1996 vs set's median last 0.0905"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1788 vs set's median last 0.0905"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1724 vs set's median last 0.0905"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1605 vs set's median last 0.0905"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1705 vs set's median last 0.0905"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1623 vs set's median last 0.0905"
+     }
+    ]
+   }
+  },
+  "laya512_ce_idoft": {
+   "family": "Laya",
+   "fold_seeds": 4,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.414 vs set's median last 0.2133"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4103 vs set's median last 0.2133"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3629 vs set's median last 0.2133"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.403 vs set's median last 0.2133"
+     }
+    ]
+   }
+  },
+  "laya512_ce_idoft_xfb": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3864 vs set's median last 0.1798"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3951 vs set's median last 0.1798"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3849 vs set's median last 0.1798"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3797 vs set's median last 0.1798"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3603 vs set's median last 0.1798"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4083 vs set's median last 0.1798"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3381 vs set's median last 0.1798"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3487 vs set's median last 0.1798"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3755 vs set's median last 0.1798"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3913 vs set's median last 0.1798"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3901 vs set's median last 0.1798"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4188 vs set's median last 0.1798"
+     }
+    ]
+   }
+  },
+  "laya512_ce_reproflake": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3133 vs set's median last 0.0151"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3298 vs set's median last 0.0151"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4142 vs set's median last 0.0151"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4282 vs set's median last 0.0151"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3638 vs set's median last 0.0151"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4724 vs set's median last 0.0151"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3902 vs set's median last 0.0151"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3792 vs set's median last 0.0151"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3572 vs set's median last 0.0151"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3047 vs set's median last 0.0151"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3567 vs set's median last 0.0151"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3636 vs set's median last 0.0151"
+     }
+    ]
+   }
+  },
+  "laya512_ce_reproflake_xfb": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3247 vs set's median last 0.0134"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.342 vs set's median last 0.0134"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3817 vs set's median last 0.0134"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4242 vs set's median last 0.0134"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3644 vs set's median last 0.0134"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4492 vs set's median last 0.0134"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3899 vs set's median last 0.0134"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3957 vs set's median last 0.0134"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3514 vs set's median last 0.0134"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2915 vs set's median last 0.0134"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.334 vs set's median last 0.0134"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3492 vs set's median last 0.0134"
+     }
+    ]
+   }
+  },
+  "laya512_ce_sixway": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2074 vs set's median last 0.0925"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2185 vs set's median last 0.0925"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2171 vs set's median last 0.0925"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1964 vs set's median last 0.0925"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2014 vs set's median last 0.0925"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2211 vs set's median last 0.0925"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2195 vs set's median last 0.0925"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2168 vs set's median last 0.0925"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2051 vs set's median last 0.0925"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2055 vs set's median last 0.0925"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.225 vs set's median last 0.0925"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2096 vs set's median last 0.0925"
+     }
+    ]
+   }
+  },
+  "laya512_ce_sixway_xrf": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2046 vs set's median last 0.0897"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2133 vs set's median last 0.0897"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2114 vs set's median last 0.0897"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1947 vs set's median last 0.0897"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2049 vs set's median last 0.0897"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.217 vs set's median last 0.0897"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2117 vs set's median last 0.0897"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2132 vs set's median last 0.0897"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1989 vs set's median last 0.0897"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2043 vs set's median last 0.0897"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2247 vs set's median last 0.0897"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2075 vs set's median last 0.0897"
+     }
+    ]
+   }
+  },
+  "laya512_ce_weighted": {
+   "family": "Laya",
+   "fold_seeds": 1,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 1.6828 vs set's median last 0.8807"
+     }
+    ]
+   }
+  },
+  "laya512_rlcd_advnone": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1676 vs set's median last 0.1041"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1929 vs set's median last 0.1041"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1786 vs set's median last 0.1041"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1701 vs set's median last 0.1041"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1812 vs set's median last 0.1041"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2177 vs set's median last 0.1041"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1755 vs set's median last 0.1041"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.203 vs set's median last 0.1041"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1864 vs set's median last 0.1041"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.174 vs set's median last 0.1041"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1852 vs set's median last 0.1041"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.174 vs set's median last 0.1041"
+     }
+    ]
+   }
+  },
+  "laya512_rlcd_advnone_idoft": {
+   "family": "Laya",
+   "fold_seeds": 4,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3793 vs set's median last 0.1883"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3843 vs set's median last 0.1883"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3646 vs set's median last 0.1883"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3745 vs set's median last 0.1883"
+     }
+    ]
+   }
+  },
+  "laya512_rlcd_advnone_idoft_comments": {
+   "family": "Laya",
+   "fold_seeds": 4,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3754 vs set's median last 0.1908"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3886 vs set's median last 0.1908"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3342 vs set's median last 0.1908"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3942 vs set's median last 0.1908"
+     }
+    ]
+   }
+  },
+  "laya512_rlcd_advnone_idoft_xfb": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3891 vs set's median last 0.1767"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3797 vs set's median last 0.1767"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3817 vs set's median last 0.1767"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3838 vs set's median last 0.1767"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3793 vs set's median last 0.1767"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4213 vs set's median last 0.1767"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3399 vs set's median last 0.1767"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3592 vs set's median last 0.1767"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3333 vs set's median last 0.1767"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3989 vs set's median last 0.1767"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3689 vs set's median last 0.1767"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3931 vs set's median last 0.1767"
+     }
+    ]
+   }
+  },
+  "laya512_rlcd_advnone_reproflake": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3183 vs set's median last 0.0281"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3424 vs set's median last 0.0281"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3584 vs set's median last 0.0281"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4511 vs set's median last 0.0281"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3753 vs set's median last 0.0281"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4088 vs set's median last 0.0281"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3836 vs set's median last 0.0281"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4312 vs set's median last 0.0281"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3622 vs set's median last 0.0281"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2961 vs set's median last 0.0281"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3618 vs set's median last 0.0281"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3821 vs set's median last 0.0281"
+     }
+    ]
+   }
+  },
+  "laya512_rlcd_advnone_reproflake_xfb": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3025 vs set's median last 0.0220"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3605 vs set's median last 0.0220"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3568 vs set's median last 0.0220"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4393 vs set's median last 0.0220"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3765 vs set's median last 0.0220"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4056 vs set's median last 0.0220"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4046 vs set's median last 0.0220"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.4352 vs set's median last 0.0220"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3468 vs set's median last 0.0220"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2824 vs set's median last 0.0220"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3424 vs set's median last 0.0220"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.3825 vs set's median last 0.0220"
+     }
+    ]
+   }
+  },
+  "laya512_rlcd_advnone_sixway": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2077 vs set's median last 0.1138"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2282 vs set's median last 0.1138"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2319 vs set's median last 0.1138"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2141 vs set's median last 0.1138"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2224 vs set's median last 0.1138"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2316 vs set's median last 0.1138"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2297 vs set's median last 0.1138"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2468 vs set's median last 0.1138"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2244 vs set's median last 0.1138"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2281 vs set's median last 0.1138"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2343 vs set's median last 0.1138"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2205 vs set's median last 0.1138"
+     }
+    ]
+   }
+  },
+  "laya512_rlcd_advnone_sixway_xrf": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2075 vs set's median last 0.1155"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2256 vs set's median last 0.1155"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2289 vs set's median last 0.1155"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2108 vs set's median last 0.1155"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2163 vs set's median last 0.1155"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2284 vs set's median last 0.1155"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2369 vs set's median last 0.1155"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2408 vs set's median last 0.1155"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2277 vs set's median last 0.1155"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2198 vs set's median last 0.1155"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2384 vs set's median last 0.1155"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2257 vs set's median last 0.1155"
+     }
+    ]
+   }
+  },
+  "laya8192_rlcd_advnone": {
+   "family": "Laya",
+   "fold_seeds": 12,
+   "checks": {
+    "fold1_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1698 vs set's median last 0.1223"
+     }
+    ],
+    "fold1_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1815 vs set's median last 0.1223"
+     }
+    ],
+    "fold1_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 1, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1841 vs set's median last 0.1223"
+     }
+    ],
+    "fold2_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1789 vs set's median last 0.1223"
+     }
+    ],
+    "fold2_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1821 vs set's median last 0.1223"
+     }
+    ],
+    "fold2_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 2, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2121 vs set's median last 0.1223"
+     }
+    ],
+    "fold3_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1779 vs set's median last 0.1223"
+     }
+    ],
+    "fold3_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2004 vs set's median last 0.1223"
+     }
+    ],
+    "fold3_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 3, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2009 vs set's median last 0.1223"
+     }
+    ],
+    "fold4_seed42": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 42"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.1815 vs set's median last 0.1223"
+     }
+    ],
+    "fold4_seed43": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 43"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.2031 vs set's median last 0.1223"
+     }
+    ],
+    "fold4_seed44": [
+     {
+      "check": "own",
+      "ok": true,
+      "detail": "fold 4, seed 44"
+     },
+     {
+      "check": "start loss",
+      "ok": true,
+      "detail": "first-epoch training loss 0.173 vs set's median last 0.1223"
+     }
+    ]
+   }
+  }
+ }
+}

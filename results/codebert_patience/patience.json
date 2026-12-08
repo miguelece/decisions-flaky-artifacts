@@ -1,0 +1,232 @@
+{
+ "pairs": [
+  {
+   "run": "codebert_ce_idoft",
+   "seed": 42,
+   "fold": 4,
+   "p5": {
+    "best_epoch": 5,
+    "epochs_run": 10,
+    "patience": 5,
+    "auprc": 0.9160765439851255,
+    "primary": "platt",
+    "brier_skill_primary": 0.0547286128458655
+   },
+   "p20": {
+    "best_epoch": 5,
+    "epochs_run": 25,
+    "patience": 20,
+    "auprc": 0.921656686362617,
+    "primary": "platt",
+    "brier_skill_primary": 0.019015424088606014
+   },
+   "replay_on_p20_history": {
+    "p5": 5,
+    "p20": 5
+   },
+   "auprc_change": 0.005580142377491493,
+   "brier_skill_change": -0.035713188757259484,
+   "seed_sd_auprc_p5": null
+  },
+  {
+   "run": "codebert_ce_idoft_comments",
+   "seed": 42,
+   "fold": 4,
+   "p5": {
+    "best_epoch": 5,
+    "epochs_run": 10,
+    "patience": 5,
+    "auprc": 0.9368027557965679,
+    "primary": "platt",
+    "brier_skill_primary": 0.1120503377961185
+   },
+   "p20": {
+    "best_epoch": 5,
+    "epochs_run": 25,
+    "patience": 20,
+    "auprc": 0.938262760617891,
+    "primary": "platt",
+    "brier_skill_primary": 0.11899873467646072
+   },
+   "replay_on_p20_history": {
+    "p5": 5,
+    "p20": 5
+   },
+   "auprc_change": 0.0014600048213231354,
+   "brier_skill_change": 0.006948396880342211,
+   "seed_sd_auprc_p5": null
+  },
+  {
+   "run": "codebert_ls",
+   "seed": 42,
+   "fold": 2,
+   "p5": {
+    "best_epoch": 5,
+    "epochs_run": 10,
+    "patience": 5,
+    "auprc": 0.04268147944212785,
+    "primary": "platt",
+    "brier_skill_primary": -0.19920359309579072
+   },
+   "p20": {
+    "best_epoch": 7,
+    "epochs_run": 27,
+    "patience": 20,
+    "auprc": 0.05075119640144039,
+    "primary": "platt",
+    "brier_skill_primary": -0.3540865122760759
+   },
+   "replay_on_p20_history": {
+    "p5": 7,
+    "p20": 7
+   },
+   "auprc_change": 0.008069716959312544,
+   "brier_skill_change": -0.15488291918028518,
+   "seed_sd_auprc_p5": 0.030085208041606058
+  },
+  {
+   "run": "codebert_ls_sixway",
+   "seed": 42,
+   "fold": 2,
+   "p5": {
+    "best_epoch": 5,
+    "epochs_run": 10,
+    "patience": 5,
+    "auprc": 0.06426531584049337,
+    "primary": "bcts",
+    "brier_skill_primary": -0.30413159634381315
+   },
+   "p20": {
+    "best_epoch": 5,
+    "epochs_run": 25,
+    "patience": 20,
+    "auprc": 0.0572896490611422,
+    "primary": "bcts",
+    "brier_skill_primary": -0.26668798955782735
+   },
+   "replay_on_p20_history": {
+    "p5": 5,
+    "p20": 5
+   },
+   "auprc_change": -0.006975666779351172,
+   "brier_skill_change": 0.037443606785985795,
+   "seed_sd_auprc_p5": 0.007605258965124095
+  },
+  {
+   "run": "codebert_ls_sixway",
+   "seed": 43,
+   "fold": 2,
+   "p5": {
+    "best_epoch": 5,
+    "epochs_run": 10,
+    "patience": 5,
+    "auprc": 0.06619175610861067,
+    "primary": "bcts",
+    "brier_skill_primary": -0.1927259306998601
+   },
+   "p20": {
+    "best_epoch": 5,
+    "epochs_run": 25,
+    "patience": 20,
+    "auprc": 0.06653248788758295,
+    "primary": "bcts",
+    "brier_skill_primary": -0.3167496460565853
+   },
+   "replay_on_p20_history": {
+    "p5": 5,
+    "p20": 5
+   },
+   "auprc_change": 0.00034073177897228635,
+   "brier_skill_change": -0.12402371535672518,
+   "seed_sd_auprc_p5": 0.007605258965124095
+  },
+  {
+   "run": "codebert_ls_sixway",
+   "seed": 44,
+   "fold": 2,
+   "p5": {
+    "best_epoch": 6,
+    "epochs_run": 11,
+    "patience": 5,
+    "auprc": 0.05216191771656983,
+    "primary": "bcts",
+    "brier_skill_primary": -0.49320833940926345
+   },
+   "p20": {
+    "best_epoch": 14,
+    "epochs_run": 34,
+    "patience": 20,
+    "auprc": 0.05712573867351255,
+    "primary": "bcts",
+    "brier_skill_primary": -0.2945076013535195
+   },
+   "replay_on_p20_history": {
+    "p5": 7,
+    "p20": 14
+   },
+   "auprc_change": 0.004963820956942713,
+   "brier_skill_change": 0.19870073805574395,
+   "seed_sd_auprc_p5": 0.007605258965124095
+  }
+ ],
+ "idoft_detection": {
+  "patience 5 (as run)": {
+   "auprc": 0.91493738838974,
+   "brier_skill_platt": 0.07653769223468854,
+   "vs_length": {
+    "point": 0.03383497807939895,
+    "lo": 0.006117634776500902,
+    "hi": 0.06554845544261496,
+    "dropped": 0,
+    "excludes_zero": true
+   },
+   "release_rule_met": true
+  },
+  "fold 4 at patience 20": {
+   "auprc": 0.9141386802156254,
+   "brier_skill_platt": 0.06629390014258996,
+   "vs_length": {
+    "point": 0.0330362699052843,
+    "lo": 0.0036420419575628306,
+    "hi": 0.06613348760097565,
+    "dropped": 0,
+    "excludes_zero": true
+   },
+   "release_rule_met": true
+  }
+ },
+ "javadoc": {
+  "patience 5 (as run)": {
+   "auprc_kept_minus_stripped": {
+    "point": 0.011561574806861374,
+    "lo": -0.002829097055463933,
+    "hi": 0.025233979342587837,
+    "dropped": 0,
+    "excludes_zero": false
+   },
+   "brier_skill_platt_kept_minus_stripped": {
+    "point": 0.017876403861502688,
+    "lo": -0.024811817275349552,
+    "hi": 0.05154123260269833,
+    "dropped": 0,
+    "excludes_zero": false
+   }
+  },
+  "fold 4 of both arms at patience 20": {
+   "auprc_kept_minus_stripped": {
+    "point": 0.010352584642601248,
+    "lo": -0.002950554404970593,
+    "hi": 0.022705753131681904,
+    "dropped": 0,
+    "excludes_zero": false
+   },
+   "brier_skill_platt_kept_minus_stripped": {
+    "point": 0.030113239293959593,
+    "lo": -0.018579299898505895,
+    "hi": 0.07260446754258157,
+    "dropped": 0,
+    "excludes_zero": false
+   }
+  }
+ }
+}

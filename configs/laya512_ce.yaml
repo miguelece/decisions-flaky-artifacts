@@ -1,0 +1,10 @@
+# Laya-512, cross-entropy only (REINFORCE term off), unweighted, Noul "Is this test flaky?".
+# The pilot's working configuration: full fine-tune, bf16, gradient checkpointing, micro-batch 4 x accumulation 4,
+# 3 epochs, best epoch by unweighted validation CE.
+name: laya512_ce
+model: laya
+task: binary
+dataset: flakebench
+seed: 42
+laya: {max_len: 512, head_max_len: 192, epochs: 3, micro_batch: 4, grad_accum: 4, rl_weight: 0.0, weighted: false}
+calibration: [raw, ts, platt, platt_em, known_prior]

@@ -1,0 +1,103 @@
+{
+ "best_epoch": 4,
+ "best_val_loss": 0.5341483354568481,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.558443523989906,
+   "val_loss": 0.5414351224899292,
+   "seconds": 57.757782386001054
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.5338019193910117,
+   "val_loss": 0.535784125328064,
+   "seconds": 57.29920656700051
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.5231540123025856,
+   "val_loss": 0.5374605655670166,
+   "seconds": 56.70496569600073
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.49832290782849775,
+   "val_loss": 0.5341483354568481,
+   "seconds": 56.473608239000896
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.46782246576897646,
+   "val_loss": 0.5462861061096191,
+   "seconds": 56.91050161900057
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.4536386476745306,
+   "val_loss": 0.5715670585632324,
+   "seconds": 56.93269934199998
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.44395454073484863,
+   "val_loss": 0.5558993816375732,
+   "seconds": 57.18699006699899
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.43819540288036174,
+   "val_loss": 0.5793414115905762,
+   "seconds": 57.107012309999845
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.43365886001957327,
+   "val_loss": 0.589747428894043,
+   "seconds": 57.04217248600253
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 6,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "label_smoothing": 0.1,
+ "config": {
+  "name": "codebert_ls_sixway",
+  "model": "codebert",
+  "task": "sixway",
+  "dataset": "flakebench",
+  "seed": 44,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5,
+   "label_smoothing": 0.1
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts",
+   "bcts_em"
+  ],
+  "keep_comments": false
+ },
+ "fold": 1,
+ "wall_seconds": 553.7304679070003,
+ "peak_GiB": 3.2113218307495117,
+ "torch": "2.14.1+cu130"
+}

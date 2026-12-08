@@ -1,0 +1,268 @@
+{
+ "l1": {
+  "sizes": {
+   "idoft_flaky": 126,
+   "both_label": 94,
+   "reproflake": 65
+  },
+  "both_label_pairs": 47,
+  "pairwise": {
+   "idoft_flaky & both_label": 43,
+   "idoft_flaky & reproflake": 33,
+   "both_label & reproflake": 40
+  },
+  "regions": {
+   "all": 20,
+   "both_label & reproflake only": 20,
+   "both_label only": 31,
+   "idoft_flaky & both_label only": 23,
+   "idoft_flaky & reproflake only": 13,
+   "idoft_flaky only": 70,
+   "reproflake only": 12
+  },
+  "union": 189,
+  "union_flaky": 59,
+  "union_nonflaky": 130,
+  "flaky_by_set": {
+   "idoft_flaky": 0,
+   "both_label": 47,
+   "reproflake": 32
+  },
+  "rf15": {
+   "reproflake_tests": 15,
+   "flakebench_tests_all_rows": 13,
+   "flakebench_tests_scored": 13,
+   "scored_in_reproflake_set": 13,
+   "scored_nonflaky_in_reproflake_set": 33,
+   "among_the_126": 13,
+   "in_both_label_pairs": 0
+  }
+ },
+ "l2": {
+  "flakebench": {
+   "all": {
+    "tests": 8210,
+    "flaky": 276
+   },
+   "drop_pairs": {
+    "tests": 8116,
+    "flaky": 229,
+    "removed": 94,
+    "flaky_change": -47
+   },
+   "drop_conflicts": {
+    "tests": 8033,
+    "flaky": 229,
+    "removed": 177,
+    "flaky_change": -47
+   },
+   "flaky_wins": {
+    "tests": 8163,
+    "flaky": 359,
+    "removed": 47,
+    "flaky_change": 83
+   },
+   "relabelled_or_dropped": {
+    "idoft_flaky_or_rf15": 126,
+    "of_them_in_pairs": 43
+   }
+  },
+  "idoft": {
+   "scored": {
+    "tests": 3693,
+    "flaky": 3128
+   },
+   "pairs_all_rows": 44,
+   "pair_tests_all_rows": 88,
+   "pair_tests_scored": 88,
+   "pair_tests_scored_flaky": 44,
+   "empty_body_flaky_all_rows": 10,
+   "empty_body_flaky_scored": 4,
+   "overlap": 0,
+   "after": {
+    "tests": 3601,
+    "flaky": 3080
+   }
+  }
+ },
+ "l3": {
+  "FlakeBench": {
+   "categories": [
+    "async wait",
+    "concurrency",
+    "time",
+    "unordered collections",
+    "test order dependency"
+   ],
+   "train": {
+    "1": {
+     "async wait": 43,
+     "concurrency": 27,
+     "time": 25,
+     "unordered collections": 24,
+     "test order dependency": 45
+    },
+    "2": {
+     "async wait": 44,
+     "concurrency": 25,
+     "time": 17,
+     "unordered collections": 26,
+     "test order dependency": 60
+    },
+    "3": {
+     "async wait": 45,
+     "concurrency": 15,
+     "time": 19,
+     "unordered collections": 22,
+     "test order dependency": 75
+    },
+    "4": {
+     "async wait": 27,
+     "concurrency": 21,
+     "time": 14,
+     "unordered collections": 24,
+     "test order dependency": 82
+    }
+   },
+   "validation": {
+    "1": {
+     "async wait": 20,
+     "concurrency": 8,
+     "time": 4,
+     "unordered collections": 7,
+     "test order dependency": 2
+    },
+    "2": {
+     "async wait": 16,
+     "concurrency": 4,
+     "time": 11,
+     "unordered collections": 4,
+     "test order dependency": 0
+    },
+    "3": {
+     "async wait": 11,
+     "concurrency": 2,
+     "time": 6,
+     "unordered collections": 7,
+     "test order dependency": 6
+    },
+    "4": {
+     "async wait": 22,
+     "concurrency": 9,
+     "time": 3,
+     "unordered collections": 6,
+     "test order dependency": 0
+    }
+   },
+   "missing_from_validation": {
+    "1": [],
+    "2": [
+     "test order dependency"
+    ],
+    "3": [],
+    "4": [
+     "test order dependency"
+    ]
+   },
+   "missing_from_training": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   }
+  },
+  "ReproFlake": {
+   "categories": [
+    "ID",
+    "OD",
+    "NIO",
+    "TD"
+   ],
+   "train": {
+    "1": {
+     "ID": 416,
+     "OD": 90,
+     "NIO": 5,
+     "TD": 23
+    },
+    "2": {
+     "ID": 416,
+     "OD": 30,
+     "NIO": 100,
+     "TD": 11
+    },
+    "3": {
+     "ID": 392,
+     "OD": 85,
+     "NIO": 100,
+     "TD": 12
+    },
+    "4": {
+     "ID": 395,
+     "OD": 91,
+     "NIO": 100,
+     "TD": 8
+    }
+   },
+   "validation": {
+    "1": {
+     "ID": 108,
+     "OD": 25,
+     "NIO": 0,
+     "TD": 6
+    },
+    "2": {
+     "ID": 101,
+     "OD": 8,
+     "NIO": 5,
+     "TD": 17
+    },
+    "3": {
+     "ID": 105,
+     "OD": 18,
+     "NIO": 4,
+     "TD": 12
+    },
+    "4": {
+     "ID": 98,
+     "OD": 22,
+     "NIO": 1,
+     "TD": 19
+    }
+   },
+   "missing_from_validation": {
+    "1": [
+     "NIO"
+    ],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "missing_from_training": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   }
+  }
+ },
+ "l4": {
+  "comment_on_origin": true,
+  "cites_a_published_source": false,
+  "origin": [
+   "the six categories are the ones the plan lists for the worked examples (the working notes)",
+   "the patterns were broadened after a hand read of 74 tests (the working notes)",
+   "the list is frozen at tag cues-v1 (commit 5735451) and listed as a choice made after seeing data (A21 row 10; docs/cues.md)"
+  ],
+  "table": [
+   "| Category | What it matches | Example (tagged with this category only) |",
+   "| --- | --- | --- |",
+   "| sleep or wait | `Thread.sleep`, other `sleep(` calls, calls named `wait…(` or `await…(`, `.join(` with a numeric timeout, `timeout(`, calls named `until…(`, `blockUntil…`, `Awaitility`, `TimeUnit.<unit>.sleep` | `Thread.sleep(500);` |",
+   "| clock or date | `System.currentTimeMillis`, `System.nanoTime`, calls ending in `nanoTime(` or `NanoTime(`, `now(`, `new Date(`, the Java date and time types (`LocalDate`, `LocalDateTime`, `LocalTime`, `Instant`, `Clock`, `Calendar`, `GregorianCalendar`, `ZonedDateTime`, `OffsetDateTime`, `TimeZone`, `ZoneId`, `SimpleDateFormat`, `DateFormat`, `DateTimeFormatter`) | `long start = System.currentTimeMillis();` |",
+   "| hash-based or unordered iteration | `HashMap`, `HashSet`, `Hashtable`, `IdentityHashMap`, `WeakHashMap`, `.keySet()`, `.entrySet()`, `.values()`, `.hashCode(`, `identityHashCode`, reflection listings (`getDeclared…`, `getMethods(`, `getFields(`, `getAnnotations(`, `getParameters(`, `Reflection…`), JSON serialization (`ObjectMapper`, Jackson, Gson, `writeValueAsString`, `toJson`, `toJsonString`, `JSONObject`, `JSONAssert`) | `Set<String> names = new HashSet<>();` |",
+   "| shared static state | `static`, `System.setProperty`, `System.clearProperty`, `System.getProperty`, `getInstance(`, `setUpClass` and `tearDownClass`, `@BeforeClass`, `@AfterClass`, `@BeforeAll`, `@AfterAll`, and a call that changes an upper-case constant (`CONSTANT.set…(`, `put…`, `add…`, `clear…`, `reset…`, `remove…`) | `System.setProperty(\"app.mode\", \"test\");` |",
+   "| threads | `Thread` (except `Thread.sleep`), `Executor`, `ExecutorService`, `Executors`, `Runnable`, `Callable`, `CompletableFuture`, `Future`, `ForkJoinPool`, `CountDownLatch`, `CyclicBarrier`, `Semaphore`, `ConcurrentHashMap`, `synchronized`, `volatile`, `AtomicInteger`, `AtomicLong`, `AtomicBoolean`, `AtomicReference`, `.parallel(` and `.parallelStream(` | `ExecutorService pool = Executors.newFixedThreadPool(4);` |",
+   "| network or file I/O | `Socket`, `ServerSocket`, `URL`, `URI`, `HttpClient`, `HttpURLConnection`, `InetAddress`, `InetSocketAddress`, `localhost`, `File`, `Files`, `Path`, `Paths`, `FileInputStream`, `FileOutputStream`, `RandomAccessFile`, `TemporaryFolder`, `TempDir`, `getPort(`, `127.0.0.1` | `File out = new File(\"target/out.txt\");` |"
+  ]
+ }
+}

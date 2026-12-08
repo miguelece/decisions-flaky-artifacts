@@ -1,0 +1,3946 @@
+{
+ "set_sizes": {
+  "idoft_flaky": 126,
+  "both_label": 94,
+  "reproflake": 65
+ },
+ "union": 189,
+ "k_top100": 0.3333333333333333,
+ "placement": "final report's threats section only",
+ "false_alarm_counts": {
+  "Kev-4B (binary head) | top 100": {
+   "per_seed": {
+    "42": {
+     "idoft_flaky": 1,
+     "both_label": 0,
+     "reproflake": 0,
+     "false_alarms": 79,
+     "idoft_flaky_or_both_label": 1
+    },
+    "43": {
+     "idoft_flaky": 0,
+     "both_label": 0,
+     "reproflake": 0,
+     "false_alarms": 80,
+     "idoft_flaky_or_both_label": 0
+    },
+    "44": {
+     "idoft_flaky": 0,
+     "both_label": 0,
+     "reproflake": 0,
+     "false_alarms": 72,
+     "idoft_flaky_or_both_label": 0
+    }
+   },
+   "mean": {
+    "idoft_flaky": 0.3333333333333333,
+    "both_label": 0.0,
+    "reproflake": 0.0,
+    "false_alarms": 77.0,
+    "idoft_flaky_or_both_label": 0.3333333333333333
+   }
+  },
+  "Kev-4B (binary head) | top 5%": {
+   "per_seed": {
+    "42": {
+     "idoft_flaky": 6,
+     "both_label": 1,
+     "reproflake": 1,
+     "false_alarms": 324,
+     "idoft_flaky_or_both_label": 6
+    },
+    "43": {
+     "idoft_flaky": 7,
+     "both_label": 1,
+     "reproflake": 1,
+     "false_alarms": 333,
+     "idoft_flaky_or_both_label": 7
+    },
+    "44": {
+     "idoft_flaky": 7,
+     "both_label": 1,
+     "reproflake": 0,
+     "false_alarms": 334,
+     "idoft_flaky_or_both_label": 7
+    }
+   },
+   "mean": {
+    "idoft_flaky": 6.666666666666667,
+    "both_label": 1.0,
+    "reproflake": 0.6666666666666666,
+    "false_alarms": 330.3333333333333,
+    "idoft_flaky_or_both_label": 6.666666666666667
+   }
+  },
+  "Clef (six-way P(flaky)) | top 5%": {
+   "per_seed": {
+    "zero-shot": {
+     "idoft_flaky": 9,
+     "both_label": 5,
+     "reproflake": 5,
+     "false_alarms": 333,
+     "idoft_flaky_or_both_label": 9
+    }
+   },
+   "mean": {
+    "idoft_flaky": 9.0,
+    "both_label": 5.0,
+    "reproflake": 5.0,
+    "false_alarms": 333.0,
+    "idoft_flaky_or_both_label": 9.0
+   }
+  },
+  "Clef-flash (six-way P(flaky)) | top 5%": {
+   "per_seed": {
+    "zero-shot": {
+     "idoft_flaky": 6,
+     "both_label": 4,
+     "reproflake": 5,
+     "false_alarms": 345,
+     "idoft_flaky_or_both_label": 6
+    }
+   },
+   "mean": {
+    "idoft_flaky": 6.0,
+    "both_label": 4.0,
+    "reproflake": 5.0,
+    "false_alarms": 345.0,
+    "idoft_flaky_or_both_label": 6.0
+   }
+  },
+  "Jev (six-way P(flaky)) | top 5%": {
+   "per_seed": {
+    "zero-shot": {
+     "idoft_flaky": 6,
+     "both_label": 2,
+     "reproflake": 2,
+     "false_alarms": 333,
+     "idoft_flaky_or_both_label": 6
+    }
+   },
+   "mean": {
+    "idoft_flaky": 6.0,
+    "both_label": 2.0,
+    "reproflake": 2.0,
+    "false_alarms": 333.0,
+    "idoft_flaky_or_both_label": 6.0
+   }
+  }
+ },
+ "values": {
+  "CodeBERT CE | all": {
+   "auprc_fold": {
+    "point": 0.13340391826717093,
+    "lo": 0.09668437803017074,
+    "hi": 0.20051637752740384,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 23.02521766589976,
+    "lo": 13.745913058848483,
+    "hi": 33.361572949280955,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 15.347137637028013,
+    "lo": 9.683867876648467,
+    "hi": 21.595803474460464,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 11.146094668628164,
+    "lo": 7.380844446953317,
+    "hi": 15.612860445287067,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.22826086956521738,
+    "lo": 0.15292843487667906,
+    "hi": 0.30336929413673375,
+    "dropped": 0
+   }
+  },
+  "CodeBERT CE | without": {
+   "auprc_fold": {
+    "point": 0.15135708822036611,
+    "lo": 0.11202365922235108,
+    "hi": 0.218975251553083,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 22.803104812829286,
+    "lo": 13.736092290136225,
+    "hi": 33.54936842094326,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 15.708764493205337,
+    "lo": 9.73358089160857,
+    "hi": 21.873901128252058,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 11.204941995211287,
+    "lo": 7.1811573260978205,
+    "hi": 15.630599672556006,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.2903225806451613,
+    "lo": 0.21869561862587222,
+    "hi": 0.3519775030123781,
+    "dropped": 0
+   }
+  },
+  "CodeBERT CE | relabelled": {
+   "auprc_fold": {
+    "point": 0.13361209887517142,
+    "lo": 0.0968155102183944,
+    "hi": 0.19912021637511945,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 23.02521766589976,
+    "lo": 13.817802559462816,
+    "hi": 33.361572949280955,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 16.240357287860334,
+    "lo": 10.491222850615262,
+    "hi": 22.455366548889668,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 12.829523704066943,
+    "lo": 8.577582159108585,
+    "hi": 18.27447823361042,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.16583747927031509,
+    "lo": 0.10330206677655066,
+    "hi": 0.24797153635116595,
+    "dropped": 0
+   }
+  },
+  "FlakyLens focal | all": {
+   "auprc_fold": {
+    "point": 0.1254951397576365,
+    "lo": 0.0880866941112811,
+    "hi": 0.19452767799169304,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 13.398294762484772,
+    "lo": 6.432240833472532,
+    "hi": 26.636303126333914,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 14.380836378400325,
+    "lo": 9.14051342359156,
+    "hi": 20.047893186567894,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 11.408850994721883,
+    "lo": 7.562953346920687,
+    "hi": 15.807205313013641,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.2138888888888889,
+    "lo": 0.14460016014482666,
+    "hi": 0.29219205008736165,
+    "dropped": 0
+   }
+  },
+  "FlakyLens focal | without": {
+   "auprc_fold": {
+    "point": 0.13796012865383975,
+    "lo": 0.09565116982548685,
+    "hi": 0.21101084921138594,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 13.714000748036403,
+    "lo": 6.748530235588124,
+    "hi": 26.82322264554792,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 14.549308066325894,
+    "lo": 9.25829875518672,
+    "hi": 20.472202930595024,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 11.485129313330285,
+    "lo": 7.437534761846306,
+    "hi": 16.22327204200768,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.2688940092165899,
+    "lo": 0.1984096459096459,
+    "hi": 0.3407852971051295,
+    "dropped": 0
+   }
+  },
+  "FlakyLens focal | relabelled": {
+   "auprc_fold": {
+    "point": 0.13230481700074334,
+    "lo": 0.09129901075767428,
+    "hi": 0.20131615242676315,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 13.844904587900936,
+    "lo": 7.105480528200496,
+    "hi": 27.29162662894793,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 17.06861550954121,
+    "lo": 10.067998087130345,
+    "hi": 24.17423217887317,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 13.520097442143728,
+    "lo": 8.48468400678561,
+    "hi": 19.60107633394128,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.17429519071310115,
+    "lo": 0.11023143460234455,
+    "hi": 0.24582422475912885,
+    "dropped": 0
+   }
+  },
+  "RLCD Laya-512 | all": {
+   "auprc_fold": {
+    "point": 0.09737162252455218,
+    "lo": 0.07899216531852728,
+    "hi": 0.13682622445363055,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 15.022330491270807,
+    "lo": 7.858920905533852,
+    "hi": 22.46220499946655,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 11.77425903369874,
+    "lo": 7.8012659817918175,
+    "hi": 16.09338122966682,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 9.554743537691165,
+    "lo": 6.415296092743345,
+    "hi": 12.871566564654698,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.1751207729468599,
+    "lo": 0.12697227548737616,
+    "hi": 0.23492997198879553,
+    "dropped": 0
+   }
+  },
+  "RLCD Laya-512 | without": {
+   "auprc_fold": {
+    "point": 0.10426894064670977,
+    "lo": 0.0831583652731611,
+    "hi": 0.1475985869066396,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 14.960728088766986,
+    "lo": 7.757908428600761,
+    "hi": 22.477482795191165,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 11.557162448572498,
+    "lo": 7.599585886212233,
+    "hi": 15.97483719236212,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 9.04708473590159,
+    "lo": 6.020417653486249,
+    "hi": 12.397466150494944,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.21359447004608292,
+    "lo": 0.16666178385416666,
+    "hi": 0.2675737858671121,
+    "dropped": 0
+   }
+  },
+  "RLCD Laya-512 | relabelled": {
+   "auprc_fold": {
+    "point": 0.11314060262000288,
+    "lo": 0.08431171604765957,
+    "hi": 0.1638248466220884,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 15.428339423467316,
+    "lo": 8.195955217673655,
+    "hi": 23.378185333909396,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 12.748680470970362,
+    "lo": 8.879746647212977,
+    "hi": 17.18128033076413,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 10.89457301393964,
+    "lo": 7.147050585554623,
+    "hi": 15.141315074484458,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.13018242122719734,
+    "lo": 0.09335253543341111,
+    "hi": 0.19683837658060757,
+    "dropped": 0
+   }
+  },
+  "CE-only Laya-512 | all": {
+   "auprc_fold": {
+    "point": 0.10633947101025724,
+    "lo": 0.08874562871354454,
+    "hi": 0.15020298474205718,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 16.24035728786033,
+    "lo": 10.646411441705167,
+    "hi": 22.445838715505264,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 12.89078359723914,
+    "lo": 8.367969196306202,
+    "hi": 17.973779623237757,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 9.866017052375152,
+    "lo": 6.769473413813936,
+    "hi": 13.696448797112291,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.1917270531400966,
+    "lo": 0.12961541471048513,
+    "hi": 0.2624406681228763,
+    "dropped": 0
+   }
+  },
+  "CE-only Laya-512 | without": {
+   "auprc_fold": {
+    "point": 0.11225854680774972,
+    "lo": 0.0938090423844162,
+    "hi": 0.15749709875954904,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 16.207455429497568,
+    "lo": 10.29392369717173,
+    "hi": 22.206212891666777,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 12.38831400905955,
+    "lo": 7.82409846948952,
+    "hi": 17.503701237511486,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 9.51727904726284,
+    "lo": 6.292976584122586,
+    "hi": 13.610658543459262,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.22895545314900156,
+    "lo": 0.16091811059644306,
+    "hi": 0.30770648967551617,
+    "dropped": 0
+   }
+  },
+  "CE-only Laya-512 | relabelled": {
+   "auprc_fold": {
+    "point": 0.12219863630586753,
+    "lo": 0.09590610068379618,
+    "hi": 0.174883167793905,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 17.458384084449857,
+    "lo": 11.914668897523004,
+    "hi": 25.217586844771535,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 14.738124238733251,
+    "lo": 9.5369624892534,
+    "hi": 20.031201863808647,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 12.099066179455948,
+    "lo": 8.159962948972275,
+    "hi": 16.21265750367449,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.15049751243781095,
+    "lo": 0.1041197413978854,
+    "hi": 0.22182393790849672,
+    "dropped": 0
+   }
+  },
+  "Kev-4B (binary head) | all": {
+   "auprc_fold": {
+    "point": 0.14358648448568925,
+    "lo": 0.10639115894273252,
+    "hi": 0.2092788254657327,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 22.77710109622412,
+    "lo": 12.256645049629583,
+    "hi": 36.24281777555093,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 19.407226958993096,
+    "lo": 12.30002256619067,
+    "hi": 26.945158921520544,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 14.332115306536743,
+    "lo": 9.429144356087663,
+    "hi": 19.45230597688643,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.2886473429951691,
+    "lo": 0.1936167778594786,
+    "hi": 0.4000034153005464,
+    "dropped": 0
+   }
+  },
+  "Kev-4B (binary head) | without": {
+   "auprc_fold": {
+    "point": 0.15226925113009201,
+    "lo": 0.11293628541402606,
+    "hi": 0.22514668827829842,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 22.943938827245148,
+    "lo": 12.105418920111482,
+    "hi": 36.75697499252899,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 19.45310227319952,
+    "lo": 11.997249213551173,
+    "hi": 27.491713041297313,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 14.00905955200931,
+    "lo": 8.97861088620256,
+    "hi": 19.283204611115508,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.3595238095238095,
+    "lo": 0.26690651906519064,
+    "hi": 0.4570121278153347,
+    "dropped": 0
+   }
+  },
+  "Kev-4B (binary head) | relabelled": {
+   "auprc_fold": {
+    "point": 0.1463597216836373,
+    "lo": 0.11288117250598495,
+    "hi": 0.21546084093057513,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 23.18311002842063,
+    "lo": 12.584191644072018,
+    "hi": 36.671500601922844,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 21.03126268777913,
+    "lo": 13.279123454866971,
+    "hi": 29.24395172950271,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 16.118554608201382,
+    "lo": 11.03937238995702,
+    "hi": 21.790508023877955,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.21475953565505804,
+    "lo": 0.13652475484874804,
+    "hi": 0.33062094929470076,
+    "dropped": 0
+   }
+  },
+  "Kev-4B (six-way head) | all": {
+   "auprc_fold": {
+    "point": 0.1608528594336797,
+    "lo": 0.12749542417347934,
+    "hi": 0.23064664748221259,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 24.360535931790498,
+    "lo": 14.983475384985399,
+    "hi": 35.63390165021218,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 19.08241981323589,
+    "lo": 13.005549213012314,
+    "hi": 25.852714222446902,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 14.738124238733251,
+    "lo": 10.112044392175637,
+    "hi": 19.64009018771855,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.28381642512077293,
+    "lo": 0.20516361342694167,
+    "hi": 0.39305555555555555,
+    "dropped": 0
+   }
+  },
+  "Kev-4B (six-way head) | without": {
+   "auprc_fold": {
+    "point": 0.17301304388005959,
+    "lo": 0.13954329165540283,
+    "hi": 0.24716234131457493,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 22.943938827245148,
+    "lo": 13.94511011089512,
+    "hi": 35.44831433497959,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 19.120641649004696,
+    "lo": 12.838289408173956,
+    "hi": 25.985601142569838,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 14.420479574450402,
+    "lo": 9.601909760339073,
+    "hi": 19.561763779120206,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.3533794162826421,
+    "lo": 0.27487438322511504,
+    "hi": 0.4469996012759171,
+    "dropped": 0
+   }
+  },
+  "Kev-4B (six-way head) | relabelled": {
+   "auprc_fold": {
+    "point": 0.18014935442299143,
+    "lo": 0.1387771384963238,
+    "hi": 0.2585203377796724,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 26.796589524969544,
+    "lo": 16.13088730718015,
+    "hi": 39.21592662561469,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 21.843280552172146,
+    "lo": 14.79409556161856,
+    "hi": 29.563845132739356,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 18.51400730816078,
+    "lo": 11.76938874402935,
+    "hi": 25.84615758202204,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.2230514096185738,
+    "lo": 0.1554228316090036,
+    "hi": 0.32912005988850257,
+    "dropped": 0
+   }
+  },
+  "Clef (six-way P(flaky)) | all": {
+   "auprc_fold": {
+    "point": 0.15174623898032955,
+    "lo": 0.11003562752420025,
+    "hi": 0.2181743329823132,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 21.924482338611448,
+    "lo": 10.957779633857053,
+    "hi": 35.018687557234976,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 18.757612667478686,
+    "lo": 11.772606679223118,
+    "hi": 25.811434044957682,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 13.763702801461632,
+    "lo": 9.354174705268965,
+    "hi": 18.81531817227044,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.27898550724637683,
+    "lo": 0.20458549759271083,
+    "hi": 0.375447383577423,
+    "dropped": 0
+   }
+  },
+  "Clef (six-way P(flaky)) | without": {
+   "auprc_fold": {
+    "point": 0.15790783491746208,
+    "lo": 0.11411901328256291,
+    "hi": 0.22572559108886475,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 21.194364792419897,
+    "lo": 10.447869348360525,
+    "hi": 34.851175779023784,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 17.45418277022815,
+    "lo": 10.932205344601725,
+    "hi": 25.203937626749344,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 13.090637077671113,
+    "lo": 8.779820452967003,
+    "hi": 18.069805263723477,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.3225806451612903,
+    "lo": 0.2404460518384569,
+    "hi": 0.41290673211781204,
+    "dropped": 0
+   }
+  },
+  "Clef (six-way P(flaky)) | relabelled": {
+   "auprc_fold": {
+    "point": 0.15409614434595703,
+    "lo": 0.1102676528227282,
+    "hi": 0.22501676715754834,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 23.14250913520097,
+    "lo": 11.096600225459882,
+    "hi": 37.6742609430781,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 20.95006090133983,
+    "lo": 12.708007318736968,
+    "hi": 29.383499368665078,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 15.468940316686966,
+    "lo": 10.104190236196018,
+    "hi": 21.21108767495672,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.21393034825870647,
+    "lo": 0.16101401017982636,
+    "hi": 0.2971289180554356,
+    "dropped": 0
+   }
+  },
+  "Clef-flash (six-way P(flaky)) | all": {
+   "auprc_fold": {
+    "point": 0.11852989622420344,
+    "lo": 0.09223882608563233,
+    "hi": 0.18302005648326836,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 13.398294762484774,
+    "lo": 5.142728222837881,
+    "hi": 24.030331077442252,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 15.834348355663824,
+    "lo": 9.479615081468538,
+    "hi": 20.82858947646299,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 12.423873325213155,
+    "lo": 8.391933494120163,
+    "hi": 16.845893260783626,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.23550724637681159,
+    "lo": 0.156970820879201,
+    "hi": 0.3079866363041268,
+    "dropped": 0
+   }
+  },
+  "Clef-flash (six-way P(flaky)) | without": {
+   "auprc_fold": {
+    "point": 0.13314210411262295,
+    "lo": 0.09816650259914739,
+    "hi": 0.1968093894753279,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 13.714000748036403,
+    "lo": 5.1037324783840585,
+    "hi": 23.541272861535795,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 15.210073556913102,
+    "lo": 8.913687163586337,
+    "hi": 20.33424984979207,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 11.84390973694053,
+    "lo": 7.812519902661551,
+    "hi": 16.523827258235038,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.28110599078341014,
+    "lo": 0.18514957264957263,
+    "hi": 0.3552097804945818,
+    "dropped": 0
+   }
+  },
+  "Clef-flash (six-way P(flaky)) | relabelled": {
+   "auprc_fold": {
+    "point": 0.12512873668101487,
+    "lo": 0.0993788126792262,
+    "hi": 0.18477190413677744,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 13.398294762484774,
+    "lo": 5.142728222837881,
+    "hi": 24.030331077442252,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 17.295980511571255,
+    "lo": 10.02937472120638,
+    "hi": 23.768297557192014,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 14.250913520097441,
+    "lo": 9.298028848680753,
+    "hi": 19.30778942279078,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.17661691542288557,
+    "lo": 0.1173012086513995,
+    "hi": 0.25095889572550917,
+    "dropped": 0
+   }
+  },
+  "Jev (six-way P(flaky)) | all": {
+   "auprc_fold": {
+    "point": 0.13741415073678437,
+    "lo": 0.09850090602862017,
+    "hi": 0.21224079839270282,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 19.444444444444446,
+    "lo": 10.081932773109246,
+    "hi": 33.21904305200341,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 18.202335745504048,
+    "lo": 11.887091099479466,
+    "hi": 25.699319028885032,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 14.693832355220906,
+    "lo": 9.997365879413685,
+    "hi": 19.253040799586046,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.27072676896845693,
+    "lo": 0.18520437469681206,
+    "hi": 0.3816863687255085,
+    "dropped": 0
+   }
+  },
+  "Jev (six-way P(flaky)) | without": {
+   "auprc_fold": {
+    "point": 0.14232202919296283,
+    "lo": 0.10032469721702503,
+    "hi": 0.21908468586007443,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 19.444444444444443,
+    "lo": 10.081932773109244,
+    "hi": 33.33333333333333,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 18.188618512767622,
+    "lo": 11.36927323355742,
+    "hi": 25.82068336562727,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 14.247826727567407,
+    "lo": 9.625857476570468,
+    "hi": 19.04431236791846,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.33615416841223295,
+    "lo": 0.2542785604879925,
+    "hi": 0.43343475614506255,
+    "dropped": 0
+   }
+  },
+  "Jev (six-way P(flaky)) | relabelled": {
+   "auprc_fold": {
+    "point": 0.1454438726969994,
+    "lo": 0.10344254522438025,
+    "hi": 0.22210106046862518,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 19.444444444444446,
+    "lo": 10.081932773109246,
+    "hi": 33.254512449657526,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 19.66396790141148,
+    "lo": 12.68702880176203,
+    "hi": 27.26772266738236,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 15.790056472151477,
+    "lo": 10.488232997372105,
+    "hi": 20.96542566794491,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.20079748317237342,
+    "lo": 0.13554030056406569,
+    "hi": 0.302244690381997,
+    "dropped": 0
+   }
+  },
+  "Length-only | all": {
+   "auprc_fold": {
+    "point": 0.08479572136573672,
+    "lo": 0.059327951975837116,
+    "hi": 0.12561889582672411,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 9.744214372716199,
+    "lo": 2.412734579711627,
+    "hi": 18.784849855972862,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 8.76979293544458,
+    "lo": 4.843619826284602,
+    "hi": 13.440392913234733,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 9.7442143727162,
+    "lo": 6.048952685444664,
+    "hi": 13.441564173522078,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.13043478260869565,
+    "lo": 0.07760826150935463,
+    "hi": 0.1976369856142533,
+    "dropped": 0
+   }
+  },
+  "Length-only | without": {
+   "auprc_fold": {
+    "point": 0.08434239389859874,
+    "lo": 0.05811912614431605,
+    "hi": 0.1265035783771525,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 8.727091385114075,
+    "lo": 1.2736583297628772,
+    "hi": 19.039327222813064,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 8.727091385114075,
+    "lo": 4.701724124900661,
+    "hi": 13.609384354973423,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 9.724473257698541,
+    "lo": 5.890763624031166,
+    "hi": 13.657345487676254,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.16129032258064516,
+    "lo": 0.10239841719820458,
+    "hi": 0.2381009347711425,
+    "dropped": 0
+   }
+  },
+  "Length-only | relabelled": {
+   "auprc_fold": {
+    "point": 0.11635657318174188,
+    "lo": 0.07147696755636161,
+    "hi": 0.17050125426438245,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 19.488428745432397,
+    "lo": 4.996798973176097,
+    "hi": 35.19687077905693,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 11.449451887941535,
+    "lo": 6.3475960686538215,
+    "hi": 17.742354285474914,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 11.69305724725944,
+    "lo": 7.074665089393431,
+    "hi": 16.28562613556617,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.11691542288557213,
+    "lo": 0.07231057102009923,
+    "hi": 0.18119384536825664,
+    "dropped": 0
+   }
+  },
+  "Length + surface features | all": {
+   "auprc_fold": {
+    "point": 0.14622997638853796,
+    "lo": 0.11346270305161368,
+    "hi": 0.2073815602600891,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 25.57856272838002,
+    "lo": 15.252309114157555,
+    "hi": 36.58544278478364,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 12.180267965895249,
+    "lo": 7.957607067339205,
+    "hi": 16.32840541757447,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 10.840438489646772,
+    "lo": 7.267526475564212,
+    "hi": 14.73751228738365,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.18115942028985507,
+    "lo": 0.11931141774891775,
+    "hi": 0.2696278511404562,
+    "dropped": 0
+   }
+  },
+  "Length + surface features | without": {
+   "auprc_fold": {
+    "point": 0.15933573947312893,
+    "lo": 0.12178189235457591,
+    "hi": 0.2273085736397131,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 24.934546814611643,
+    "lo": 14.407304750684919,
+    "hi": 37.637544266378434,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 12.217927939159706,
+    "lo": 7.9059337169014885,
+    "hi": 16.56473340359269,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 10.846527864356066,
+    "lo": 7.148088135694261,
+    "hi": 15.00028102849573,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.22580645161290322,
+    "lo": 0.16239092495636998,
+    "hi": 0.3136263736263736,
+    "dropped": 0
+   }
+  },
+  "Length + surface features | relabelled": {
+   "auprc_fold": {
+    "point": 0.1639224096902815,
+    "lo": 0.1254504779221558,
+    "hi": 0.21989425574977614,
+    "dropped": 0
+   },
+   "top1_per_100": {
+    "point": 32.88672350791717,
+    "lo": 18.419483059821246,
+    "hi": 49.126321537103514,
+    "dropped": 0
+   },
+   "top5_per_100": {
+    "point": 14.616321559074299,
+    "lo": 9.563380679798508,
+    "hi": 20.033146169697492,
+    "dropped": 0
+   },
+   "top10_per_100": {
+    "point": 12.911084043848964,
+    "lo": 8.678074330866343,
+    "hi": 17.39004548369497,
+    "dropped": 0
+   },
+   "top5_recall": {
+    "point": 0.14925373134328357,
+    "lo": 0.10031019636729077,
+    "hi": 0.23183453539080842,
+    "dropped": 0
+   }
+  }
+ },
+ "differences": {
+  "CodeBERT CE | Length-only | auprc_fold | all": {
+   "diff": {
+    "point": 0.04860819690143421,
+    "lo": 0.01589977571922583,
+    "hi": 0.10676737660206778,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "CodeBERT CE | Length-only | top1_per_100 | all": {
+   "diff": {
+    "point": 13.281003293183561,
+    "lo": 2.053136651947213,
+    "hi": 24.644181207177766,
+    "dropped": 0
+   },
+   "k_ahead": 2,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length-only | top5_per_100 | all": {
+   "diff": {
+    "point": 6.577344701583433,
+    "lo": 1.677008594824214,
+    "hi": 11.131680570299753,
+    "dropped": 0
+   },
+   "k_ahead": 2,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length-only | top10_per_100 | all": {
+   "diff": {
+    "point": 1.4018802959119636,
+    "lo": -0.477347314604343,
+    "hi": 4.262374255733149,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | auprc_fold | all": {
+   "diff": {
+    "point": -0.012826058121367029,
+    "lo": -0.0795130396095423,
+    "hi": 0.051906013674322814,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | top1_per_100 | all": {
+   "diff": {
+    "point": -2.553345062480261,
+    "lo": -16.73894902451979,
+    "hi": 10.66071771654818,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | top5_per_100 | all": {
+   "diff": {
+    "point": 3.1668696711327637,
+    "lo": -1.5960944175144203,
+    "hi": 7.909709379709429,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | top10_per_100 | all": {
+   "diff": {
+    "point": 0.3056561789813923,
+    "lo": -1.874448148222313,
+    "hi": 3.0913716703706715,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length-only | auprc_fold | without": {
+   "diff": {
+    "point": 0.06701469432176738,
+    "lo": 0.025790482904029847,
+    "hi": 0.12124926732589325,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "CodeBERT CE | Length-only | top1_per_100 | without": {
+   "diff": {
+    "point": 14.07601342771521,
+    "lo": 2.3699412583690482,
+    "hi": 25.839154110736015,
+    "dropped": 0
+   },
+   "k_ahead": 2,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length-only | top5_per_100 | without": {
+   "diff": {
+    "point": 6.981673108091261,
+    "lo": 1.6177507958783142,
+    "hi": 11.249974939595687,
+    "dropped": 0
+   },
+   "k_ahead": 2,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length-only | top10_per_100 | without": {
+   "diff": {
+    "point": 1.480468737512746,
+    "lo": -0.4774271612427908,
+    "hi": 4.320488279840292,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | auprc_fold | without": {
+   "diff": {
+    "point": -0.007978651252762814,
+    "lo": -0.0883517016320742,
+    "hi": 0.057749177854869216,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | top1_per_100 | without": {
+   "diff": {
+    "point": -2.131442001782357,
+    "lo": -17.200657960193134,
+    "hi": 11.118318711686209,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | top5_per_100 | without": {
+   "diff": {
+    "point": 3.4908365540456305,
+    "lo": -1.6282652015178063,
+    "hi": 7.862535098100352,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | top10_per_100 | without": {
+   "diff": {
+    "point": 0.35841413085522156,
+    "lo": -1.853236295883213,
+    "hi": 3.048821787119748,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length-only | auprc_fold | relabelled": {
+   "diff": {
+    "point": 0.017255525693429544,
+    "lo": -0.015649147433943193,
+    "hi": 0.0745754067656309,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length-only | top1_per_100 | relabelled": {
+   "diff": {
+    "point": 3.5367889204673624,
+    "lo": -12.748822231562729,
+    "hi": 20.869574817542887,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length-only | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 4.790905399918799,
+    "lo": -0.49047076989582283,
+    "hi": 9.973978045068026,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length-only | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 1.1364664568075042,
+    "lo": -1.0180747005602737,
+    "hi": 4.457097461672152,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | auprc_fold | relabelled": {
+   "diff": {
+    "point": -0.03031031081511007,
+    "lo": -0.08322793573694846,
+    "hi": 0.024754451769650757,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -9.861505842017408,
+    "lo": -27.55940825664873,
+    "hi": 7.108059673953262,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 1.6240357287860352,
+    "lo": -3.4227182627234902,
+    "hi": 6.327379154311708,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CodeBERT CE | Length + surface features | top10_per_100 | relabelled": {
+   "diff": {
+    "point": -0.08156033978202082,
+    "lo": -2.590667767600228,
+    "hi": 3.1148673997860143,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | auprc_fold | all": {
+   "diff": {
+    "point": 0.040699418391899764,
+    "lo": 0.007655667412748278,
+    "hi": 0.095034326941531,
+    "dropped": 0
+   },
+   "k_ahead": 2,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | top1_per_100 | all": {
+   "diff": {
+    "point": 3.6540803897685734,
+    "lo": -7.457443289249114,
+    "hi": 19.46371547600546,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | top5_per_100 | all": {
+   "diff": {
+    "point": 5.611043442955745,
+    "lo": 0.5705867470897991,
+    "hi": 9.870741248627406,
+    "dropped": 0
+   },
+   "k_ahead": 2,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | top10_per_100 | all": {
+   "diff": {
+    "point": 1.6646366220056823,
+    "lo": -0.22704448760007617,
+    "hi": 4.324489103227462,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | auprc_fold | all": {
+   "diff": {
+    "point": -0.020734836630901476,
+    "lo": -0.09211615143251817,
+    "hi": 0.04612870113500524,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | top1_per_100 | all": {
+   "diff": {
+    "point": -12.180267965895249,
+    "lo": -25.1187788250326,
+    "hi": 4.394071834806729,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | top5_per_100 | all": {
+   "diff": {
+    "point": 2.200568412505076,
+    "lo": -2.8120122792465243,
+    "hi": 6.49859442554866,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | top10_per_100 | all": {
+   "diff": {
+    "point": 0.568412505075111,
+    "lo": -1.5630339069848822,
+    "hi": 3.195083525452162,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | auprc_fold | without": {
+   "diff": {
+    "point": 0.05361773475524101,
+    "lo": 0.013336176544348587,
+    "hi": 0.10699799283019147,
+    "dropped": 0
+   },
+   "k_ahead": 2,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | top1_per_100 | without": {
+   "diff": {
+    "point": 4.986909362922328,
+    "lo": -7.290724709374228,
+    "hi": 20.166839121709945,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | top5_per_100 | without": {
+   "diff": {
+    "point": 5.822216681211819,
+    "lo": 0.577053365991946,
+    "hi": 10.12273993802871,
+    "dropped": 0
+   },
+   "k_ahead": 2,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | top10_per_100 | without": {
+   "diff": {
+    "point": 1.7606560556317437,
+    "lo": -0.12180263894247292,
+    "hi": 4.404209027127543,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | auprc_fold | without": {
+   "diff": {
+    "point": -0.02137561081928918,
+    "lo": -0.10572062811365032,
+    "hi": 0.05478046705540154,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | top1_per_100 | without": {
+   "diff": {
+    "point": -11.22054606657524,
+    "lo": -25.596284454190965,
+    "hi": 5.075787989464099,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | top5_per_100 | without": {
+   "diff": {
+    "point": 2.331380127166188,
+    "lo": -2.72938401655606,
+    "hi": 6.7073309974039645,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | top10_per_100 | without": {
+   "diff": {
+    "point": 0.6386014489742191,
+    "lo": -1.577903992007524,
+    "hi": 3.269923226853342,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | auprc_fold | relabelled": {
+   "diff": {
+    "point": 0.015948243819001465,
+    "lo": -0.015585563054336705,
+    "hi": 0.07073171314612331,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -5.643524157531461,
+    "lo": -21.845003960267857,
+    "hi": 15.794225496627469,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 5.619163621599675,
+    "lo": -0.44428666795384614,
+    "hi": 10.427885759407523,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length-only | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 1.8270401948842885,
+    "lo": -0.5716670528975555,
+    "hi": 5.232035288417331,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | auprc_fold | relabelled": {
+   "diff": {
+    "point": -0.03161759268953815,
+    "lo": -0.08608821957003826,
+    "hi": 0.027358405842272882,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -19.041818920016233,
+    "lo": -36.397751310359105,
+    "hi": 0.7939302575801105,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 1,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 2.4522939504669115,
+    "lo": -3.39083389230501,
+    "hi": 7.301921028220496,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "FlakyLens focal | Length + surface features | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 0.6090133982947634,
+    "lo": -2.0945184822083993,
+    "hi": 4.231371908728028,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | auprc_fold | all": {
+   "diff": {
+    "point": 0.012575901158815461,
+    "lo": -0.006040592480527811,
+    "hi": 0.04423889317594805,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | top1_per_100 | all": {
+   "diff": {
+    "point": 5.278116118554609,
+    "lo": -3.2968743694997458,
+    "hi": 14.05112456618953,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | top5_per_100 | all": {
+   "diff": {
+    "point": 3.004466098254161,
+    "lo": -0.5037504524561177,
+    "hi": 5.98058400034115,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | top10_per_100 | all": {
+   "diff": {
+    "point": -0.1894708350250358,
+    "lo": -1.9093302241262007,
+    "hi": 1.905169606905388,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | auprc_fold | all": {
+   "diff": {
+    "point": -0.04885835386398578,
+    "lo": -0.10731007778798325,
+    "hi": -0.004750006875163059,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 1,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | top1_per_100 | all": {
+   "diff": {
+    "point": -10.556232237109214,
+    "lo": -23.157384762607975,
+    "hi": 1.5950907255512217,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 1,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | top5_per_100 | all": {
+   "diff": {
+    "point": -0.40600893219650835,
+    "lo": -3.992565113273709,
+    "hi": 3.232025369846539,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | top10_per_100 | all": {
+   "diff": {
+    "point": -1.2856949519556071,
+    "lo": -3.1938854245874904,
+    "hi": 0.8408230544375923,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | auprc_fold | without": {
+   "diff": {
+    "point": 0.019926546748111035,
+    "lo": -0.0047421955291981205,
+    "hi": 0.05204122187493881,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | top1_per_100 | without": {
+   "diff": {
+    "point": 6.233636703652911,
+    "lo": -2.792657455882628,
+    "hi": 14.367596255486992,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | top5_per_100 | without": {
+   "diff": {
+    "point": 2.8300710634584227,
+    "lo": -0.9104863931307234,
+    "hi": 5.878200123271688,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | top10_per_100 | without": {
+   "diff": {
+    "point": -0.6773885217969511,
+    "lo": -2.3331057399378605,
+    "hi": 1.391373653863503,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | auprc_fold | without": {
+   "diff": {
+    "point": -0.055066798826419155,
+    "lo": -0.12297487479886796,
+    "hi": -0.005225228306494148,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 1,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | top1_per_100 | without": {
+   "diff": {
+    "point": -9.973818725844657,
+    "lo": -23.139559644484827,
+    "hi": 1.6278685489331015,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 1,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | top5_per_100 | without": {
+   "diff": {
+    "point": -0.6607654905872078,
+    "lo": -4.172954954087442,
+    "hi": 3.0384681112825724,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | top10_per_100 | without": {
+   "diff": {
+    "point": -1.7994431284544756,
+    "lo": -3.6817113637441947,
+    "hi": 0.17341619040559422,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | auprc_fold | relabelled": {
+   "diff": {
+    "point": -0.003215970561739001,
+    "lo": -0.025636029992515408,
+    "hi": 0.02972130586316835,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -4.060089321965082,
+    "lo": -17.107385463492445,
+    "hi": 10.21172640381273,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 1.2992285830288264,
+    "lo": -3.044912412254667,
+    "hi": 5.340856665573951,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length-only | top10_per_100 | relabelled": {
+   "diff": {
+    "point": -0.7984842333197992,
+    "lo": -3.7150196092230714,
+    "hi": 2.480391090154391,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | auprc_fold | relabelled": {
+   "diff": {
+    "point": -0.050781807070278615,
+    "lo": -0.09766004121217,
+    "hi": -0.013317947418936663,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 3,
+   "k_of": 3,
+   "verdict": "behind"
+  },
+  "RLCD Laya-512 | Length + surface features | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -17.458384084449854,
+    "lo": -32.65057504201317,
+    "hi": -2.0247709529196505,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 2,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | top5_per_100 | relabelled": {
+   "diff": {
+    "point": -1.8676410881039374,
+    "lo": -6.107393830556033,
+    "hi": 2.2938668144344994,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "RLCD Laya-512 | Length + surface features | top10_per_100 | relabelled": {
+   "diff": {
+    "point": -2.0165110299093243,
+    "lo": -4.826933197355689,
+    "hi": 1.2266464415070186,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | auprc_fold | all": {
+   "diff": {
+    "point": 0.02154374964452052,
+    "lo": 0.004537629971167284,
+    "hi": 0.05437688456097993,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | top1_per_100 | all": {
+   "diff": {
+    "point": 6.496142915144132,
+    "lo": -2.827166975841845,
+    "hi": 15.30551890926722,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | top5_per_100 | all": {
+   "diff": {
+    "point": 4.120990661794561,
+    "lo": -0.11931356003314421,
+    "hi": 7.422567190546036,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | top10_per_100 | all": {
+   "diff": {
+    "point": 0.12180267965895197,
+    "lo": -1.5030754963723598,
+    "hi": 2.1638091581916354,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | auprc_fold | all": {
+   "diff": {
+    "point": -0.03989050537828072,
+    "lo": -0.08986101819463962,
+    "hi": 0.0014639285986631342,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 2,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | top1_per_100 | all": {
+   "diff": {
+    "point": -9.33820544051969,
+    "lo": -20.709352272372804,
+    "hi": 1.731721636798489,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 1,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | top5_per_100 | all": {
+   "diff": {
+    "point": 0.7105156313438918,
+    "lo": -3.4682949416727538,
+    "hi": 4.504748584236607,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | top10_per_100 | all": {
+   "diff": {
+    "point": -0.9744214372716193,
+    "lo": -2.777263596836605,
+    "hi": 0.9784581722795719,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | auprc_fold | without": {
+   "diff": {
+    "point": 0.027916152909150976,
+    "lo": 0.005408437293786924,
+    "hi": 0.06374205742474168,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | top1_per_100 | without": {
+   "diff": {
+    "point": 7.480364044383492,
+    "lo": -3.2041381619096714,
+    "hi": 15.6888935777878,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | top5_per_100 | without": {
+   "diff": {
+    "point": 3.6612226239454753,
+    "lo": -0.6536377729755075,
+    "hi": 6.9226279683152505,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | top10_per_100 | without": {
+   "diff": {
+    "point": -0.20719421043570208,
+    "lo": -1.8119021970388833,
+    "hi": 1.8352654386374498,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | auprc_fold | without": {
+   "diff": {
+    "point": -0.047077192665379214,
+    "lo": -0.10785985355187033,
+    "hi": 0.0028155427865063022,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 2,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | top1_per_100 | without": {
+   "diff": {
+    "point": -8.727091385114075,
+    "lo": -21.881039676883045,
+    "hi": 2.3697737043033027,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 1,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | top5_per_100 | without": {
+   "diff": {
+    "point": 0.17038606989984473,
+    "lo": -4.118379494489605,
+    "hi": 4.005668682819232,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | top10_per_100 | without": {
+   "diff": {
+    "point": -1.3292488170932266,
+    "lo": -3.223503122445797,
+    "hi": 0.6368966056956344,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | auprc_fold | relabelled": {
+   "diff": {
+    "point": 0.005842063124125649,
+    "lo": -0.015435801558839795,
+    "hi": 0.043569661540873994,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -2.03004466098254,
+    "lo": -15.143409758040892,
+    "hi": 12.910599206768117,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 3.2886723507917157,
+    "lo": -1.9221576928215758,
+    "hi": 7.2907854387351625,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length-only | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 0.40600893219650835,
+    "lo": -1.8518788305219185,
+    "hi": 2.8990652108658272,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | auprc_fold | relabelled": {
+   "diff": {
+    "point": -0.041723773384413965,
+    "lo": -0.08248399037689107,
+    "hi": -0.004186948278406994,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 1,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -15.42833942346731,
+    "lo": -30.922084476580327,
+    "hi": 0.3961353798797145,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 2,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 0.12180267965895197,
+    "lo": -5.276129673544934,
+    "hi": 4.486215065613033,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "CE-only Laya-512 | Length + surface features | top10_per_100 | relabelled": {
+   "diff": {
+    "point": -0.8120178643930167,
+    "lo": -3.291995900900131,
+    "hi": 1.7369340262270225,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length-only | auprc_fold | all": {
+   "diff": {
+    "point": 0.05879076311995253,
+    "lo": 0.02189654193778826,
+    "hi": 0.12389737970650262,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (binary head) | Length-only | top1_per_100 | all": {
+   "diff": {
+    "point": 13.03288672350792,
+    "lo": -0.8490909304062763,
+    "hi": 29.122646965497328,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length-only | top5_per_100 | all": {
+   "diff": {
+    "point": 10.637434023548517,
+    "lo": 4.078918427711703,
+    "hi": 17.36757348345196,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (binary head) | Length-only | top10_per_100 | all": {
+   "diff": {
+    "point": 4.587900933820542,
+    "lo": 1.9697309622296493,
+    "hi": 7.775050595699166,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (binary head) | Length + surface features | auprc_fold | all": {
+   "diff": {
+    "point": -0.0026434919028487103,
+    "lo": -0.07238884002638431,
+    "hi": 0.07035554962637652,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length + surface features | top1_per_100 | all": {
+   "diff": {
+    "point": -2.8014616321559025,
+    "lo": -18.582809389408393,
+    "hi": 15.234229011830957,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length + surface features | top5_per_100 | all": {
+   "diff": {
+    "point": 7.226958993097847,
+    "lo": 0.5649745859966516,
+    "hi": 14.017894650769467,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length + surface features | top10_per_100 | all": {
+   "diff": {
+    "point": 3.491676816889971,
+    "lo": 0.681142054655881,
+    "hi": 6.604717671681548,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (binary head) | Length-only | auprc_fold | without": {
+   "diff": {
+    "point": 0.06792685723149328,
+    "lo": 0.023095220311252784,
+    "hi": 0.14141777264832023,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (binary head) | Length-only | top1_per_100 | without": {
+   "diff": {
+    "point": 14.216847442131073,
+    "lo": -0.7277544469785016,
+    "hi": 30.918186916808686,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length-only | top5_per_100 | without": {
+   "diff": {
+    "point": 10.726010888085444,
+    "lo": 4.125706608583322,
+    "hi": 17.635240924334507,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (binary head) | Length-only | top10_per_100 | without": {
+   "diff": {
+    "point": 4.284586294310769,
+    "lo": 1.7309695255475623,
+    "hi": 7.568078895762982,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (binary head) | Length + surface features | auprc_fold | without": {
+   "diff": {
+    "point": -0.007066488343036914,
+    "lo": -0.08870336938721582,
+    "hi": 0.07703074926827017,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length + surface features | top1_per_100 | without": {
+   "diff": {
+    "point": -1.990607987366495,
+    "lo": -19.405177707530004,
+    "hi": 16.11473933695464,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length + surface features | top5_per_100 | without": {
+   "diff": {
+    "point": 7.235174334039813,
+    "lo": 0.3858981692341612,
+    "hi": 14.131829390277657,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length + surface features | top10_per_100 | without": {
+   "diff": {
+    "point": 3.162531687653244,
+    "lo": 0.3452354069468123,
+    "hi": 6.47133908065621,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length-only | auprc_fold | relabelled": {
+   "diff": {
+    "point": 0.030003148501895435,
+    "lo": -0.0034515037609421837,
+    "hi": 0.10078057614730841,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length-only | top1_per_100 | relabelled": {
+   "diff": {
+    "point": 3.694681282988231,
+    "lo": -13.988128479088752,
+    "hi": 24.418206923069246,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length-only | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 9.581810799837594,
+    "lo": 2.5781089262604757,
+    "hi": 16.55933709628242,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (binary head) | Length-only | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 4.425497360941943,
+    "lo": 1.5411729188016312,
+    "hi": 7.891876564688482,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (binary head) | Length + surface features | auprc_fold | relabelled": {
+   "diff": {
+    "point": -0.017562688006644178,
+    "lo": -0.07129238781892012,
+    "hi": 0.04625279009346415,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length + surface features | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -9.70361347949654,
+    "lo": -28.052620649653374,
+    "hi": 10.458074089730214,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length + surface features | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 6.414941128704831,
+    "lo": -0.49159307032877403,
+    "hi": 13.343616567118243,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (binary head) | Length + surface features | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 3.207470564352418,
+    "lo": 0.33387363445852514,
+    "hi": 6.507323934784801,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length-only | auprc_fold | all": {
+   "diff": {
+    "point": 0.07605713806794297,
+    "lo": 0.04126363444706432,
+    "hi": 0.14561884402209405,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length-only | top1_per_100 | all": {
+   "diff": {
+    "point": 14.616321559074299,
+    "lo": 1.6856962898542711,
+    "hi": 27.82942032099605,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length-only | top5_per_100 | all": {
+   "diff": {
+    "point": 10.312626877791311,
+    "lo": 4.99279437205989,
+    "hi": 16.00298387631078,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length-only | top10_per_100 | all": {
+   "diff": {
+    "point": 4.9939098660170504,
+    "lo": 2.251636508926911,
+    "hi": 8.424127204513566,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length + surface features | auprc_fold | all": {
+   "diff": {
+    "point": 0.014622883045141727,
+    "lo": -0.04745299067409721,
+    "hi": 0.08303033416806782,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length + surface features | top1_per_100 | all": {
+   "diff": {
+    "point": -1.2180267965895233,
+    "lo": -14.707313414711258,
+    "hi": 14.069406205756177,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length + surface features | top5_per_100 | all": {
+   "diff": {
+    "point": 6.902151847340642,
+    "lo": 1.903210010650856,
+    "hi": 12.887296563080081,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length + surface features | top10_per_100 | all": {
+   "diff": {
+    "point": 3.897685749086479,
+    "lo": 1.0892491873524341,
+    "hi": 7.26348019484585,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length-only | auprc_fold | without": {
+   "diff": {
+    "point": 0.08867064998146085,
+    "lo": 0.04632151878946249,
+    "hi": 0.15897796137582001,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length-only | top1_per_100 | without": {
+   "diff": {
+    "point": 14.216847442131073,
+    "lo": 1.146999060233054,
+    "hi": 28.291417469759427,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length-only | top5_per_100 | without": {
+   "diff": {
+    "point": 10.39355026389062,
+    "lo": 4.941835380493396,
+    "hi": 16.17138049510494,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length-only | top10_per_100 | without": {
+   "diff": {
+    "point": 4.696006316751861,
+    "lo": 1.826345043503883,
+    "hi": 8.259933858479585,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length + surface features | auprc_fold | without": {
+   "diff": {
+    "point": 0.013677304406930657,
+    "lo": -0.05872414489393078,
+    "hi": 0.09047343663281024,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length + surface features | top1_per_100 | without": {
+   "diff": {
+    "point": -1.990607987366495,
+    "lo": -16.860994164777413,
+    "hi": 14.274306050974888,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length + surface features | top5_per_100 | without": {
+   "diff": {
+    "point": 6.90271370984499,
+    "lo": 1.6667134165480197,
+    "hi": 12.921688783455865,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length + surface features | top10_per_100 | without": {
+   "diff": {
+    "point": 3.5739517100943363,
+    "lo": 0.6869484845982017,
+    "hi": 7.009131146418364,
+    "dropped": 0
+   },
+   "k_ahead": 2,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length-only | auprc_fold | relabelled": {
+   "diff": {
+    "point": 0.06379278124124955,
+    "lo": 0.029673703984543602,
+    "hi": 0.13159271251949592,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length-only | top1_per_100 | relabelled": {
+   "diff": {
+    "point": 7.308160779537147,
+    "lo": -9.889224034197827,
+    "hi": 27.007934894456934,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length-only | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 10.393828664230611,
+    "lo": 4.551314283975212,
+    "hi": 16.53152362021828,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length-only | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 6.8209500609013425,
+    "lo": 3.175011061554982,
+    "hi": 11.257729235879273,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Kev-4B (six-way head) | Length + surface features | auprc_fold | relabelled": {
+   "diff": {
+    "point": 0.01622694473270994,
+    "lo": -0.03705571108013184,
+    "hi": 0.0817102701432814,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length + surface features | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -6.0901339829476235,
+    "lo": -23.525353641374704,
+    "hi": 12.697052174904913,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length + surface features | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 7.226958993097847,
+    "lo": 1.368709097802611,
+    "hi": 13.322455430462378,
+    "dropped": 0
+   },
+   "k_ahead": 2,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "level"
+  },
+  "Kev-4B (six-way head) | Length + surface features | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 5.602923264311817,
+    "lo": 1.5998059703960772,
+    "hi": 10.045260368483028,
+    "dropped": 0
+   },
+   "k_ahead": 3,
+   "k_behind": 0,
+   "k_of": 3,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length-only | auprc_fold | all": {
+   "diff": {
+    "point": 0.06695051761459282,
+    "lo": 0.028401022311665865,
+    "hi": 0.1265584598978063,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length-only | top1_per_100 | all": {
+   "diff": {
+    "point": 12.180267965895249,
+    "lo": 1.1355829245314741,
+    "hi": 25.21515181018858,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length-only | top5_per_100 | all": {
+   "diff": {
+    "point": 9.987819732034106,
+    "lo": 3.9458690710329276,
+    "hi": 15.641860287412033,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length-only | top10_per_100 | all": {
+   "diff": {
+    "point": 4.019488428745431,
+    "lo": 1.096838021446344,
+    "hi": 7.773621315720581,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | auprc_fold | all": {
+   "diff": {
+    "point": 0.005516262591791582,
+    "lo": -0.06502501068361753,
+    "hi": 0.06669319510709572,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | top1_per_100 | all": {
+   "diff": {
+    "point": -3.6540803897685734,
+    "lo": -17.649362938618886,
+    "hi": 11.1091847062282,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | top5_per_100 | all": {
+   "diff": {
+    "point": 6.577344701583437,
+    "lo": 0.47446267697723987,
+    "hi": 12.211694824400888,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | top10_per_100 | all": {
+   "diff": {
+    "point": 2.92326431181486,
+    "lo": -0.132136847354975,
+    "hi": 6.41912478830728,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length-only | auprc_fold | without": {
+   "diff": {
+    "point": 0.07356544101886334,
+    "lo": 0.02643552949683187,
+    "hi": 0.13673957997920783,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length-only | top1_per_100 | without": {
+   "diff": {
+    "point": 12.467273407305822,
+    "lo": 1.1779630669704404,
+    "hi": 25.594687472472383,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length-only | top5_per_100 | without": {
+   "diff": {
+    "point": 8.727091385114075,
+    "lo": 3.055944321701212,
+    "hi": 14.822209107650155,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length-only | top10_per_100 | without": {
+   "diff": {
+    "point": 3.366163819972572,
+    "lo": 0.7031926430859785,
+    "hi": 7.211723883404359,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | auprc_fold | without": {
+   "diff": {
+    "point": -0.0014279045556668535,
+    "lo": -0.08548793729304495,
+    "hi": 0.06784133517979363,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | top1_per_100 | without": {
+   "diff": {
+    "point": -3.740182022191746,
+    "lo": -17.915288250349864,
+    "hi": 11.068764554679758,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | top5_per_100 | without": {
+   "diff": {
+    "point": 5.236254831068445,
+    "lo": -0.49107384209850746,
+    "hi": 11.279891989713494,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | top10_per_100 | without": {
+   "diff": {
+    "point": 2.2441092133150473,
+    "lo": -0.6275723054590409,
+    "hi": 5.990032771763132,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length-only | auprc_fold | relabelled": {
+   "diff": {
+    "point": 0.037739571164215155,
+    "lo": 0.002887101321080148,
+    "hi": 0.10347845751471363,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length-only | top1_per_100 | relabelled": {
+   "diff": {
+    "point": 3.6540803897685734,
+    "lo": -11.790788199145283,
+    "hi": 21.694288358972425,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length-only | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 9.500609013398293,
+    "lo": 2.551226830845204,
+    "hi": 15.76584783071704,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length-only | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 3.775883069427527,
+    "lo": 0.37076415966919724,
+    "hi": 7.866795498362089,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | auprc_fold | relabelled": {
+   "diff": {
+    "point": -0.009826265344324459,
+    "lo": -0.06717247024140158,
+    "hi": 0.04793653285151931,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -9.744214372716197,
+    "lo": -26.37504809098629,
+    "hi": 7.912068102924168,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 6.333739342265529,
+    "lo": -0.7339606789529954,
+    "hi": 12.672133678697172,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef (six-way P(flaky)) | Length + surface features | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 2.557856272838002,
+    "lo": -1.148798455068925,
+    "hi": 6.432349626993725,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | auprc_fold | all": {
+   "diff": {
+    "point": 0.03373417485846672,
+    "lo": 0.0026058094548231324,
+    "hi": 0.10150246516758869,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | top1_per_100 | all": {
+   "diff": {
+    "point": 3.654080389768575,
+    "lo": -9.182286902869558,
+    "hi": 16.33461021347867,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | top5_per_100 | all": {
+   "diff": {
+    "point": 7.064555420219245,
+    "lo": 0.6638178299758503,
+    "hi": 11.599181149105535,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | top10_per_100 | all": {
+   "diff": {
+    "point": 2.679658952496954,
+    "lo": 0.0,
+    "hi": 5.897811957746254,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | auprc_fold | all": {
+   "diff": {
+    "point": -0.02770008016433452,
+    "lo": -0.08361556383210063,
+    "hi": 0.0396868133957125,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | top1_per_100 | all": {
+   "diff": {
+    "point": -12.180267965895247,
+    "lo": -26.017565250958288,
+    "hi": 1.2219710010184741,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | top5_per_100 | all": {
+   "diff": {
+    "point": 3.654080389768575,
+    "lo": -2.6818503094966344,
+    "hi": 8.186548094952412,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | top10_per_100 | all": {
+   "diff": {
+    "point": 1.5834348355663828,
+    "lo": -1.237569493178376,
+    "hi": 4.500429437728242,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | auprc_fold | without": {
+   "diff": {
+    "point": 0.04879971021402421,
+    "lo": 0.004766880047765784,
+    "hi": 0.1138091486112997,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | top1_per_100 | without": {
+   "diff": {
+    "point": 4.986909362922328,
+    "lo": -9.271604903248502,
+    "hi": 16.987912666853173,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | top5_per_100 | without": {
+   "diff": {
+    "point": 6.482982171799026,
+    "lo": 0.0,
+    "hi": 11.10003788554453,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | top10_per_100 | without": {
+   "diff": {
+    "point": 2.1194364792419886,
+    "lo": -0.30094531250513284,
+    "hi": 5.47065612094069,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | auprc_fold | without": {
+   "diff": {
+    "point": -0.02619363536050598,
+    "lo": -0.10223132000559043,
+    "hi": 0.0471376366248982,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | top1_per_100 | without": {
+   "diff": {
+    "point": -11.22054606657524,
+    "lo": -26.894451448869734,
+    "hi": 2.4164965701096004,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | top5_per_100 | without": {
+   "diff": {
+    "point": 2.992145617753396,
+    "lo": -3.178393240663793,
+    "hi": 7.6713897901251755,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | top10_per_100 | without": {
+   "diff": {
+    "point": 0.9973818725844641,
+    "lo": -1.5030578528183918,
+    "hi": 4.070605606591403,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | auprc_fold | relabelled": {
+   "diff": {
+    "point": 0.008772163499272997,
+    "lo": -0.019652652771106255,
+    "hi": 0.07956372402413865,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -6.0901339829476235,
+    "lo": -22.99915861620164,
+    "hi": 11.575330382345392,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 5.84652862362972,
+    "lo": -1.766775541442679,
+    "hi": 11.903271038068961,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length-only | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 2.557856272838002,
+    "lo": -0.48006328253415226,
+    "hi": 6.085356128899747,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | auprc_fold | relabelled": {
+   "diff": {
+    "point": -0.038793673009266616,
+    "lo": -0.08118277279605832,
+    "hi": 0.02305148459221801,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -19.488428745432394,
+    "lo": -37.537381353084946,
+    "hi": -2.346045542795185,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 1,
+   "k_of": 1,
+   "verdict": "behind"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 2.679658952496956,
+    "lo": -4.569369166303988,
+    "hi": 8.64948193780917,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Clef-flash (six-way P(flaky)) | Length + surface features | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 1.339829476248477,
+    "lo": -1.7235113189590858,
+    "hi": 4.6364344185218105,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length-only | auprc_fold | all": {
+   "diff": {
+    "point": 0.052618429371047645,
+    "lo": 0.01770608728246658,
+    "hi": 0.11811683031230108,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length-only | top1_per_100 | all": {
+   "diff": {
+    "point": 9.700230071728248,
+    "lo": -1.1466127272914406,
+    "hi": 24.06814890299217,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length-only | top5_per_100 | all": {
+   "diff": {
+    "point": 9.432542810059468,
+    "lo": 3.735026737568693,
+    "hi": 15.744573291587338,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length-only | top10_per_100 | all": {
+   "diff": {
+    "point": 4.949617982504705,
+    "lo": 2.127651956802901,
+    "hi": 8.071277887640452,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | auprc_fold | all": {
+   "diff": {
+    "point": -0.008815825651753595,
+    "lo": -0.08010731280965037,
+    "hi": 0.05842776223929283,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | top1_per_100 | all": {
+   "diff": {
+    "point": -6.134118283935575,
+    "lo": -20.15485712549267,
+    "hi": 11.326190212943953,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | top5_per_100 | all": {
+   "diff": {
+    "point": 6.022067779608799,
+    "lo": 0.3597592202143346,
+    "hi": 12.569218166716865,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | top10_per_100 | all": {
+   "diff": {
+    "point": 3.8533938655741338,
+    "lo": 0.8343134924110656,
+    "hi": 6.859528413250527,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length-only | auprc_fold | without": {
+   "diff": {
+    "point": 0.05797963529436409,
+    "lo": 0.01673042930455937,
+    "hi": 0.12645896428239725,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length-only | top1_per_100 | without": {
+   "diff": {
+    "point": 10.717353059330367,
+    "lo": -0.5754308421149953,
+    "hi": 24.639019221343858,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length-only | top5_per_100 | without": {
+   "diff": {
+    "point": 9.461527127653547,
+    "lo": 3.441460282013842,
+    "hi": 15.761810653155159,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length-only | top10_per_100 | without": {
+   "diff": {
+    "point": 4.523353469868866,
+    "lo": 1.7643616209573267,
+    "hi": 7.712252581768473,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | auprc_fold | without": {
+   "diff": {
+    "point": -0.0170137102801661,
+    "lo": -0.09828783288553221,
+    "hi": 0.06400359859357468,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | top1_per_100 | without": {
+   "diff": {
+    "point": -5.4901023701672,
+    "lo": -20.39536684690261,
+    "hi": 12.065529153199128,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | top5_per_100 | without": {
+   "diff": {
+    "point": 5.970690573607916,
+    "lo": 0.340949197129714,
+    "hi": 12.336791602915586,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | top10_per_100 | without": {
+   "diff": {
+    "point": 3.4012988632113412,
+    "lo": 0.37977732689298943,
+    "hi": 6.419488463979427,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length-only | auprc_fold | relabelled": {
+   "diff": {
+    "point": 0.029087299515257528,
+    "lo": -0.006090498605763468,
+    "hi": 0.09291550875538733,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length-only | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -0.04398430098795103,
+    "lo": -15.43621928811678,
+    "hi": 18.656356788396156,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length-only | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 8.214516013469943,
+    "lo": 1.8654278218797054,
+    "hi": 14.93920176191784,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length-only | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 4.096999224892038,
+    "lo": 0.8150662102990754,
+    "hi": 7.830544680280432,
+    "dropped": 0
+   },
+   "k_ahead": 1,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "ahead"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | auprc_fold | relabelled": {
+   "diff": {
+    "point": -0.018478536993282085,
+    "lo": -0.0730082427354722,
+    "hi": 0.045782226731769696,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | top1_per_100 | relabelled": {
+   "diff": {
+    "point": -13.442279063472721,
+    "lo": -30.05729599610482,
+    "hi": 6.121778853848118,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | top5_per_100 | relabelled": {
+   "diff": {
+    "point": 5.047646342337179,
+    "lo": -1.3726282461645758,
+    "hi": 11.790315772096742,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  },
+  "Jev (six-way P(flaky)) | Length + surface features | top10_per_100 | relabelled": {
+   "diff": {
+    "point": 2.8789724283025127,
+    "lo": -0.5434350431276497,
+    "hi": 6.616776889491991,
+    "dropped": 0
+   },
+   "k_ahead": 0,
+   "k_behind": 0,
+   "k_of": 1,
+   "verdict": "level"
+  }
+ },
+ "brier_skill_platt": {
+  "CodeBERT CE | all": 0.0036931373584981144,
+  "CodeBERT CE | without": 0.008640493194241797,
+  "CodeBERT CE | relabelled": -0.002057083707373527,
+  "FlakyLens focal | all": -0.005142365568484575,
+  "FlakyLens focal | without": -0.0007196829534474128,
+  "FlakyLens focal | relabelled": -0.010776872042555397,
+  "RLCD Laya-512 | all": 0.0065245686197801245,
+  "RLCD Laya-512 | without": 0.0069245717565821945,
+  "RLCD Laya-512 | relabelled": 0.003957529126890291,
+  "CE-only Laya-512 | all": 0.007851368367215747,
+  "CE-only Laya-512 | without": 0.008460043378465213,
+  "CE-only Laya-512 | relabelled": 0.004189280295334903,
+  "Kev-4B (binary head) | all": 0.03395151582375348,
+  "Kev-4B (binary head) | without": 0.044309442641215724,
+  "Kev-4B (binary head) | relabelled": 0.01705056515228398,
+  "Clef (six-way P(flaky)) | all": 0.025463339197968282,
+  "Clef (six-way P(flaky)) | without": 0.02744551658767902,
+  "Clef (six-way P(flaky)) | relabelled": 0.01927723306769713,
+  "Clef-flash (six-way P(flaky)) | all": 0.01886923964982934,
+  "Clef-flash (six-way P(flaky)) | without": 0.022042917528133477,
+  "Clef-flash (six-way P(flaky)) | relabelled": 0.01053385312665589,
+  "Jev (six-way P(flaky)) | all": 0.0235303213159771,
+  "Jev (six-way P(flaky)) | without": 0.031037334249691795,
+  "Jev (six-way P(flaky)) | relabelled": 0.014854610806420365
+ },
+ "verdict_changes": [
+  {
+   "model": "CodeBERT CE",
+   "baseline": "Length-only",
+   "stat": "auprc_fold",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "RLCD Laya-512",
+   "baseline": "Length + surface features",
+   "stat": "auprc_fold",
+   "arm": "relabelled",
+   "all": "level",
+   "now": "behind"
+  },
+  {
+   "model": "Kev-4B (binary head)",
+   "baseline": "Length-only",
+   "stat": "auprc_fold",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Kev-4B (binary head)",
+   "baseline": "Length + surface features",
+   "stat": "top10_per_100",
+   "arm": "without",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Kev-4B (binary head)",
+   "baseline": "Length + surface features",
+   "stat": "top10_per_100",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Kev-4B (six-way head)",
+   "baseline": "Length + surface features",
+   "stat": "top5_per_100",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Kev-4B (six-way head)",
+   "baseline": "Length + surface features",
+   "stat": "top10_per_100",
+   "arm": "without",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Clef (six-way P(flaky))",
+   "baseline": "Length-only",
+   "stat": "top1_per_100",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Clef (six-way P(flaky))",
+   "baseline": "Length + surface features",
+   "stat": "top5_per_100",
+   "arm": "without",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Clef (six-way P(flaky))",
+   "baseline": "Length + surface features",
+   "stat": "top5_per_100",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Clef-flash (six-way P(flaky))",
+   "baseline": "Length-only",
+   "stat": "auprc_fold",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Clef-flash (six-way P(flaky))",
+   "baseline": "Length-only",
+   "stat": "top5_per_100",
+   "arm": "without",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Clef-flash (six-way P(flaky))",
+   "baseline": "Length-only",
+   "stat": "top5_per_100",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Clef-flash (six-way P(flaky))",
+   "baseline": "Length + surface features",
+   "stat": "top1_per_100",
+   "arm": "relabelled",
+   "all": "level",
+   "now": "behind"
+  },
+  {
+   "model": "Jev (six-way P(flaky))",
+   "baseline": "Length-only",
+   "stat": "auprc_fold",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Jev (six-way P(flaky))",
+   "baseline": "Length + surface features",
+   "stat": "top5_per_100",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  },
+  {
+   "model": "Jev (six-way P(flaky))",
+   "baseline": "Length + surface features",
+   "stat": "top10_per_100",
+   "arm": "relabelled",
+   "all": "ahead",
+   "now": "level"
+  }
+ ]
+}

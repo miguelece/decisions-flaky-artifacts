@@ -1,0 +1,900 @@
+{
+ "sesoi": {
+  "fb_auprc": 0.03,
+  "idoft_auprc": 0.02,
+  "fb_macro_f1": 0.12,
+  "rf_macro_f1": 0.05,
+  "brier_skill": 0.04,
+  "fb_topk": 0.11,
+  "rf_topk": 0.03,
+  "per_100": 5.0
+ },
+ "sesoi_status": "approved, 2026-11-02 (rerun noise, per metric and dataset)",
+ "rows": [
+  {
+   "id": "surface_auprc",
+   "claim": "no model beats a slightly richer surface baseline (AUPRC)",
+   "where": "the report, finding 1",
+   "what": "CodeBERT CE \u2212 Length + surface features, FlakeBench",
+   "point": -0.012826058121367029,
+   "ci90": [
+    -0.06819184913627058,
+    0.03892117433719527
+   ],
+   "ci95": [
+    -0.0795130396095423,
+    0.051906013674322814
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "fb_auprc",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.068 or above +0.039 (90% interval), not one of the size that would matter (0.03).",
+   "nd": 3
+  },
+  {
+   "id": "surface_top1",
+   "claim": "at the top 1% no model can be told apart from the surface baseline",
+   "where": "the report, usefulness in absolute terms",
+   "what": "CodeBERT CE \u2212 Length + surface features, FlakeBench",
+   "point": -2.553345062480261,
+   "ci90": [
+    -14.693648593311348,
+    9.051780491728747
+   ],
+   "ci95": [
+    -16.73894902451979,
+    10.66071771654818
+   ],
+   "sesoi": 5.0,
+   "sesoi_key": "per_100",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -14.7 per 100 or above +9.1 per 100 (90% interval), not one of the size that would matter (5 per 100).",
+   "nd": 1
+  },
+  {
+   "id": "surface_auprc",
+   "claim": "no model beats a slightly richer surface baseline (AUPRC)",
+   "where": "the report, finding 1",
+   "what": "FlakyLens focal \u2212 Length + surface features, FlakeBench",
+   "point": -0.020734836630901476,
+   "ci90": [
+    -0.07690681402609002,
+    0.03559357568785719
+   ],
+   "ci95": [
+    -0.09211615143251817,
+    0.04612870113500524
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "fb_auprc",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.077 or above +0.036 (90% interval), not one of the size that would matter (0.03).",
+   "nd": 3
+  },
+  {
+   "id": "surface_top1",
+   "claim": "at the top 1% no model can be told apart from the surface baseline",
+   "where": "the report, usefulness in absolute terms",
+   "what": "FlakyLens focal \u2212 Length + surface features, FlakeBench",
+   "point": -12.180267965895249,
+   "ci90": [
+    -22.324398007649958,
+    1.293571857403606
+   ],
+   "ci95": [
+    -25.1187788250326,
+    4.394071834806729
+   ],
+   "sesoi": 5.0,
+   "sesoi_key": "per_100",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -22.3 per 100 or above +1.3 per 100 (90% interval), not one of the size that would matter (5 per 100).",
+   "nd": 1
+  },
+  {
+   "id": "surface_auprc",
+   "claim": "no model beats a slightly richer surface baseline (AUPRC)",
+   "where": "the report, finding 1",
+   "what": "RLCD Laya-512 \u2212 Length + surface features, FlakeBench",
+   "point": -0.04885835386398578,
+   "ci90": [
+    -0.09389904924941059,
+    -0.012887766334063713
+   ],
+   "ci95": [
+    -0.10731007778798325,
+    -0.004750006875163059
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "fb_auprc",
+   "verdict": "different",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "surface_top1",
+   "claim": "at the top 1% no model can be told apart from the surface baseline",
+   "where": "the report, usefulness in absolute terms",
+   "what": "RLCD Laya-512 \u2212 Length + surface features, FlakeBench",
+   "point": -10.556232237109214,
+   "ci90": [
+    -21.245835064736276,
+    -0.6855987845116812
+   ],
+   "ci95": [
+    -23.157384762607975,
+    1.5950907255512217
+   ],
+   "sesoi": 5.0,
+   "sesoi_key": "per_100",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -21.2 per 100 or above -0.7 per 100 (90% interval), not one of the size that would matter (5 per 100).",
+   "nd": 1
+  },
+  {
+   "id": "surface_auprc",
+   "claim": "no model beats a slightly richer surface baseline (AUPRC)",
+   "where": "the report, finding 1",
+   "what": "CE-only Laya-512 \u2212 Length + surface features, FlakeBench",
+   "point": -0.03989050537828072,
+   "ci90": [
+    -0.08147068266978046,
+    -0.00438404899053797
+   ],
+   "ci95": [
+    -0.08986101819463962,
+    0.0014639285986631342
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "fb_auprc",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.081 or above -0.004 (90% interval), not one of the size that would matter (0.03).",
+   "nd": 3
+  },
+  {
+   "id": "surface_top1",
+   "claim": "at the top 1% no model can be told apart from the surface baseline",
+   "where": "the report, usefulness in absolute terms",
+   "what": "CE-only Laya-512 \u2212 Length + surface features, FlakeBench",
+   "point": -9.33820544051969,
+   "ci90": [
+    -18.78703159724918,
+    0.4047290437210472
+   ],
+   "ci95": [
+    -20.709352272372804,
+    1.731721636798489
+   ],
+   "sesoi": 5.0,
+   "sesoi_key": "per_100",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -18.8 per 100 or above +0.4 per 100 (90% interval), not one of the size that would matter (5 per 100).",
+   "nd": 1
+  },
+  {
+   "id": "surface_auprc",
+   "claim": "no model beats a slightly richer surface baseline (AUPRC)",
+   "where": "the report, finding 1",
+   "what": "Kev-4B (binary head) \u2212 Length + surface features, FlakeBench",
+   "point": -0.0026434919028487103,
+   "ci90": [
+    -0.060346415326169495,
+    0.059433780254544655
+   ],
+   "ci95": [
+    -0.07238884002638431,
+    0.07035554962637652
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "fb_auprc",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.060 or above +0.059 (90% interval), not one of the size that would matter (0.03).",
+   "nd": 3
+  },
+  {
+   "id": "surface_top1",
+   "claim": "at the top 1% no model can be told apart from the surface baseline",
+   "where": "the report, usefulness in absolute terms",
+   "what": "Kev-4B (binary head) \u2212 Length + surface features, FlakeBench",
+   "point": -2.8014616321559025,
+   "ci90": [
+    -16.170498735952794,
+    12.305679596122241
+   ],
+   "ci95": [
+    -18.582809389408393,
+    15.234229011830957
+   ],
+   "sesoi": 5.0,
+   "sesoi_key": "per_100",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -16.2 per 100 or above +12.3 per 100 (90% interval), not one of the size that would matter (5 per 100).",
+   "nd": 1
+  },
+  {
+   "id": "surface_auprc",
+   "claim": "no model beats a slightly richer surface baseline (AUPRC)",
+   "where": "the report, finding 1",
+   "what": "Kev-4B (six-way head) \u2212 Length + surface features, FlakeBench",
+   "point": 0.014622883045141727,
+   "ci90": [
+    -0.038225160067961395,
+    0.07207039932126368
+   ],
+   "ci95": [
+    -0.04745299067409721,
+    0.08303033416806782
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "fb_auprc",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.038 or above +0.072 (90% interval), not one of the size that would matter (0.03).",
+   "nd": 3
+  },
+  {
+   "id": "surface_top1",
+   "claim": "at the top 1% no model can be told apart from the surface baseline",
+   "where": "the report, usefulness in absolute terms",
+   "what": "Kev-4B (six-way head) \u2212 Length + surface features, FlakeBench",
+   "point": -1.2180267965895233,
+   "ci90": [
+    -12.680512392181555,
+    11.732580790417646
+   ],
+   "ci95": [
+    -14.707313414711258,
+    14.069406205756177
+   ],
+   "sesoi": 5.0,
+   "sesoi_key": "per_100",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -12.7 per 100 or above +11.7 per 100 (90% interval), not one of the size that would matter (5 per 100).",
+   "nd": 1
+  },
+  {
+   "id": "surface_auprc",
+   "claim": "no model beats a slightly richer surface baseline (AUPRC)",
+   "where": "the report, finding 1",
+   "what": "Clef (six-way P(flaky)) \u2212 Length + surface features, FlakeBench",
+   "point": 0.005516262591791582,
+   "ci90": [
+    -0.0553449756337108,
+    0.05816522502843274
+   ],
+   "ci95": [
+    -0.06502501068361753,
+    0.06669319510709572
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "fb_auprc",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.055 or above +0.058 (90% interval), not one of the size that would matter (0.03).",
+   "nd": 3
+  },
+  {
+   "id": "surface_top1",
+   "claim": "at the top 1% no model can be told apart from the surface baseline",
+   "where": "the report, usefulness in absolute terms",
+   "what": "Clef (six-way P(flaky)) \u2212 Length + surface features, FlakeBench",
+   "point": -3.6540803897685734,
+   "ci90": [
+    -15.776146219707515,
+    8.53629940520184
+   ],
+   "ci95": [
+    -17.649362938618886,
+    11.1091847062282
+   ],
+   "sesoi": 5.0,
+   "sesoi_key": "per_100",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -15.8 per 100 or above +8.5 per 100 (90% interval), not one of the size that would matter (5 per 100).",
+   "nd": 1
+  },
+  {
+   "id": "surface_auprc",
+   "claim": "no model beats a slightly richer surface baseline (AUPRC)",
+   "where": "the report, finding 1",
+   "what": "Clef-flash (six-way P(flaky)) \u2212 Length + surface features, FlakeBench",
+   "point": -0.02770008016433452,
+   "ci90": [
+    -0.07664594214942154,
+    0.0279101101160844
+   ],
+   "ci95": [
+    -0.08361556383210063,
+    0.0396868133957125
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "fb_auprc",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.077 or above +0.028 (90% interval), not one of the size that would matter (0.03).",
+   "nd": 3
+  },
+  {
+   "id": "surface_top1",
+   "claim": "at the top 1% no model can be told apart from the surface baseline",
+   "where": "the report, usefulness in absolute terms",
+   "what": "Clef-flash (six-way P(flaky)) \u2212 Length + surface features, FlakeBench",
+   "point": -12.180267965895247,
+   "ci90": [
+    -23.67279290942278,
+    -0.8075350024062182
+   ],
+   "ci95": [
+    -26.017565250958288,
+    1.2219710010184741
+   ],
+   "sesoi": 5.0,
+   "sesoi_key": "per_100",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -23.7 per 100 or above -0.8 per 100 (90% interval), not one of the size that would matter (5 per 100).",
+   "nd": 1
+  },
+  {
+   "id": "surface_auprc",
+   "claim": "no model beats a slightly richer surface baseline (AUPRC)",
+   "where": "the report, finding 1",
+   "what": "Jev (six-way P(flaky)) \u2212 Length + surface features, FlakeBench",
+   "point": -0.008815825651753595,
+   "ci90": [
+    -0.06695185446326922,
+    0.04922089856354437
+   ],
+   "ci95": [
+    -0.08010731280965037,
+    0.05842776223929283
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "fb_auprc",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.067 or above +0.049 (90% interval), not one of the size that would matter (0.03).",
+   "nd": 3
+  },
+  {
+   "id": "surface_top1",
+   "claim": "at the top 1% no model can be told apart from the surface baseline",
+   "where": "the report, usefulness in absolute terms",
+   "what": "Jev (six-way P(flaky)) \u2212 Length + surface features, FlakeBench",
+   "point": -6.134118283935575,
+   "ci90": [
+    -18.469683431685024,
+    7.528582264004323
+   ],
+   "ci95": [
+    -20.15485712549267,
+    11.326190212943953
+   ],
+   "sesoi": 5.0,
+   "sesoi_key": "per_100",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -18.5 per 100 or above +7.5 per 100 (90% interval), not one of the size that would matter (5 per 100).",
+   "nd": 1
+  },
+  {
+   "id": "reproflake_top1",
+   "claim": "on ReproFlake no first guess clearly beats always naming the most common cause",
+   "where": "the report, usefulness in absolute terms",
+   "what": "Kev-4B top-1 \u2212 always ID, raw",
+   "point": 0.006730428622033213,
+   "ci90": [
+    -0.05256001510656829,
+    0.058877284048108144
+   ],
+   "ci95": [
+    -0.06518660685066006,
+    0.06826714502226008
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "rf_topk",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.053 or above +0.059 (90% interval), not one of the size that would matter (0.03).",
+   "nd": 3
+  },
+  {
+   "id": "reproflake_top1",
+   "claim": "on ReproFlake no first guess clearly beats always naming the most common cause",
+   "where": "the report, usefulness in absolute terms",
+   "what": "Kev-4B top-1 \u2212 always ID, bcts",
+   "point": 0.005667729365922747,
+   "ci90": [
+    -0.04617313915857614,
+    0.053820856812329704
+   ],
+   "ci95": [
+    -0.05652883880018724,
+    0.06283174816568678
+   ],
+   "sesoi": 0.03,
+   "sesoi_key": "rf_topk",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.046 or above +0.054 (90% interval), not one of the size that would matter (0.03).",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (FlakeBench flaky-only macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Kev-4B \u2212 Jev, raw",
+   "point": -0.019095236266546745,
+   "ci90": [
+    -0.05770338343157346,
+    0.028700024223809982
+   ],
+   "ci95": [
+    -0.06289200396393364,
+    0.03681831327779505
+   ],
+   "sesoi": 0.12,
+   "sesoi_key": "fb_macro_f1",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (FlakeBench flaky-only macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Kev-4B \u2212 Clef, raw",
+   "point": -0.048485969071296986,
+   "ci90": [
+    -0.08811803535377875,
+    0.0021640642747419044
+   ],
+   "ci95": [
+    -0.09552983237352905,
+    0.014620575287475146
+   ],
+   "sesoi": 0.12,
+   "sesoi_key": "fb_macro_f1",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (FlakeBench flaky-only macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Jev \u2212 Clef, raw",
+   "point": -0.02939073280475024,
+   "ci90": [
+    -0.07485862051989225,
+    0.011626355631538257
+   ],
+   "ci95": [
+    -0.08255388416532643,
+    0.022464532710904574
+   ],
+   "sesoi": 0.12,
+   "sesoi_key": "fb_macro_f1",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "hosted_top1",
+   "claim": "the zero-shot Clef and Jev are level with Kev-4B on the first guess (FlakeBench)",
+   "where": "the report, usefulness in absolute terms (the sentence that names Jev)",
+   "what": "Kev-4B \u2212 Clef, raw",
+   "point": -0.04227053140096615,
+   "ci90": [
+    -0.08785781535449527,
+    0.0012628663056420072
+   ],
+   "ci95": [
+    -0.09565714996578964,
+    0.009177512267975196
+   ],
+   "sesoi": 0.11,
+   "sesoi_key": "fb_topk",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "hosted_top1",
+   "claim": "the zero-shot Clef and Jev are level with Kev-4B on the first guess (FlakeBench)",
+   "where": "the report, usefulness in absolute terms (the sentence that names Jev)",
+   "what": "Kev-4B \u2212 Jev, raw",
+   "point": -0.02487922705314005,
+   "ci90": [
+    -0.06488606301106299,
+    0.016080455635491746
+   ],
+   "ci95": [
+    -0.07229327319462626,
+    0.02364525788862086
+   ],
+   "sesoi": 0.11,
+   "sesoi_key": "fb_topk",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (ReproFlake ID/OD/TD macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Kev-4B \u2212 Jev, raw",
+   "point": 0.02098770594173227,
+   "ci90": [
+    -0.05327908507813236,
+    0.10699163981545767
+   ],
+   "ci95": [
+    -0.0666152395352462,
+    0.12140683348814829
+   ],
+   "sesoi": 0.05,
+   "sesoi_key": "rf_macro_f1",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.053 or above +0.107 (90% interval), not one of the size that would matter (0.05).",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (ReproFlake ID/OD/TD macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Kev-4B \u2212 Clef, raw",
+   "point": -0.02802648319882728,
+   "ci90": [
+    -0.0872195361679649,
+    0.04320192877261872
+   ],
+   "ci95": [
+    -0.10259315375621304,
+    0.06264690824598225
+   ],
+   "sesoi": 0.05,
+   "sesoi_key": "rf_macro_f1",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.087 or above +0.043 (90% interval), not one of the size that would matter (0.05).",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (ReproFlake ID/OD/TD macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Jev \u2212 Clef, raw",
+   "point": -0.04901418914055955,
+   "ci90": [
+    -0.08572264877653188,
+    -0.0041806037150361065
+   ],
+   "ci95": [
+    -0.09539095020138982,
+    0.004130921057790773
+   ],
+   "sesoi": 0.05,
+   "sesoi_key": "rf_macro_f1",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.086 or above -0.004 (90% interval), not one of the size that would matter (0.05).",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (FlakeBench flaky-only macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Kev-4B \u2212 Jev, BCTS",
+   "point": 0.000985266404209706,
+   "ci90": [
+    -0.0486664675406858,
+    0.07786075951839545
+   ],
+   "ci95": [
+    -0.05795905376257353,
+    0.08917718867451299
+   ],
+   "sesoi": 0.12,
+   "sesoi_key": "fb_macro_f1",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (FlakeBench flaky-only macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Kev-4B \u2212 Clef, BCTS",
+   "point": 0.024283272307976445,
+   "ci90": [
+    -0.025316423622616917,
+    0.09689807293678683
+   ],
+   "ci95": [
+    -0.034933373446885595,
+    0.10987062319232972
+   ],
+   "sesoi": 0.12,
+   "sesoi_key": "fb_macro_f1",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (FlakeBench flaky-only macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Jev \u2212 Clef, BCTS",
+   "point": 0.02329800590376674,
+   "ci90": [
+    -0.040978244870933725,
+    0.09090219462517783
+   ],
+   "ci95": [
+    -0.05203738804328957,
+    0.10030664608747279
+   ],
+   "sesoi": 0.12,
+   "sesoi_key": "fb_macro_f1",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "hosted_top1",
+   "claim": "the zero-shot Clef and Jev are level with Kev-4B on the first guess (FlakeBench)",
+   "where": "the report, usefulness in absolute terms (the sentence that names Jev)",
+   "what": "Kev-4B \u2212 Clef, BCTS",
+   "point": 0.032608695652173836,
+   "ci90": [
+    -0.0320734558942106,
+    0.10499441217673255
+   ],
+   "ci95": [
+    -0.044120672960542194,
+    0.12190592334494779
+   ],
+   "sesoi": 0.11,
+   "sesoi_key": "fb_topk",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "hosted_top1",
+   "claim": "the zero-shot Clef and Jev are level with Kev-4B on the first guess (FlakeBench)",
+   "where": "the report, usefulness in absolute terms (the sentence that names Jev)",
+   "what": "Kev-4B \u2212 Jev, BCTS",
+   "point": -0.018115942028985588,
+   "ci90": [
+    -0.10170956916646577,
+    0.0820663650075414
+   ],
+   "ci95": [
+    -0.11954779486484655,
+    0.08994708994709
+   ],
+   "sesoi": 0.11,
+   "sesoi_key": "fb_topk",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (ReproFlake ID/OD/TD macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Kev-4B \u2212 Jev, BCTS",
+   "point": 0.00011794963529077052,
+   "ci90": [
+    -0.04017574668536922,
+    0.07036488002913843
+   ],
+   "ci95": [
+    -0.044067717921609066,
+    0.09068312282510144
+   ],
+   "sesoi": 0.05,
+   "sesoi_key": "rf_macro_f1",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.040 or above +0.070 (90% interval), not one of the size that would matter (0.05).",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (ReproFlake ID/OD/TD macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Kev-4B \u2212 Clef, BCTS",
+   "point": 0.029549947997328352,
+   "ci90": [
+    -0.0466994332644831,
+    0.09051553158105685
+   ],
+   "ci95": [
+    -0.05661599479792866,
+    0.09922900276355998
+   ],
+   "sesoi": 0.05,
+   "sesoi_key": "rf_macro_f1",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.047 or above +0.091 (90% interval), not one of the size that would matter (0.05).",
+   "nd": 3
+  },
+  {
+   "id": "top_models",
+   "claim": "Kev-4B, Jev and Clef cannot be told apart (ReproFlake ID/OD/TD macro-F1)",
+   "where": "the proposed wording for finding 2 (`top_pairs.py`)",
+   "what": "Jev \u2212 Clef, BCTS",
+   "point": 0.02943199836203758,
+   "ci90": [
+    -0.06531452520808037,
+    0.08672791973580703
+   ],
+   "ci95": [
+    -0.07765159909605013,
+    0.0970204736882096
+   ],
+   "sesoi": 0.05,
+   "sesoi_key": "rf_macro_f1",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.065 or above +0.087 (90% interval), not one of the size that would matter (0.05).",
+   "nd": 3
+  },
+  {
+   "id": "context",
+   "claim": "adding context: neither model improves in a way that holds across projects and seeds",
+   "where": "the report, more context (the context experiment's summary)",
+   "what": "Kev-4B: with context \u2212 test only, ReproFlake ID/OD/TD macro-F1 (bcts)",
+   "point": 0.1341173770878089,
+   "ci90": [
+    -0.06555554644695903,
+    0.2231694131619616
+   ],
+   "ci95": [
+    -0.08611347823676795,
+    0.2343222112235504
+   ],
+   "sesoi": 0.05,
+   "sesoi_key": "rf_macro_f1",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.066 or above +0.223 (90% interval), not one of the size that would matter (0.05).",
+   "nd": 3
+  },
+  {
+   "id": "context",
+   "claim": "adding context: neither model improves in a way that holds across projects and seeds",
+   "where": "the report, more context (the context experiment's summary)",
+   "what": "Jev: with context \u2212 test only, ReproFlake ID/OD/TD macro-F1 (bcts)",
+   "point": 0.039261849410611505,
+   "ci90": [
+    -0.020949681366311534,
+    0.0899346614250999
+   ],
+   "ci95": [
+    -0.03203143423684481,
+    0.09814956084798819
+   ],
+   "sesoi": 0.05,
+   "sesoi_key": "rf_macro_f1",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.021 or above +0.090 (90% interval), not one of the size that would matter (0.05).",
+   "nd": 3
+  },
+  {
+   "id": "context",
+   "claim": "adding context: neither model improves in a way that holds across projects and seeds",
+   "where": "the report, more context (the context experiment's summary)",
+   "what": "Kev-4B: with context \u2212 test only, ReproFlake Brier skill (bcts)",
+   "point": 0.0932482095934887,
+   "ci90": [
+    -0.03371323022400074,
+    0.2045436902454459
+   ],
+   "ci95": [
+    -0.05276715790176925,
+    0.21936364725032476
+   ],
+   "sesoi": 0.04,
+   "sesoi_key": "brier_skill",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.034 or above +0.205 (90% interval), not one of the size that would matter (0.04).",
+   "nd": 3
+  },
+  {
+   "id": "context",
+   "claim": "adding context: neither model improves in a way that holds across projects and seeds",
+   "where": "the report, more context (the context experiment's summary)",
+   "what": "Jev: with context \u2212 test only, ReproFlake Brier skill (bcts)",
+   "point": 0.09878949168539763,
+   "ci90": [
+    -0.136349472613795,
+    0.3818374582970688
+   ],
+   "ci95": [
+    -0.15456160723468484,
+    0.4057972084714673
+   ],
+   "sesoi": 0.04,
+   "sesoi_key": "brier_skill",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.136 or above +0.382 (90% interval), not one of the size that would matter (0.04).",
+   "nd": 3
+  },
+  {
+   "id": "context",
+   "claim": "adding context: neither model improves in a way that holds across projects and seeds",
+   "where": "the report, more context (the context experiment's summary)",
+   "what": "Kev-4B: with context \u2212 test only, IDoFT AUPRC (raw)",
+   "point": 0.0018892469744924423,
+   "ci90": [
+    -0.00605043336873472,
+    0.010802306908182078
+   ],
+   "ci95": [
+    -0.0076154086932451095,
+    0.012365585840339824
+   ],
+   "sesoi": 0.02,
+   "sesoi_key": "idoft_auprc",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "context",
+   "claim": "adding context: neither model improves in a way that holds across projects and seeds",
+   "where": "the report, more context (the context experiment's summary)",
+   "what": "Jev: with context \u2212 test only, IDoFT AUPRC (raw)",
+   "point": 0.00019433666171309039,
+   "ci90": [
+    -0.013972268521490588,
+    0.012217799230812348
+   ],
+   "ci95": [
+    -0.016770309397830686,
+    0.014791083466898653
+   ],
+   "sesoi": 0.02,
+   "sesoi_key": "idoft_auprc",
+   "verdict": "equivalent",
+   "replacement": "",
+   "nd": 3
+  },
+  {
+   "id": "context",
+   "claim": "adding context: neither model improves in a way that holds across projects and seeds",
+   "where": "the report, more context (the context experiment's summary)",
+   "what": "Kev-4B: with context \u2212 test only, IDoFT Brier skill (platt)",
+   "point": 0.04711786820325237,
+   "ci90": [
+    -0.04150858003449036,
+    0.12449123793370681
+   ],
+   "ci95": [
+    -0.05728859593248129,
+    0.14226696831328178
+   ],
+   "sesoi": 0.04,
+   "sesoi_key": "brier_skill",
+   "verdict": "inconclusive",
+   "replacement": "The data rule out a difference below -0.042 or above +0.124 (90% interval), not one of the size that would matter (0.04).",
+   "nd": 3
+  },
+  {
+   "id": "context",
+   "claim": "adding context: neither model improves in a way that holds across projects and seeds",
+   "where": "the report, more context (the context experiment's summary)",
+   "what": "Jev: with context \u2212 test only, IDoFT Brier skill (platt)",
+   "point": 0.05422387191172995,
+   "ci90": [
+    0.020152430396662282,
+    0.10202167306492471
+   ],
+   "ci95": [
+    0.015386197559246157,
+    0.11485259440252926
+   ],
+   "sesoi": 0.04,
+   "sesoi_key": "brier_skill",
+   "verdict": "different",
+   "replacement": "",
+   "nd": 3
+  }
+ ],
+ "counts": {
+  "equivalent": 12,
+  "different": 2,
+  "inconclusive": 30
+ }
+}

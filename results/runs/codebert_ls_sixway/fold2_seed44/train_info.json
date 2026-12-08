@@ -1,0 +1,115 @@
+{
+ "best_epoch": 6,
+ "best_val_loss": 0.5098814368247986,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.5634701729108804,
+   "val_loss": 0.5292055606842041,
+   "seconds": 57.31941836999977
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.5327165717506928,
+   "val_loss": 0.526681125164032,
+   "seconds": 56.35116217099858
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.5161434201400286,
+   "val_loss": 0.516864538192749,
+   "seconds": 56.45911256199906
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.4973564477712786,
+   "val_loss": 0.5179888010025024,
+   "seconds": 57.09367941700111
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.48038527691102684,
+   "val_loss": 0.5205813050270081,
+   "seconds": 57.376467751000746
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.47018419581446486,
+   "val_loss": 0.5098814368247986,
+   "seconds": 57.2751816539967
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.45914178117074694,
+   "val_loss": 0.5107021331787109,
+   "seconds": 56.87330399499842
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.4533837764993241,
+   "val_loss": 0.5116546154022217,
+   "seconds": 57.07483495899942
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.44738345791066175,
+   "val_loss": 0.5228263735771179,
+   "seconds": 57.365814598000725
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.4454118892871472,
+   "val_loss": 0.5282424688339233,
+   "seconds": 57.12042940599713
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.44585325563364353,
+   "val_loss": 0.5254740715026855,
+   "seconds": 56.56715488100235
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 6,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "label_smoothing": 0.1,
+ "config": {
+  "name": "codebert_ls_sixway",
+  "model": "codebert",
+  "task": "sixway",
+  "dataset": "flakebench",
+  "seed": 44,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5,
+   "label_smoothing": 0.1
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts",
+   "bcts_em"
+  ],
+  "keep_comments": false
+ },
+ "fold": 2,
+ "wall_seconds": 665.2422010559967,
+ "peak_GiB": 3.2113218307495117,
+ "torch": "2.14.1+cu130"
+}

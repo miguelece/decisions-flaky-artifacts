@@ -1,0 +1,200 @@
+{
+ "best_epoch": 5,
+ "best_val_loss": 0.5114959478378296,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.5597383521897754,
+   "val_loss": 0.5282162427902222,
+   "seconds": 57.3273372220001
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.5302276827810467,
+   "val_loss": 0.5261512994766235,
+   "seconds": 57.1052127640005
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.5141721287975135,
+   "val_loss": 0.5201432704925537,
+   "seconds": 56.958038259000205
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.4932387302057206,
+   "val_loss": 0.5130078196525574,
+   "seconds": 57.03478018500027
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.47765721054607074,
+   "val_loss": 0.5114959478378296,
+   "seconds": 56.674014962999536
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.4646083885019685,
+   "val_loss": 0.5154479742050171,
+   "seconds": 56.91565659099979
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.45687273002520445,
+   "val_loss": 0.5189019441604614,
+   "seconds": 57.02210536599978
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.4483289974470697,
+   "val_loss": 0.5313625931739807,
+   "seconds": 56.90036269899974
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.4465832182680406,
+   "val_loss": 0.5262366533279419,
+   "seconds": 56.95260294599939
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.44330689418428687,
+   "val_loss": 0.5185035467147827,
+   "seconds": 56.81986275700001
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.4416983501398038,
+   "val_loss": 0.5196658372879028,
+   "seconds": 56.59150407400011
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.44210014384422164,
+   "val_loss": 0.5160340070724487,
+   "seconds": 56.57662579599946
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.4424574635375403,
+   "val_loss": 0.5409729480743408,
+   "seconds": 56.768311519000235
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.44023228870063136,
+   "val_loss": 0.5270034074783325,
+   "seconds": 57.86337824600014
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.43839736262725254,
+   "val_loss": 0.5229924321174622,
+   "seconds": 57.04257870799938
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.4389727483675085,
+   "val_loss": 0.5523876547813416,
+   "seconds": 57.031162762999884
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.4378570250841317,
+   "val_loss": 0.5225043296813965,
+   "seconds": 57.22633709699949
+  },
+  {
+   "epoch": 18,
+   "train_loss": 0.43658061898256273,
+   "val_loss": 0.5346724987030029,
+   "seconds": 57.37104678600008
+  },
+  {
+   "epoch": 19,
+   "train_loss": 0.4361570319623949,
+   "val_loss": 0.5238707065582275,
+   "seconds": 56.62972800999978
+  },
+  {
+   "epoch": 20,
+   "train_loss": 0.44260847731713726,
+   "val_loss": 0.5216434597969055,
+   "seconds": 56.70321304400022
+  },
+  {
+   "epoch": 21,
+   "train_loss": 0.43805510326484953,
+   "val_loss": 0.5177179574966431,
+   "seconds": 57.09294805600075
+  },
+  {
+   "epoch": 22,
+   "train_loss": 0.43666609239117443,
+   "val_loss": 0.5242952704429626,
+   "seconds": 57.44004559899986
+  },
+  {
+   "epoch": 23,
+   "train_loss": 0.43493322138577994,
+   "val_loss": 0.5301951766014099,
+   "seconds": 57.22684480299995
+  },
+  {
+   "epoch": 24,
+   "train_loss": 0.4357142579706713,
+   "val_loss": 0.5290834307670593,
+   "seconds": 57.06210353200004
+  },
+  {
+   "epoch": 25,
+   "train_loss": 0.43536238566428,
+   "val_loss": 0.5211355686187744,
+   "seconds": 56.315025201000026
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 6,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 20,
+ "label_smoothing": 0.1,
+ "config": {
+  "name": "codebert_ls_sixway_p20",
+  "model": "codebert",
+  "task": "sixway",
+  "dataset": "flakebench",
+  "seed": 43,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 20,
+   "label_smoothing": 0.1
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts",
+   "bcts_em"
+  ],
+  "keep_comments": false,
+  "save_weights": false
+ },
+ "fold": 2,
+ "wall_seconds": 1465.7652166729995,
+ "peak_GiB": 3.2113218307495117,
+ "torch": "2.14.1+cu130"
+}

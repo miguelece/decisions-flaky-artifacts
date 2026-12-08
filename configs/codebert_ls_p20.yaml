@@ -1,0 +1,9 @@
+# Patience check: configs/codebert_ls.yaml at patience 20 (max 40 epochs), nothing else changed.
+# Reruns the late-best-epoch runs (best epoch >= 5 at patience 5).
+name: codebert_ls_p20
+model: codebert
+task: binary
+dataset: flakebench
+seed: 42
+codebert: {loss: ce, weighted: false, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 20, label_smoothing: 0.1}
+calibration: [raw, ts, platt, platt_em, known_prior]

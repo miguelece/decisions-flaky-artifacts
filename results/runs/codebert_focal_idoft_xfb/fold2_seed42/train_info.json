@@ -1,0 +1,112 @@
+{
+ "best_epoch": 6,
+ "best_val_loss": 0.20430263876914978,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.2173548205819208,
+   "val_loss": 0.311238557100296,
+   "seconds": 28.89727882699998
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.1917785848749359,
+   "val_loss": 0.2884772717952728,
+   "seconds": 29.779799566999998
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.1628756564262207,
+   "val_loss": 0.2681716978549957,
+   "seconds": 28.596756913000036
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.1393038627065901,
+   "val_loss": 0.26285311579704285,
+   "seconds": 30.016451388999997
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.11158869777036745,
+   "val_loss": 0.3282613158226013,
+   "seconds": 29.008330495000052
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.09448496719495604,
+   "val_loss": 0.20430263876914978,
+   "seconds": 29.286111366999933
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.08105840817437535,
+   "val_loss": 0.3811703622341156,
+   "seconds": 29.984989207000012
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.0714860585874445,
+   "val_loss": 0.5654838681221008,
+   "seconds": 28.34341413499999
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.05805101036486726,
+   "val_loss": 0.6959947943687439,
+   "seconds": 29.70864648400004
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.05565019303126962,
+   "val_loss": 0.5040985345840454,
+   "seconds": 28.441452313000013
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.04834334562071206,
+   "val_loss": 0.5818061828613281,
+   "seconds": 28.47848060000001
+  }
+ ],
+ "class_weights": [
+  3.1489970684051514,
+  0.5943753123283386
+ ],
+ "weighted": true,
+ "loss": "focal",
+ "num_labels": 2,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_focal_idoft_xfb",
+  "model": "codebert",
+  "task": "binary",
+  "dataset": "idoft",
+  "seed": 42,
+  "codebert": {
+   "loss": "focal",
+   "weighted": true,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "platt",
+   "platt_em",
+   "known_prior"
+  ],
+  "extra_test": "flakebench",
+  "keep_comments": false,
+  "save_weights": false
+ },
+ "fold": 2,
+ "wall_seconds": 375.819296844,
+ "peak_GiB": 3.211276054382324,
+ "torch": "2.14.1+cu130"
+}

@@ -1,0 +1,100 @@
+{
+ "best_epoch": 4,
+ "best_val_loss": 0.19188560545444489,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.21495959599476114,
+   "val_loss": 0.3441378176212311,
+   "seconds": 27.37631206900005
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.20478640195046693,
+   "val_loss": 0.23312261700630188,
+   "seconds": 27.117257528999744
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.1701971964836053,
+   "val_loss": 0.207893505692482,
+   "seconds": 27.29091958900017
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.15514504349387137,
+   "val_loss": 0.19188560545444489,
+   "seconds": 27.422998636000102
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.11648237229304963,
+   "val_loss": 0.23966975510120392,
+   "seconds": 27.476362651000272
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.08926700867106163,
+   "val_loss": 0.2426963895559311,
+   "seconds": 27.237706526999773
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.07555924409710624,
+   "val_loss": 0.6457729339599609,
+   "seconds": 27.15468191800028
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.07176482515840771,
+   "val_loss": 0.5628718137741089,
+   "seconds": 27.051803328000005
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.07160624054064743,
+   "val_loss": 0.5902479290962219,
+   "seconds": 27.111785116000192
+  }
+ ],
+ "class_weights": [
+  3.1489970684051514,
+  0.5943753123283386
+ ],
+ "weighted": true,
+ "loss": "focal",
+ "num_labels": 2,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_focal_idoft_xfb",
+  "model": "codebert",
+  "task": "binary",
+  "dataset": "idoft",
+  "seed": 44,
+  "codebert": {
+   "loss": "focal",
+   "weighted": true,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "platt",
+   "platt_em",
+   "known_prior"
+  ],
+  "extra_test": "flakebench",
+  "keep_comments": false,
+  "save_weights": false
+ },
+ "fold": 2,
+ "wall_seconds": 296.543577421,
+ "peak_GiB": 3.211276054382324,
+ "torch": "2.14.1+cu130"
+}

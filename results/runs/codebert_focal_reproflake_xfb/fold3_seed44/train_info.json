@@ -1,0 +1,113 @@
+{
+ "best_epoch": 6,
+ "best_val_loss": 1.3290648460388184,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.7962480622307352,
+   "val_loss": 3.7648329734802246,
+   "seconds": 8.903359075000026
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6109539968845497,
+   "val_loss": 3.46744441986084,
+   "seconds": 7.991769920000024
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.38436843674386423,
+   "val_loss": 2.32570481300354,
+   "seconds": 7.857597585000349
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.2114339035101423,
+   "val_loss": 3.5105903148651123,
+   "seconds": 7.030974151999999
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.15679214978767503,
+   "val_loss": 2.726602077484131,
+   "seconds": 7.051990186000239
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.060652381040042044,
+   "val_loss": 1.3290648460388184,
+   "seconds": 7.248122150999734
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.033515475997042125,
+   "val_loss": 2.8311896324157715,
+   "seconds": 7.226559946999714
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.003329194931338151,
+   "val_loss": 2.1688852310180664,
+   "seconds": 8.622453564999887
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.0004041575615121137,
+   "val_loss": 2.2820613384246826,
+   "seconds": 7.06192879199989
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.0001488050868957468,
+   "val_loss": 2.035416603088379,
+   "seconds": 7.88762399899997
+  },
+  {
+   "epoch": 11,
+   "train_loss": 8.184516679690059e-05,
+   "val_loss": 2.3296828269958496,
+   "seconds": 7.088616154999727
+  }
+ ],
+ "class_weights": [
+  0.3756377696990967,
+  1.7323529720306396,
+  1.472499966621399,
+  12.270833015441895
+ ],
+ "weighted": true,
+ "loss": "focal",
+ "num_labels": 4,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_focal_reproflake_xfb",
+  "model": "codebert",
+  "task": "fourway",
+  "dataset": "reproflake",
+  "seed": 44,
+  "codebert": {
+   "loss": "focal",
+   "weighted": true,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts"
+  ],
+  "extra_test": "flakebench",
+  "keep_comments": false,
+  "save_weights": false,
+  "train_subsample": null
+ },
+ "fold": 3,
+ "wall_seconds": 89.32221762600011,
+ "peak_GiB": 3.211298942565918,
+ "torch": "2.14.1+cu130"
+}

@@ -1,0 +1,84 @@
+{
+ "best_epoch": 2,
+ "best_val_ce": 0.13099294900894165,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.19963749567064204,
+   "val_ce": 0.14759548008441925,
+   "sigma": 0.4,
+   "rl_weight": 0.0,
+   "seconds": 243.88780414699977,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.9690294861793518,
+   "val_mean_p_flaky_on_flaky": 0.005913861095905304,
+   "val_mean_p_flaky_on_nonflaky": 0.0038166337180882692
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.1617822218642146,
+   "val_ce": 0.13099294900894165,
+   "sigma": 0.25,
+   "rl_weight": 0.0,
+   "seconds": 243.02904095399936,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.9640830755233765,
+   "val_mean_p_flaky_on_flaky": 0.014268964529037476,
+   "val_mean_p_flaky_on_nonflaky": 0.0091380150988698
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.1123333425090971,
+   "val_ce": 0.1509324312210083,
+   "sigma": 0.09999999999999998,
+   "rl_weight": 0.0,
+   "seconds": 240.5479300620009,
+   "peak_GiB": 7.810951232910156,
+   "val_mean_p_true_class": 0.9599037170410156,
+   "val_mean_p_flaky_on_flaky": 0.02641121856868267,
+   "val_mean_p_flaky_on_nonflaky": 0.01377752237021923
+  }
+ ],
+ "class_weights": null,
+ "train_prior": [
+  0.9644588045234249,
+  0.035541195476575124
+ ],
+ "selection": "lowest unweighted validation cross-entropy over epochs",
+ "rl_class_weights": null,
+ "loss_terms": "soft CE only",
+ "max_len": 512,
+ "head_max_len": 192,
+ "epochs": 3,
+ "micro_batch": 4,
+ "grad_accum": 4,
+ "rl_weight": 0.0,
+ "weighted": false,
+ "config": {
+  "name": "laya512_ce",
+  "model": "laya",
+  "task": "binary",
+  "dataset": "flakebench",
+  "seed": 42,
+  "laya": {
+   "max_len": 512,
+   "head_max_len": 192,
+   "epochs": 3,
+   "micro_batch": 4,
+   "grad_accum": 4,
+   "rl_weight": 0.0,
+   "weighted": false
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "platt",
+   "platt_em",
+   "known_prior"
+  ]
+ },
+ "fold": 3,
+ "wall_seconds": 778.4627294349993,
+ "peak_GiB": 7.810951232910156,
+ "torch": "2.14.1+cu130"
+}

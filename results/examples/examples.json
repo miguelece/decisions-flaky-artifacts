@@ -1,0 +1,2221 @@
+{
+ "FlakeBench detection": {
+  "kind": "detection",
+  "side": "top",
+  "budget": 0.05,
+  "n_excluded": 98,
+  "examples": {
+   "right": [
+    {
+     "test_id": "fb-00057",
+     "project": "apache_ignite",
+     "label": "flaky (concurrency)",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.1351,
+       "flagged": true
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.0388,
+       "flagged": false
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.028,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.5564,
+       "flagged": true
+      },
+      "Clef": {
+       "p_flaky": 0.9231,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.9761,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 1.0,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "sleep or wait",
+      "threads"
+     ],
+     "cue_line": "sleep or wait (`Thread.sleep`); threads (`Thread`)",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    startComputation(0, stopFlag0);\n    if (! tcpDiscovery()) return;\n    startComputation(1, stopFlag1);\n    startComputation(2, stopFlag2);\n    startComputation(3, stopFlag3);\n    startComputation(4, stopFlag4);\n    final Set < Integer > deafClientObservedIds = new ConcurrentHashSet < >();\n    startListening(5, true, deafClientObservedIds);\n    final Set < Integer > regClientObservedIds = new ConcurrentHashSet < >();\n    startListening(6, false, regClientObservedIds);\n    START_LATCH.countDown();\n    Thread killer = new Thread(new ServerNodeKiller());\n    Thread resurrection = new Thread(new ServerNodeResurrection());\n    killer.setName(\"node-killer-thread\");\n    killer.start();\n    resurrection.setName(\"node-resurrection-thread\");\n    resurrection.start();\n    while (! updatesQueue.isEmpty()) Thread.sleep(1000);\n    killer.interrupt();\n    resurrection.interrupt();\n}",
+     "lines": 23
+    },
+    {
+     "test_id": "fb-00189",
+     "project": "kiwiproject_dropwizard-service-utilities",
+     "label": "flaky (time)",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.0292,
+       "flagged": true
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.0585,
+       "flagged": true
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.0322,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.6039,
+       "flagged": true
+      },
+      "Clef": {
+       "p_flaky": 0.8399,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.9172,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 0.98,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "sleep or wait",
+      "clock or date",
+      "threads"
+     ],
+     "cue_line": "sleep or wait (`await(`); clock or date (`System.nanoTime`); threads (`Executors`)",
+     "excerpt": "@Test\nvoid testMethod() {\n    var executorService = Executors.newFixedThreadPool(2);\n    var executionStrategy = new ExecutionStrategies.ExitFlaggingExecutionStrategy();\n    var executioner = new SystemExecutioner(executionStrategy);\n    var startTime = new AtomicLong();\n    var executionFuture = executorService.submit(() -> {\n        LOG.info(\"Calling executioner with 5 second wait\"); startTime.set(System.nanoTime()); executioner.exit(5, TimeUnit.SECONDS);\n    });\n    var killerSleepTimeMillis = 100;\n    var killerFuture = executorService.submit(() -> {\n        LOG.info(\"Sleeping for {} milliseconds...\", killerSleepTimeMillis); new DefaultEnvironment().sleepQuietly(killerSleepTimeMillis, TimeUnit.MILLISECONDS); LOG.info(\"I'm awake and will now interrupt executionThread\"); var canceled = executionFuture.cancel(true); LOG.info(\"executionFuture was canceled? {}\", canceled);\n    });\n    await().atMost(ONE_SECOND).until(() -> executionFuture.isDone() && killerFuture.isDone());\n    long elapsedNanos = System.nanoTime() - startTime.get();\n    assertThat(executionStrategy.didExit()).describedAs(\"Execution strategy exit() should have been called\").isTrue();\n    assertThat(TimeUnit.NANOSECONDS.toMillis(elapsedNanos)).describedAs(\"Elapsed millis must be greater than %d\", killerSleepTimeMillis).isGreaterThan(killerSleepTimeMillis);\n    executorService.shutdown();\n    await().atMost(ONE_SECOND).until(executorService::isShutdown);\n}",
+     "lines": 20
+    },
+    {
+     "test_id": "fb-00258",
+     "project": "cdapio_cdap",
+     "label": "flaky (concurrency)",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.018,
+       "flagged": true
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.0433,
+       "flagged": true
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.0423,
+       "flagged": true
+      },
+      "Kev-4B": {
+       "p_flaky": 0.0952,
+       "flagged": true
+      },
+      "Clef": {
+       "p_flaky": 0.8878,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.9216,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 0.99,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "sleep or wait",
+      "hash-based or unordered iteration",
+      "network or file I/O"
+     ],
+     "cue_line": "sleep or wait (`waitForStatus(`); hash-based or unordered iteration (`Gson`, after the excerpt); network or file I/O (`URL`)",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    ApplicationManager applicationManager = deployApplication(AppWithServices.class);\n    LOG.info(\"Deployed.\");\n    ServiceManager serviceManager = applicationManager.getServiceManager(AppWithServices.SERVICE_NAME).start();\n    serviceManager.waitForStatus(true);\n    LOG.info(\"Service Started\");\n    URL serviceURL = serviceManager.getServiceURL(15, TimeUnit.SECONDS);\n    Assert.assertNotNull(serviceURL);\n    URL url = new URL(serviceURL, \"ping2\");\n    HttpRequest request = HttpRequest.get(url).build();\n    HttpResponse response = HttpRequests.execute(request);\n    Assert.assertEquals(200, response.getResponseCode());\n    url = new URL(serviceURL, \"failure\");\n    request = HttpRequest.get(url).build();\n    response = HttpRequests.execute(request);\n    Assert.assertEquals(500, response.getResponseCode());\n    Assert.assertTrue(response.getResponseBodyAsString().contains(\"Exception\"));\n    url = new URL(serviceURL, \"verifyClassLoader\");\n    request = HttpRequest.get(url).build();\n    response = HttpRequests.execute(request);\n    Assert.assertEquals(200, response.getResponseCode());\n    RuntimeMetrics serviceMetrics = serviceManager.getMetrics();\n    serviceMetrics.waitForinput(3, 5, TimeUnit.SECONDS);\n    Assert.assertEquals(3, serviceMetrics.getInput());\n    Assert.assertEquals(2, serviceMetrics.getProcessed());\n    Assert.assertEquals(1, serviceMetrics.getException());\n    RuntimeMetrics handlerMetrics = getMetricsManager().getServiceHandlerMetrics(Id.Namespace.DEFAULT.getId(), AppWithServices.APP_NAME, AppWithServices.SERVICE_NAME, AppWithServices.SERVICE_NAME);\n    handlerMetrics.waitForinput(3, 5, TimeUnit.SECONDS);\n    Assert.assertEquals(3, handlerMetrics.getInput());\n    \u2026 (36 more lines)",
+     "lines": 66
+    }
+   ],
+   "wrong": [
+    {
+     "test_id": "fb-00002",
+     "project": "eclipse_xtext-core",
+     "label": "flaky (concurrency)",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.0048,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.0087,
+       "flagged": false
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.0184,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.0019,
+       "flagged": false
+      },
+      "Clef": {
+       "p_flaky": 0.7439,
+       "flagged": false
+      },
+      "Clef-flash": {
+       "p_flaky": 0.7898,
+       "flagged": false
+      },
+      "Jev": {
+       "p_flaky": 0.84,
+       "flagged": false
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test\npublic void testMethod() {\n    final Function1 < CancelIndicator, Integer > _function = (CancelIndicator it) -> {\n        return Integer.valueOf(this.sharedState.incrementAndGet());\n    };\n    this.requestManager.< Integer > runRead(_function);\n    final Function0 < Object > _function_1 = () -> {\n        return null;\n    };\n    final Function2 < CancelIndicator, Object, Integer > _function_2 = (CancelIndicator $0, Object $1) -> {\n        int _xblockexpression = ((int) (0));\n        {\n            Assert.assertEquals(1, this.sharedState.get());\n            _xblockexpression = this.sharedState.incrementAndGet();\n        }\n        return Integer.valueOf(_xblockexpression);\n    };\n    this.requestManager.< Object, Integer > runWrite(_function_1, _function_2).join();\n    Assert.assertEquals(2, this.sharedState.get());\n}",
+     "lines": 20
+    },
+    {
+     "test_id": "fb-00006",
+     "project": "apache_hadoop",
+     "label": "flaky (test order dependency)",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.0074,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.0042,
+       "flagged": false
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.0054,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.0007,
+       "flagged": false
+      },
+      "Clef": {
+       "p_flaky": 0.2972,
+       "flagged": false
+      },
+      "Clef-flash": {
+       "p_flaky": 0.3168,
+       "flagged": false
+      },
+      "Jev": {
+       "p_flaky": 0.36,
+       "flagged": false
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test\npublic void testMethod() throws IOException {\n    String dir = buildBufferDir(ROOT, 0);\n    String contextCfgItemName = \"application_1340842292563_0004.app.cache.dirs\";\n    conf.set(contextCfgItemName, dir);\n    LocalDirAllocator localDirAllocator = new LocalDirAllocator(contextCfgItemName);\n    localDirAllocator.getLocalPathForWrite(\"p1/x\", SMALL_FILE_SIZE, conf);\n    assertTrue(LocalDirAllocator.isContextValid(contextCfgItemName));\n    LocalDirAllocator.removeContext(contextCfgItemName);\n    assertFalse(LocalDirAllocator.isContextValid(contextCfgItemName));\n}",
+     "lines": 11
+    },
+    {
+     "test_id": "fb-05258",
+     "project": "Alluxio_alluxio",
+     "label": "non-flaky",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.0412,
+       "flagged": true
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.072,
+       "flagged": true
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.0383,
+       "flagged": true
+      },
+      "Kev-4B": {
+       "p_flaky": 0.9697,
+       "flagged": true
+      },
+      "Clef": {
+       "p_flaky": 0.8886,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.9681,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 1.0,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "sleep or wait",
+      "threads"
+     ],
+     "cue_line": "sleep or wait (`Thread.sleep`); threads (`Thread`)",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    String path = \"/foo/bar\";\n    AlluxioURI expectedPath = BASE_EXPECTED_URI.join(path);\n    FileOutStream fos = mock(FileOutStream.class);\n    when(mFileSystem.createFile(expectedPath)).thenReturn(fos);\n    mFuseFs.create(path, 0, mFileInfo);\n    FileInfo info = new FileInfo();\n    info.setLength(0);\n    info.setCompleted(false);\n    URIStatus status = new URIStatus(info);\n    when(mFileSystem.exists(any(AlluxioURI.class))).thenReturn(true);\n    when(mFileSystem.getStatus(any(AlluxioURI.class))).thenReturn(status);\n    FileStat stat = new FileStat(Runtime.getSystemRuntime());\n    mFuseFs.getattr(path, stat);\n    verify(mFileSystem, atMost(300)).getStatus(expectedPath);\n    assertEquals(0, stat.st_size.longValue());\n    mFuseFs.release(path, mFileInfo);\n    Thread t = new Thread(() -> mFuseFs.getattr(path, stat));\n    t.start();\n    Thread.sleep(1000);\n    verify(mFileSystem, atLeast(10)).getStatus(expectedPath);\n    assertEquals(0, stat.st_size.longValue());\n    info.setCompleted(true);\n    info.setLength(1000);\n    t.join();\n    assertEquals(1000, stat.st_size.longValue());\n}",
+     "lines": 28
+    }
+   ],
+   "contrast": [
+    {
+     "test_id": "fb-00030",
+     "project": "apache_kafka",
+     "label": "flaky (concurrency)",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.0146,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.0085,
+       "flagged": false
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.0176,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.0065,
+       "flagged": false
+      },
+      "Clef": {
+       "p_flaky": 0.916,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.956,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 1.0,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "sleep or wait",
+      "threads"
+     ],
+     "cue_line": "sleep or wait (`.join(2`); threads (`AtomicReference`)",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    final List < KeyValue < byte[], byte[] > > entries = new ArrayList < >();\n    entries.add(new KeyValue < >(\"1\".getBytes(\"UTF-8\"), \"a\".getBytes(\"UTF-8\")));\n    entries.add(new KeyValue < >(\"2\".getBytes(\"UTF-8\"), \"b\".getBytes(\"UTF-8\")));\n    entries.add(new KeyValue < >(\"3\".getBytes(\"UTF-8\"), \"c\".getBytes(\"UTF-8\")));\n    final AtomicReference < Exception > conditionNotMet = new AtomicReference < >();\n    final AtomicInteger conditionCheckCount = new AtomicInteger();\n    Thread conditionCheckThread = new Thread(new Runnable() {\n        @Override public void run() {\n            assertRocksDBTurnsOnBulkLoading(conditionCheckCount, conditionNotMet); assertRockDBTurnsOffBulkLoad(conditionCheckCount, conditionNotMet);\n        }\n    });\n    subject.init(context, subject);\n    conditionCheckThread.start();\n    context.restore(subject.name(), entries);\n    conditionCheckThread.join(2000);\n    assertTrue(conditionNotMet.get() == null);\n    assertTrue(conditionCheckCount.get() == 2);\n}",
+     "lines": 20
+    },
+    {
+     "test_id": "fb-00092",
+     "project": "camunda-cloud_zeebe",
+     "label": "flaky (time)",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.0026,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.0209,
+       "flagged": false
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.0111,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.6267,
+       "flagged": true
+      },
+      "Clef": {
+       "p_flaky": 0.8621,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.9564,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 0.99,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "clock or date"
+     ],
+     "cue_line": "clock or date (`Instant`)",
+     "excerpt": "@Test\nvoid testMethod() {\n    final var offset = Duration.ofMinutes(10);\n    final var response = endpoint.modify(\"add\", null, offset.toMillis());\n    final var offsetMinimum = Instant.now().plus(offset).truncatedTo(ChronoUnit.MILLIS);\n    final var offsetMaximum = Instant.now().plus(offset.plus(Duration.ofMinutes(1)));\n    assertThat(response.getStatus()).isEqualTo(200);\n    assertThat(response.getBody()).isNotNull().asInstanceOf(instanceOfRecord).satisfies((body) -> assertThat(body.instant).isBetween(offsetMinimum, offsetMaximum));\n}",
+     "lines": 9
+    },
+    {
+     "test_id": "fb-00097",
+     "project": "spotify_docker-client",
+     "label": "flaky (async wait)",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.0125,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.0232,
+       "flagged": false
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.0296,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.0132,
+       "flagged": false
+      },
+      "Clef": {
+       "p_flaky": 0.9127,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.9189,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 0.98,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "sleep or wait",
+      "hash-based or unordered iteration"
+     ],
+     "cue_line": "sleep or wait (`await(`); hash-based or unordered iteration (`newHashSet`)",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    requireDockerApiVersionAtLeast(\"1.24\", \"swarm support\");\n    final ServiceSpec spec = createServiceSpec(randomName());\n    assertThat(sut.listTasks().size(), is(0));\n    sut.createService(spec);\n    await().until(numberOfTasks(sut), is(greaterThan(0)));\n    final Task task = sut.listTasks().get(1);\n    final List < Task > tasksWithId = sut.listTasks(Task.find().taskId(task.id()).build());\n    assertThat(tasksWithId.size(), is(1));\n    assertThat(tasksWithId.get(0), equalTo(task));\n    final List < Task > tasksWithServiceName = sut.listTasks(Task.find().serviceName(spec.name()).build());\n    assertThat(tasksWithServiceName.size(), is(greaterThanOrEqualTo(1)));\n    final Set < String > taskIds = Sets.newHashSet(Lists.transform(tasksWithServiceName, new Function < Task, String >()));\n    assertThat(task.id(), isIn(taskIds));\n}",
+     "lines": 16
+    }
+   ]
+  },
+  "pool_sizes": {
+   "right": 31,
+   "wrong (minority class)": 95,
+   "wrong (majority class)": 28,
+   "contrast": 56
+  },
+  "tally": {
+   "right": {
+    "n": 31,
+    "counts": {
+     "sleep or wait": 30,
+     "clock or date": 5,
+     "hash-based or unordered iteration": 9,
+     "shared static state": 1,
+     "threads": 16,
+     "network or file I/O": 8,
+     "nothing visible in the test": 0
+    }
+   },
+   "missed": {
+    "n": 95,
+    "counts": {
+     "sleep or wait": 8,
+     "clock or date": 12,
+     "hash-based or unordered iteration": 26,
+     "shared static state": 2,
+     "threads": 3,
+     "network or file I/O": 21,
+     "nothing visible in the test": 33
+    }
+   },
+   "false alarm": {
+    "n": 28,
+    "counts": {
+     "sleep or wait": 27,
+     "clock or date": 3,
+     "hash-based or unordered iteration": 2,
+     "shared static state": 1,
+     "threads": 19,
+     "network or file I/O": 3,
+     "nothing visible in the test": 0
+    }
+   },
+   "all minority-class tests": {
+    "n": 227,
+    "counts": {
+     "sleep or wait": 93,
+     "clock or date": 32,
+     "hash-based or unordered iteration": 46,
+     "shared static state": 6,
+     "threads": 46,
+     "network or file I/O": 35,
+     "nothing visible in the test": 55
+    }
+   },
+   "all majority-class tests": {
+    "n": 7885,
+    "counts": {
+     "sleep or wait": 489,
+     "clock or date": 412,
+     "hash-based or unordered iteration": 874,
+     "shared static state": 261,
+     "threads": 310,
+     "network or file I/O": 759,
+     "nothing visible in the test": 5433
+    }
+   }
+  }
+ },
+ "FlakeBench categorization": {
+  "kind": "categorization",
+  "side": null,
+  "budget": null,
+  "n_excluded": 49,
+  "examples": {
+   "right": [
+    {
+     "test_id": "fb-00002",
+     "project": "eclipse_xtext-core",
+     "label": "concurrency",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "unordered collections",
+       "p": 0.0007
+      },
+      "FlakyLens focal": {
+       "top": "unordered collections",
+       "p": 0.126
+      },
+      "RLCD Laya-512": {
+       "top": "unordered collections",
+       "p": 0.0018
+      },
+      "CE-only Laya-512": {
+       "top": "unordered collections",
+       "p": 0.0014
+      },
+      "Kev-4B": {
+       "top": "concurrency",
+       "p": 0.0053
+      },
+      "Clef": {
+       "top": "concurrency",
+       "p": 0.6062
+      },
+      "Clef-flash": {
+       "top": "concurrency",
+       "p": 0.4376
+      },
+      "Jev": {
+       "top": "concurrency",
+       "p": 0.78
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test\npublic void testMethod() {\n    final Function1 < CancelIndicator, Integer > _function = (CancelIndicator it) -> {\n        return Integer.valueOf(this.sharedState.incrementAndGet());\n    };\n    this.requestManager.< Integer > runRead(_function);\n    final Function0 < Object > _function_1 = () -> {\n        return null;\n    };\n    final Function2 < CancelIndicator, Object, Integer > _function_2 = (CancelIndicator $0, Object $1) -> {\n        int _xblockexpression = ((int) (0));\n        {\n            Assert.assertEquals(1, this.sharedState.get());\n            _xblockexpression = this.sharedState.incrementAndGet();\n        }\n        return Integer.valueOf(_xblockexpression);\n    };\n    this.requestManager.< Object, Integer > runWrite(_function_1, _function_2).join();\n    Assert.assertEquals(2, this.sharedState.get());\n}",
+     "lines": 20
+    },
+    {
+     "test_id": "fb-00033",
+     "project": "apache_pulsar",
+     "label": "async wait",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "test order dependency",
+       "p": 0.021
+      },
+      "FlakyLens focal": {
+       "top": "async wait",
+       "p": 0.7624
+      },
+      "RLCD Laya-512": {
+       "top": "async wait",
+       "p": 0.1268
+      },
+      "CE-only Laya-512": {
+       "top": "async wait",
+       "p": 0.285
+      },
+      "Kev-4B": {
+       "top": "async wait",
+       "p": 0.2124
+      },
+      "Clef": {
+       "top": "async wait",
+       "p": 0.8727
+      },
+      "Clef-flash": {
+       "top": "async wait",
+       "p": 0.8651
+      },
+      "Jev": {
+       "top": "async wait",
+       "p": 0.99
+      }
+     },
+     "cues": [
+      "sleep or wait"
+     ],
+     "cue_line": "sleep or wait (`Thread.sleep`)",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    super.resetConfig();\n    conf.setSystemTopicEnabled(true);\n    conf.setTopicLevelPoliciesEnabled(true);\n    super.baseSetup();\n    Thread.sleep(2000);\n    final String topicName = \"persistent://prop/ns-abc/testMaxInactiveDuration-\" + UUID.randomUUID().toString();\n    admin.topics().createPartitionedTopic(topicName, 3);\n    InactiveTopicPolicies inactiveTopicPolicies = admin.topics().getInactiveTopicPolicies(topicName);\n    assertNull(inactiveTopicPolicies);\n    InactiveTopicPolicies policies = new InactiveTopicPolicies();\n    policies.setDeleteWhileInactive(true);\n    policies.setInactiveTopicDeleteMode(InactiveTopicDeleteMode.delete_when_no_subscriptions);\n    policies.setMaxInactiveDurationSeconds(10);\n    admin.topics().setInactiveTopicPolicies(topicName, policies);\n    for (int i = 0; i < 50; i++) {\n        if (admin.topics().getInactiveTopicPolicies(topicName) != null) {\n            break;\n        }\n        Thread.sleep(100);\n    }\n    assertEquals(admin.topics().getInactiveTopicPolicies(topicName), policies);\n    admin.topics().removeInactiveTopicPolicies(topicName);\n    for (int i = 0; i < 50; i++) {\n        if (admin.topics().getInactiveTopicPolicies(topicName) == null) {\n            break;\n        }\n        Thread.sleep(100);\n    }\n    \u2026 (3 more lines)",
+     "lines": 33
+    },
+    {
+     "test_id": "fb-00144",
+     "project": "apache_struts",
+     "label": "test order dependency",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "test order dependency",
+       "p": 0.0027
+      },
+      "FlakyLens focal": {
+       "top": "unordered collections",
+       "p": 0.1117
+      },
+      "RLCD Laya-512": {
+       "top": "unordered collections",
+       "p": 0.0019
+      },
+      "CE-only Laya-512": {
+       "top": "test order dependency",
+       "p": 0.0055
+      },
+      "Kev-4B": {
+       "top": "test order dependency",
+       "p": 0.0007
+      },
+      "Clef": {
+       "top": "test order dependency",
+       "p": 0.0746
+      },
+      "Clef-flash": {
+       "top": "test order dependency",
+       "p": 0.1839
+      },
+      "Jev": {
+       "top": "test order dependency",
+       "p": 0.08
+      }
+     },
+     "cues": [
+      "hash-based or unordered iteration"
+     ],
+     "cue_line": "hash-based or unordered iteration (`HashMap`)",
+     "excerpt": "@Test\npublic void testMethod() {\n    final Mock mockResponse = mock(RenderResponse.class);\n    mockResponse.stubs().method(ANYTHING);\n    PortletMode mode = PortletMode.VIEW;\n    Map < String, String[] > requestParams = new HashMap < String, String[] >();\n    requestParams.put(ACTION_PARAM, new String[] {\n        \"/view/testAction\"\n    });\n    requestParams.put(EVENT_ACTION, new String[] {\n        \"true\"\n    });\n    requestParams.put(MODE_PARAM, new String[] {\n        mode.toString()\n    });\n    Map < String, Object > sessionMap = new HashMap < String, Object >();\n    Map < String, String > initParams = new HashMap < String, String >();\n    initParams.put(\"viewNamespace\", \"/view\");\n    initParams.put(StrutsConstants.STRUTS_ALWAYS_SELECT_FULL_NAMESPACE, \"true\");\n    initPortletConfig(initParams, new HashMap < String, Object >());\n    initRequest(requestParams, new HashMap < String, Object >(), sessionMap, PortletMode.VIEW, WindowState.NORMAL, false, null);\n    setupActionFactory(\"/view\", \"testAction\", \"success\", EasyMock.createNiceMock(ValueStack.class));\n    mockInvocation.expects(once()).method(\"getStack\").will(returnValue(null));\n    try {\n        dispatcher.setActionProxyFactory((ActionProxyFactory) mockActionFactory.proxy());\n        dispatcher.init((PortletConfig) mockConfig.proxy());\n        dispatcher.render((RenderRequest) mockRequest.proxy(), (RenderResponse) mockResponse.proxy());\n    } catch (Exception e) {\n        e.printStackTrace();\n        fail(\"Error occured\");\n    \u2026 (2 more lines)",
+     "lines": 32
+    }
+   ],
+   "wrong": [
+    {
+     "test_id": "fb-00001",
+     "project": "neo4j_neo4j",
+     "label": "concurrency",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "test order dependency",
+       "p": 0.0114
+      },
+      "FlakyLens focal": {
+       "top": "async wait",
+       "p": 0.6913
+      },
+      "RLCD Laya-512": {
+       "top": "async wait",
+       "p": 0.1125
+      },
+      "CE-only Laya-512": {
+       "top": "async wait",
+       "p": 0.2348
+      },
+      "Kev-4B": {
+       "top": "async wait",
+       "p": 0.098
+      },
+      "Clef": {
+       "top": "async wait",
+       "p": 0.4349
+      },
+      "Clef-flash": {
+       "top": "async wait",
+       "p": 0.8042
+      },
+      "Jev": {
+       "top": "async wait",
+       "p": 0.84
+      }
+     },
+     "cues": [
+      "sleep or wait",
+      "threads"
+     ],
+     "cue_line": "sleep or wait (`Thread.sleep`); threads (`AtomicInteger`)",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    RobustJobSchedulerWrapper robustWrapper = new RobustJobSchedulerWrapper(actualScheduler, log);\n    AtomicInteger count = new AtomicInteger();\n    JobHandle jobHandle = robustWrapper.scheduleRecurring(\"JobName\", 1, count::incrementAndGet);\n    assertEventually(\"run count\", count::get, Matchers.greaterThanOrEqualTo(100), DEFAULT_TIMEOUT_MS, MILLISECONDS);\n    robustWrapper.cancelAndWaitTermination(jobHandle);\n    int finalCount = count.get();\n    Thread.sleep(50);\n    assertEquals(finalCount, count.get());\n}",
+     "lines": 11
+    },
+    {
+     "test_id": "fb-00189",
+     "project": "kiwiproject_dropwizard-service-utilities",
+     "label": "time",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "test order dependency",
+       "p": 0.0078
+      },
+      "FlakyLens focal": {
+       "top": "async wait",
+       "p": 0.6266
+      },
+      "RLCD Laya-512": {
+       "top": "async wait",
+       "p": 0.0554
+      },
+      "CE-only Laya-512": {
+       "top": "async wait",
+       "p": 0.201
+      },
+      "Kev-4B": {
+       "top": "async wait",
+       "p": 0.2316
+      },
+      "Clef": {
+       "top": "concurrency",
+       "p": 0.5109
+      },
+      "Clef-flash": {
+       "top": "async wait",
+       "p": 0.4957
+      },
+      "Jev": {
+       "top": "concurrency",
+       "p": 0.65
+      }
+     },
+     "cues": [
+      "sleep or wait",
+      "clock or date",
+      "threads"
+     ],
+     "cue_line": "sleep or wait (`await(`); clock or date (`System.nanoTime`); threads (`Executors`)",
+     "excerpt": "@Test\nvoid testMethod() {\n    var executorService = Executors.newFixedThreadPool(2);\n    var executionStrategy = new ExecutionStrategies.ExitFlaggingExecutionStrategy();\n    var executioner = new SystemExecutioner(executionStrategy);\n    var startTime = new AtomicLong();\n    var executionFuture = executorService.submit(() -> {\n        LOG.info(\"Calling executioner with 5 second wait\"); startTime.set(System.nanoTime()); executioner.exit(5, TimeUnit.SECONDS);\n    });\n    var killerSleepTimeMillis = 100;\n    var killerFuture = executorService.submit(() -> {\n        LOG.info(\"Sleeping for {} milliseconds...\", killerSleepTimeMillis); new DefaultEnvironment().sleepQuietly(killerSleepTimeMillis, TimeUnit.MILLISECONDS); LOG.info(\"I'm awake and will now interrupt executionThread\"); var canceled = executionFuture.cancel(true); LOG.info(\"executionFuture was canceled? {}\", canceled);\n    });\n    await().atMost(ONE_SECOND).until(() -> executionFuture.isDone() && killerFuture.isDone());\n    long elapsedNanos = System.nanoTime() - startTime.get();\n    assertThat(executionStrategy.didExit()).describedAs(\"Execution strategy exit() should have been called\").isTrue();\n    assertThat(TimeUnit.NANOSECONDS.toMillis(elapsedNanos)).describedAs(\"Elapsed millis must be greater than %d\", killerSleepTimeMillis).isGreaterThan(killerSleepTimeMillis);\n    executorService.shutdown();\n    await().atMost(ONE_SECOND).until(executorService::isShutdown);\n}",
+     "lines": 20
+    },
+    {
+     "test_id": "fb-00217",
+     "project": "apache_cassandra",
+     "label": "concurrency",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "async wait",
+       "p": 0.0031
+      },
+      "FlakyLens focal": {
+       "top": "async wait",
+       "p": 0.3523
+      },
+      "RLCD Laya-512": {
+       "top": "async wait",
+       "p": 0.0456
+      },
+      "CE-only Laya-512": {
+       "top": "async wait",
+       "p": 0.0044
+      },
+      "Kev-4B": {
+       "top": "async wait",
+       "p": 0.0834
+      },
+      "Clef": {
+       "top": "async wait",
+       "p": 0.1663
+      },
+      "Clef-flash": {
+       "top": "async wait",
+       "p": 0.5431
+      },
+      "Jev": {
+       "top": "async wait",
+       "p": 0.56
+      }
+     },
+     "cues": [
+      "sleep or wait"
+     ],
+     "cue_line": "sleep or wait (`waitOnFutures(`)",
+     "excerpt": "@Test\npublic void testMethod() throws Throwable {\n    try (Cluster cluster = init(Cluster.build(2).withConfig(config -> config.with(GOSSIP).with(NETWORK)).start())) {\n        cluster.schemaChange(\"create table \" + KEYSPACE + \".tbl (id int primary key, t int)\");\n        insert(cluster.coordinator(1), 0, 100);\n        cluster.forEach((node) -> node.flush(KEYSPACE));\n        cluster.get(1).callOnInstance(repair(options(false)));\n        insert(cluster.coordinator(1), 100, 100);\n        cluster.forEach((node) -> node.flush(KEYSPACE));\n        cluster.forEach((node) -> node.runOnInstance(() -> {\n            ColumnFamilyStore cfs = Keyspace.open(KEYSPACE).getColumnFamilyStore(\"tbl\"); FBUtilities.waitOnFutures(CompactionManager.instance.submitBackground(cfs)); cfs.disableAutoCompaction();\n        }));\n        cluster.get(1).callOnInstance(repair(options(false)));\n        cluster.get(1).runOnInstance(() -> {\n            ColumnFamilyStore cfs = Keyspace.open(KEYSPACE).getColumnFamilyStore(\"tbl\"); cfs.enableAutoCompaction(); FBUtilities.waitOnFutures(CompactionManager.instance.submitBackground(cfs));\n        });\n        RepairResult rs = cluster.get(1).callOnInstance(repair(options(true)));\n        assertTrue(rs.success);\n        assertFalse(rs.wasInconsistent);\n    }\n}",
+     "lines": 21
+    }
+   ],
+   "contrast": [
+    {
+     "test_id": "fb-00014",
+     "project": "camunda-cloud_zeebe",
+     "label": "async wait",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "test order dependency",
+       "p": 0.0035
+      },
+      "FlakyLens focal": {
+       "top": "async wait",
+       "p": 0.5577
+      },
+      "RLCD Laya-512": {
+       "top": "async wait",
+       "p": 0.0459
+      },
+      "CE-only Laya-512": {
+       "top": "async wait",
+       "p": 0.1645
+      },
+      "Kev-4B": {
+       "top": "async wait",
+       "p": 0.049
+      },
+      "Clef": {
+       "top": "concurrency",
+       "p": 0.679
+      },
+      "Clef-flash": {
+       "top": "async wait",
+       "p": 0.6705
+      },
+      "Jev": {
+       "top": "async wait",
+       "p": 0.62
+      }
+     },
+     "cues": [
+      "sleep or wait",
+      "threads"
+     ],
+     "cue_line": "sleep or wait (`Awaitility`); threads (`AtomicBoolean`)",
+     "excerpt": "@Test\npublic void testMethod() {\n    final AtomicBoolean highPrioElectionTriggered = spy(new AtomicBoolean());\n    final AtomicBoolean lowPrioElectionTriggered = spy(new AtomicBoolean());\n    final int targetPriority = 4;\n    final PriorityElectionTimer timerHighPrio = new PriorityElectionTimer(Duration.ofMillis(100), threadContext, () -> highPrioElectionTriggered.set(true), log, targetPriority, targetPriority);\n    final PriorityElectionTimer timerLowPrio = new PriorityElectionTimer(Duration.ofMillis(100), threadContext, () -> lowPrioElectionTriggered.set(true), log, targetPriority, 1);\n    timerLowPrio.reset();\n    timerHighPrio.reset();\n    Awaitility.await().until(highPrioElectionTriggered::get);\n    Awaitility.await().until(lowPrioElectionTriggered::get);\n    final var inorder = Mockito.inOrder(highPrioElectionTriggered, lowPrioElectionTriggered);\n    inorder.verify(highPrioElectionTriggered).set(true);\n    inorder.verify(lowPrioElectionTriggered).set(true);\n}",
+     "lines": 15
+    },
+    {
+     "test_id": "fb-00027",
+     "project": "apache_pulsar",
+     "label": "async wait",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "test order dependency",
+       "p": 0.014
+      },
+      "FlakyLens focal": {
+       "top": "async wait",
+       "p": 0.6422
+      },
+      "RLCD Laya-512": {
+       "top": "async wait",
+       "p": 0.0589
+      },
+      "CE-only Laya-512": {
+       "top": "concurrency",
+       "p": 0.119
+      },
+      "Kev-4B": {
+       "top": "async wait",
+       "p": 0.2749
+      },
+      "Clef": {
+       "top": "async wait",
+       "p": 0.63
+      },
+      "Clef-flash": {
+       "top": "async wait",
+       "p": 0.7376
+      },
+      "Jev": {
+       "top": "async wait",
+       "p": 0.93
+      }
+     },
+     "cues": [
+      "sleep or wait"
+     ],
+     "cue_line": "sleep or wait (`Awaitility`)",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    @Cleanup\n    MetadataStoreExtended store = MetadataStoreExtended.create(zks.getConnectionString(), MetadataStoreConfig.builder().sessionTimeoutMillis(2000).build());\n    BlockingQueue < SessionEvent > sessionEvents = new LinkedBlockingQueue < >();\n    store.registerSessionListener(sessionEvents::add);\n    @Cleanup\n    CoordinationService coordinationService = new CoordinationServiceImpl(store);\n    @Cleanup\n    LockManager < String > lm1 = coordinationService.getLockManager(String.class);\n    String path = newKey();\n    ResourceLock < String > lock = lm1.acquireLock(path, \"value-1\").join();\n    zks.expireSession(((ZKMetadataStore) (store)).getZkSessionId());\n    SessionEvent e = sessionEvents.poll(5, TimeUnit.SECONDS);\n    assertEquals(e, ConnectionLost);\n    e = sessionEvents.poll(10, TimeUnit.SECONDS);\n    assertEquals(e, SessionLost);\n    e = sessionEvents.poll(10, TimeUnit.SECONDS);\n    assertEquals(e, Reconnected);\n    e = sessionEvents.poll(10, TimeUnit.SECONDS);\n    assertEquals(e, SessionReestablished);\n    Awaitility.await().untilAsserted(() -> {\n        assertFalse(lock.getLockExpiredFuture().isDone());\n    });\n    assertTrue(store.get(path).join().isPresent());\n}",
+     "lines": 26
+    },
+    {
+     "test_id": "fb-00236",
+     "project": "apache_cassandra",
+     "label": "time",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "async wait",
+       "p": 0.0013
+      },
+      "FlakyLens focal": {
+       "top": "time",
+       "p": 0.4445
+      },
+      "RLCD Laya-512": {
+       "top": "time",
+       "p": 0.0031
+      },
+      "CE-only Laya-512": {
+       "top": "time",
+       "p": 0.0118
+      },
+      "Kev-4B": {
+       "top": "time",
+       "p": 0.0194
+      },
+      "Clef": {
+       "top": "time",
+       "p": 0.8195
+      },
+      "Clef-flash": {
+       "top": "async wait",
+       "p": 0.3113
+      },
+      "Jev": {
+       "top": "time",
+       "p": 0.96
+      }
+     },
+     "cues": [
+      "clock or date"
+     ],
+     "cue_line": "clock or date (`System.currentTimeMillis`)",
+     "excerpt": "@Test\npublic void testMethod() throws Throwable {\n    createTable(\"CREATE TABLE %s (a int, b int, c text, PRIMARY KEY (a, b))\");\n    ColumnFamilyStore cfs = Keyspace.open(keyspace()).getColumnFamilyStore(currentTable());\n    execute(\"DELETE FROM %s USING TIMESTAMP 9999 WHERE a = 1\");\n    cfs.forceBlockingFlush();\n    assertEquals(1, cfs.getLiveSSTables().size());\n    StatsMetadata metadata = cfs.getLiveSSTables().iterator().next().getSSTableMetadata();\n    assertEquals(9999, metadata.minTimestamp);\n    assertEquals(9999, metadata.maxTimestamp);\n    assertEquals(System.currentTimeMillis() / 1000, metadata.maxLocalDeletionTime, 5);\n    assertEquals(nowInSec(), metadata.maxLocalDeletionTime, DELTA);\n    cfs.forceMajorCompaction();\n    StatsMetadata metadata2 = cfs.getLiveSSTables().iterator().next().getSSTableMetadata();\n    assertEquals(metadata.maxLocalDeletionTime, metadata2.maxLocalDeletionTime);\n    assertEquals(metadata.minTimestamp, metadata2.minTimestamp);\n    assertEquals(metadata.maxTimestamp, metadata2.maxTimestamp);\n}",
+     "lines": 18
+    }
+   ]
+  },
+  "pool_sizes": {
+   "right": 112,
+   "wrong": 31,
+   "contrast": 125
+  },
+  "tally": {
+   "right": {
+    "n": 112,
+    "counts": {
+     "sleep or wait": 47,
+     "clock or date": 9,
+     "hash-based or unordered iteration": 24,
+     "shared static state": 3,
+     "threads": 19,
+     "network or file I/O": 22,
+     "nothing visible in the test": 29
+    }
+   },
+   "wrong": {
+    "n": 31,
+    "counts": {
+     "sleep or wait": 19,
+     "clock or date": 4,
+     "hash-based or unordered iteration": 5,
+     "shared static state": 1,
+     "threads": 11,
+     "network or file I/O": 5,
+     "nothing visible in the test": 6
+    }
+   },
+   "all async wait": {
+    "n": 75,
+    "counts": {
+     "sleep or wait": 58,
+     "clock or date": 4,
+     "hash-based or unordered iteration": 10,
+     "shared static state": 2,
+     "threads": 20,
+     "network or file I/O": 14,
+     "nothing visible in the test": 9
+    }
+   },
+   "all concurrency": {
+    "n": 36,
+    "counts": {
+     "sleep or wait": 23,
+     "clock or date": 3,
+     "hash-based or unordered iteration": 6,
+     "shared static state": 0,
+     "threads": 19,
+     "network or file I/O": 6,
+     "nothing visible in the test": 6
+    }
+   },
+   "all test order dependency": {
+    "n": 43,
+    "counts": {
+     "sleep or wait": 4,
+     "clock or date": 6,
+     "hash-based or unordered iteration": 4,
+     "shared static state": 4,
+     "threads": 3,
+     "network or file I/O": 11,
+     "nothing visible in the test": 15
+    }
+   },
+   "all time": {
+    "n": 33,
+    "counts": {
+     "sleep or wait": 6,
+     "clock or date": 19,
+     "hash-based or unordered iteration": 3,
+     "shared static state": 0,
+     "threads": 3,
+     "network or file I/O": 2,
+     "nothing visible in the test": 10
+    }
+   },
+   "all unordered collections": {
+    "n": 40,
+    "counts": {
+     "sleep or wait": 2,
+     "clock or date": 0,
+     "hash-based or unordered iteration": 23,
+     "shared static state": 0,
+     "threads": 1,
+     "network or file I/O": 2,
+     "nothing visible in the test": 15
+    }
+   }
+  },
+  "by_category": {
+   "async wait": {
+    "n": 75,
+    "Kev-4B": {
+     "accuracy": 0.7733333333333333,
+     "most_common": "async wait",
+     "most_common_share": 0.7733333333333333
+    },
+    "Clef": {
+     "accuracy": 0.8933333333333333,
+     "most_common": "async wait",
+     "most_common_share": 0.8933333333333333
+    },
+    "Clef-flash": {
+     "accuracy": 0.96,
+     "most_common": "async wait",
+     "most_common_share": 0.96
+    },
+    "Jev": {
+     "accuracy": 0.84,
+     "most_common": "async wait",
+     "most_common_share": 0.84
+    },
+    "CodeBERT CE": {
+     "accuracy": 0.4,
+     "most_common": "test order dependency",
+     "most_common_share": 0.5866666666666667
+    }
+   },
+   "concurrency": {
+    "n": 36,
+    "Kev-4B": {
+     "accuracy": 0.3055555555555556,
+     "most_common": "async wait",
+     "most_common_share": 0.5555555555555556
+    },
+    "Clef": {
+     "accuracy": 0.3333333333333333,
+     "most_common": "async wait",
+     "most_common_share": 0.6388888888888888
+    },
+    "Clef-flash": {
+     "accuracy": 0.16666666666666666,
+     "most_common": "async wait",
+     "most_common_share": 0.8055555555555556
+    },
+    "Jev": {
+     "accuracy": 0.2777777777777778,
+     "most_common": "async wait",
+     "most_common_share": 0.6388888888888888
+    },
+    "CodeBERT CE": {
+     "accuracy": 0.0,
+     "most_common": "test order dependency",
+     "most_common_share": 0.6944444444444444
+    }
+   },
+   "test order dependency": {
+    "n": 43,
+    "Kev-4B": {
+     "accuracy": 0.6976744186046512,
+     "most_common": "test order dependency",
+     "most_common_share": 0.6976744186046512
+    },
+    "Clef": {
+     "accuracy": 0.627906976744186,
+     "most_common": "test order dependency",
+     "most_common_share": 0.627906976744186
+    },
+    "Clef-flash": {
+     "accuracy": 0.6046511627906976,
+     "most_common": "test order dependency",
+     "most_common_share": 0.6046511627906976
+    },
+    "Jev": {
+     "accuracy": 0.627906976744186,
+     "most_common": "test order dependency",
+     "most_common_share": 0.627906976744186
+    },
+    "CodeBERT CE": {
+     "accuracy": 0.6511627906976745,
+     "most_common": "test order dependency",
+     "most_common_share": 0.6511627906976745
+    }
+   },
+   "time": {
+    "n": 33,
+    "Kev-4B": {
+     "accuracy": 0.7575757575757576,
+     "most_common": "time",
+     "most_common_share": 0.7575757575757576
+    },
+    "Clef": {
+     "accuracy": 0.696969696969697,
+     "most_common": "time",
+     "most_common_share": 0.696969696969697
+    },
+    "Clef-flash": {
+     "accuracy": 0.36363636363636365,
+     "most_common": "async wait",
+     "most_common_share": 0.5454545454545454
+    },
+    "Jev": {
+     "accuracy": 0.7878787878787878,
+     "most_common": "time",
+     "most_common_share": 0.7878787878787878
+    },
+    "CodeBERT CE": {
+     "accuracy": 0.0,
+     "most_common": "test order dependency",
+     "most_common_share": 0.8181818181818182
+    }
+   },
+   "unordered collections": {
+    "n": 40,
+    "Kev-4B": {
+     "accuracy": 0.75,
+     "most_common": "unordered collections",
+     "most_common_share": 0.75
+    },
+    "Clef": {
+     "accuracy": 0.725,
+     "most_common": "unordered collections",
+     "most_common_share": 0.725
+    },
+    "Clef-flash": {
+     "accuracy": 0.825,
+     "most_common": "unordered collections",
+     "most_common_share": 0.825
+    },
+    "Jev": {
+     "accuracy": 0.7,
+     "most_common": "unordered collections",
+     "most_common_share": 0.7
+    },
+    "CodeBERT CE": {
+     "accuracy": 0.225,
+     "most_common": "test order dependency",
+     "most_common_share": 0.75
+    }
+   }
+  }
+ },
+ "ReproFlake categorization": {
+  "kind": "categorization",
+  "side": null,
+  "budget": null,
+  "n_excluded": 21,
+  "examples": {
+   "right": [
+    {
+     "test_id": "reproflake-0113",
+     "project": "Adyen/adyen-java-api-library",
+     "label": "ID",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "ID",
+       "p": 0.9943
+      },
+      "FlakyLens focal": {
+       "top": "ID",
+       "p": 0.5478
+      },
+      "RLCD Laya-512": {
+       "top": "ID",
+       "p": 0.9901
+      },
+      "CE-only Laya-512": {
+       "top": "ID",
+       "p": 0.9867
+      },
+      "Kev-4B": {
+       "top": "ID",
+       "p": 1.0
+      },
+      "Clef": {
+       "top": "ID",
+       "p": 0.5026
+      },
+      "Clef-flash": {
+       "top": "ID",
+       "p": 0.6005
+      },
+      "Jev": {
+       "top": "ID",
+       "p": 0.9
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    when(client.getConfig()).thenReturn(config);\n    when(config.getCheckoutEndpoint()).thenReturn(\"checkout\");\n    when(client.getHttpClient()).thenReturn(clientInterface);\n    when(clientInterface.request(anyString(), anyString(), eq(config), anyBoolean(), nullable(RequestOptions.class), any())).thenReturn(\"{\\\"pspReference\\\": \\\"12345\\\"}\");\n    ArgumentCaptor < String > captor = ArgumentCaptor.forClass(String.class);\n    PaymentsRequest request = new PaymentsRequest();\n    ThreeDSecureData mpiData = new ThreeDSecureData();\n    mpiData.setXid(\"AQIDBAUGBwgJCgsMDQ4PEBESExQ=\");\n    mpiData.setCavv(\"AQIDBAUGBwgJCgsMDQ4PEBESExQ=\");\n    request.setMpiData(mpiData);\n    PaymentsResponse response = new Checkout(client).payments(request);\n    assertNotNull(response);\n    assertEquals(\"12345\", response.getPspReference());\n    verify(clientInterface).request(anyString(), captor.capture(), any(Config.class), anyBoolean(), nullable(RequestOptions.class), any());\n    assertFalse(captor.getValue().contains(\"\\\"mpiData\\\":{\\\"cavv\\\":\\\"AQIDBAUGBwgJCgsMDQ4PEBESExQ\\\\u003d\\\",\\\"xid\\\":\\\"AQIDBAUGBwgJCgsMDQ4PEBESExQ\\\\u003d\\\"}\"));\n    assertTrue(captor.getValue().contains(\"\\\"mpiData\\\":{\\\"cavv\\\":\\\"AQIDBAUGBwgJCgsMDQ4PEBESExQ=\\\",\\\"xid\\\":\\\"AQIDBAUGBwgJCgsMDQ4PEBESExQ=\\\"}\"));\n}",
+     "lines": 19
+    },
+    {
+     "test_id": "reproflake-0338",
+     "project": "FasterXML/jackson-dataformats-binary",
+     "label": "ID",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "ID",
+       "p": 0.9508
+      },
+      "FlakyLens focal": {
+       "top": "ID",
+       "p": 0.5429
+      },
+      "RLCD Laya-512": {
+       "top": "ID",
+       "p": 0.9989
+      },
+      "CE-only Laya-512": {
+       "top": "ID",
+       "p": 0.9967
+      },
+      "Kev-4B": {
+       "top": "ID",
+       "p": 0.9995
+      },
+      "Clef": {
+       "top": "ID",
+       "p": 0.5005
+      },
+      "Clef-flash": {
+       "top": "ID",
+       "p": 0.683
+      },
+      "Jev": {
+       "top": "ID",
+       "p": 0.86
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "public void testMethod() throws Exception {\n    final ObjectWriter w = MAPPER.writer(ProtobufSchemaLoader.std.parse(PROTOC_POINT_ARRAY_SPARSE));\n    byte[] bytes = w.writeValueAsBytes(new PointArray(new Point(1, 2), new Point(3, 4)));\n    assertEquals(12, bytes.length);\n    assertEquals(0xA, bytes[0]);\n    assertEquals(4, bytes[1]);\n    assertEquals(8, bytes[2]);\n    assertEquals(1, bytes[3]);\n    assertEquals(0x10, bytes[4]);\n    assertEquals(4, bytes[5]);\n    assertEquals(0xA, bytes[6]);\n    assertEquals(4, bytes[7]);\n    assertEquals(8, bytes[8]);\n    assertEquals(3, bytes[9]);\n    assertEquals(0x10, bytes[10]);\n    assertEquals(8, bytes[11]);\n}",
+     "lines": 17
+    },
+    {
+     "test_id": "reproflake-1103",
+     "project": "apache/camel",
+     "label": "TD",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "ID",
+       "p": 0.8759
+      },
+      "FlakyLens focal": {
+       "top": "TD",
+       "p": 0.5898
+      },
+      "RLCD Laya-512": {
+       "top": "ID",
+       "p": 0.7439
+      },
+      "CE-only Laya-512": {
+       "top": "ID",
+       "p": 0.5966
+      },
+      "Kev-4B": {
+       "top": "TD",
+       "p": 0.6826
+      },
+      "Clef": {
+       "top": "TD",
+       "p": 0.7217
+      },
+      "Clef-flash": {
+       "top": "TD",
+       "p": 0.6944
+      },
+      "Jev": {
+       "top": "TD",
+       "p": 0.96
+      }
+     },
+     "cues": [
+      "sleep or wait",
+      "threads"
+     ],
+     "cue_line": "sleep or wait (`await(`); threads (`AtomicInteger`)",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    context.start();\n    AtomicInteger value = new AtomicInteger(0);\n    CountDownLatch latch = new CountDownLatch(1);\n    Flux.just(1, 2, 3).flatMap(e -> crs.to(\"bean:hello\", e)).map(e -> e.getOut()).map(e -> e.getBody(String.class)).doOnNext(res -> Assert.assertEquals(\"Hello \" + value.incrementAndGet(), res)).doOnNext(res -> latch.countDown()).subscribe();\n    Assert.assertTrue(latch.await(2, TimeUnit.SECONDS));\n}",
+     "lines": 8
+    }
+   ],
+   "wrong": [
+    {
+     "test_id": "reproflake-0843",
+     "project": "j256/ormlite-core",
+     "label": "OD",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "ID",
+       "p": 0.4465
+      },
+      "FlakyLens focal": {
+       "top": "ID",
+       "p": 0.4405
+      },
+      "RLCD Laya-512": {
+       "top": "ID",
+       "p": 0.9911
+      },
+      "CE-only Laya-512": {
+       "top": "ID",
+       "p": 0.9733
+      },
+      "Kev-4B": {
+       "top": "ID",
+       "p": 0.9042
+      },
+      "Clef": {
+       "top": "ID",
+       "p": 0.4859
+      },
+      "Clef-flash": {
+       "top": "ID",
+       "p": 0.3552
+      },
+      "Jev": {
+       "top": "ID",
+       "p": 0.83
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    @SuppressWarnings(\"unchecked\")\n    Dao < Foo, String > dao = (Dao < Foo, String >) createMock(Dao.class);\n    RuntimeExceptionDao < Foo, String > rtDao = new RuntimeExceptionDao < Foo, String >(dao);\n    expect(dao.queryForId(isA(String.class))).andThrow(new SQLException(\"Testing catch\"));\n    replay(dao);\n    assertThrowsExactly(RuntimeException.class, () -> {\n        rtDao.queryForId(\"wow\");\n    });\n    verify(dao);\n}",
+     "lines": 12
+    },
+    {
+     "test_id": "reproflake-1030",
+     "project": "pholser/junit-quickcheck",
+     "label": "NIO",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "ID",
+       "p": 0.9033
+      },
+      "FlakyLens focal": {
+       "top": "OD",
+       "p": 0.4645
+      },
+      "RLCD Laya-512": {
+       "top": "ID",
+       "p": 0.9995
+      },
+      "CE-only Laya-512": {
+       "top": "ID",
+       "p": 0.9981
+      },
+      "Kev-4B": {
+       "top": "ID",
+       "p": 1.0
+      },
+      "Clef": {
+       "top": "ID",
+       "p": 0.8666
+      },
+      "Clef-flash": {
+       "top": "ID",
+       "p": 0.949
+      },
+      "Jev": {
+       "top": "ID",
+       "p": 0.4975
+      }
+     },
+     "cues": [
+      "hash-based or unordered iteration"
+     ],
+     "cue_line": "hash-based or unordered iteration (`HashSet`)",
+     "excerpt": "@Test\npublic void testMethod() {\n    assertThat(testResult(PrimitiveDoubles.class), isSuccessful());\n    assertEquals(2, PrimitiveDoubles.iterations);\n    assertEquals(new HashSet < >(asList(3.2, - 4D)), PrimitiveDoubles.testCases);\n}",
+     "lines": 6
+    },
+    {
+     "test_id": "reproflake-1044",
+     "project": "pholser/junit-quickcheck",
+     "label": "NIO",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "ID",
+       "p": 0.8551
+      },
+      "FlakyLens focal": {
+       "top": "OD",
+       "p": 0.5017
+      },
+      "RLCD Laya-512": {
+       "top": "OD",
+       "p": 0.4297
+      },
+      "CE-only Laya-512": {
+       "top": "ID",
+       "p": 0.7072
+      },
+      "Kev-4B": {
+       "top": "ID",
+       "p": 0.9999
+      },
+      "Clef": {
+       "top": "ID",
+       "p": 0.4282
+      },
+      "Clef-flash": {
+       "top": "OD",
+       "p": 0.3516
+      },
+      "Jev": {
+       "top": "OD",
+       "p": 0.71
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test\npublic void testMethod() {\n    assertThat(testResult(PropertyBasedTests.class), isSuccessful());\n    assertEquals(expectedStatements, PropertyBasedTests.LOGS);\n}",
+     "lines": 5
+    }
+   ],
+   "contrast": [
+    {
+     "test_id": "reproflake-0888",
+     "project": "j256/ormlite-core",
+     "label": "OD",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "ID",
+       "p": 0.4174
+      },
+      "FlakyLens focal": {
+       "top": "ID",
+       "p": 0.4432
+      },
+      "RLCD Laya-512": {
+       "top": "ID",
+       "p": 0.9624
+      },
+      "CE-only Laya-512": {
+       "top": "ID",
+       "p": 0.8865
+      },
+      "Kev-4B": {
+       "top": "OD",
+       "p": 0.7369
+      },
+      "Clef": {
+       "top": "NIO",
+       "p": 0.7367
+      },
+      "Clef-flash": {
+       "top": "NIO",
+       "p": 0.5715
+      },
+      "Jev": {
+       "top": "OD",
+       "p": 0.796
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test\npublic void testMethod() throws SQLException {\n    SchemaUtils.dropSchema(connectionSource, Schema.class, true);\n    SchemaUtils.dropSchema(connectionSource, SCHEMA_NAME, true);\n    assertTrue(SchemaUtils.createSchemaIfNotExists(connectionSource, Schema.class) > 0);\n    assertTrue(SchemaUtils.createSchemaIfNotExists(connectionSource, SCHEMA_NAME) > 0);\n}",
+     "lines": 7
+    },
+    {
+     "test_id": "reproflake-0991",
+     "project": "pholser/junit-quickcheck",
+     "label": "NIO",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "ID",
+       "p": 0.8493
+      },
+      "FlakyLens focal": {
+       "top": "OD",
+       "p": 0.545
+      },
+      "RLCD Laya-512": {
+       "top": "ID",
+       "p": 0.9977
+      },
+      "CE-only Laya-512": {
+       "top": "ID",
+       "p": 0.9859
+      },
+      "Kev-4B": {
+       "top": "ID",
+       "p": 0.9983
+      },
+      "Clef": {
+       "top": "ID",
+       "p": 0.8783
+      },
+      "Clef-flash": {
+       "top": "NIO",
+       "p": 0.3075
+      },
+      "Jev": {
+       "top": "OD",
+       "p": 0.58
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    assertThat(testResult(WrapperChars.class), isSuccessful());\n    assertEquals(defaultPropertyTrialCount(), WrapperChars.iterations);\n}",
+     "lines": 5
+    },
+    {
+     "test_id": "reproflake-1091",
+     "project": "apache/apex-core",
+     "label": "TD",
+     "scores": {
+      "CodeBERT CE": {
+       "top": "ID",
+       "p": 0.8489
+      },
+      "FlakyLens focal": {
+       "top": "TD",
+       "p": 0.3419
+      },
+      "RLCD Laya-512": {
+       "top": "ID",
+       "p": 0.9625
+      },
+      "CE-only Laya-512": {
+       "top": "ID",
+       "p": 0.7167
+      },
+      "Kev-4B": {
+       "top": "ID",
+       "p": 0.8081
+      },
+      "Clef": {
+       "top": "TD",
+       "p": 0.7155
+      },
+      "Clef-flash": {
+       "top": "TD",
+       "p": 0.5176
+      },
+      "Jev": {
+       "top": "TD",
+       "p": 0.88
+      }
+     },
+     "cues": [
+      "threads"
+     ],
+     "cue_line": "threads (`Callable`)",
+     "excerpt": "@Test\npublic void testMethod() throws Exception {\n    LogicalPlan dag = StramTestSupport.createDAG(testMeta);\n    TestGeneratorInputOperator dummyInput = dag.addOperator(\"DUMMY\", TestGeneratorInputOperator.class);\n    FailableFibonacciOperator fib = dag.addOperator(\"FIB\", FailableFibonacciOperator.class);\n    DefaultDelayOperator opDelay = dag.addOperator(\"opDelay\", DefaultDelayOperator.class);\n    fib.setSimulateFailureWindows(3, true);\n    dag.addStream(\"dummy_to_operator\", dummyInput.outport, fib.dummyInputPort);\n    dag.addStream(\"operator_to_delay\", fib.output, opDelay.input);\n    dag.addStream(\"delay_to_operator\", opDelay.output, fib.input);\n    dag.getAttributes().put(LogicalPlan.CHECKPOINT_WINDOW_COUNT, 2);\n    dag.getAttributes().put(LogicalPlan.STREAMING_WINDOW_SIZE_MILLIS, 300);\n    FailableFibonacciOperator.results.clear();\n    FailableFibonacciOperator.failureSimulated = false;\n    final StramLocalCluster localCluster = new StramLocalCluster(dag);\n    localCluster.setPerContainerBufferServer(true);\n    localCluster.setExitCondition(new Callable < Boolean >() {\n        @Override public Boolean call() throws Exception {\n            return FailableFibonacciOperator.results.size() >= 30;\n        }\n    });\n    localCluster.run(60000);\n    Assert.assertTrue(\"failure should be invoked\", FailableFibonacciOperator.failureSimulated);\n    Assert.assertArrayEquals(Arrays.copyOfRange(new TreeSet < >(Arrays.asList(FIBONACCI_NUMBERS)).toArray(), 0, 20), Arrays.copyOfRange(new TreeSet < >(FibonacciOperator.results).toArray(), 0, 20));\n}",
+     "lines": 25
+    }
+   ]
+  },
+  "pool_sizes": {
+   "right": 456,
+   "wrong": 136,
+   "contrast": 95
+  },
+  "tally": {
+   "right": {
+    "n": 50,
+    "counts": {
+     "sleep or wait": 2,
+     "clock or date": 0,
+     "hash-based or unordered iteration": 27,
+     "shared static state": 0,
+     "threads": 0,
+     "network or file I/O": 0,
+     "nothing visible in the test": 21
+    }
+   },
+   "wrong": {
+    "n": 136,
+    "counts": {
+     "sleep or wait": 1,
+     "clock or date": 2,
+     "hash-based or unordered iteration": 47,
+     "shared static state": 0,
+     "threads": 6,
+     "network or file I/O": 0,
+     "nothing visible in the test": 82
+    }
+   },
+   "all ID": {
+    "n": 676,
+    "counts": {
+     "sleep or wait": 7,
+     "clock or date": 47,
+     "hash-based or unordered iteration": 289,
+     "shared static state": 13,
+     "threads": 11,
+     "network or file I/O": 37,
+     "nothing visible in the test": 314
+    }
+   },
+   "all NIO": {
+    "n": 105,
+    "counts": {
+     "sleep or wait": 1,
+     "clock or date": 2,
+     "hash-based or unordered iteration": 48,
+     "shared static state": 0,
+     "threads": 0,
+     "network or file I/O": 0,
+     "nothing visible in the test": 56
+    }
+   },
+   "all OD": {
+    "n": 103,
+    "counts": {
+     "sleep or wait": 1,
+     "clock or date": 0,
+     "hash-based or unordered iteration": 2,
+     "shared static state": 1,
+     "threads": 14,
+     "network or file I/O": 4,
+     "nothing visible in the test": 82
+    }
+   },
+   "all TD": {
+    "n": 36,
+    "counts": {
+     "sleep or wait": 21,
+     "clock or date": 2,
+     "hash-based or unordered iteration": 1,
+     "shared static state": 2,
+     "threads": 15,
+     "network or file I/O": 3,
+     "nothing visible in the test": 12
+    }
+   }
+  },
+  "by_category": {
+   "ID": {
+    "n": 676,
+    "Kev-4B": {
+     "accuracy": 0.9497041420118343,
+     "most_common": "ID",
+     "most_common_share": 0.9497041420118343
+    },
+    "Clef": {
+     "accuracy": 0.7396449704142012,
+     "most_common": "ID",
+     "most_common_share": 0.7396449704142012
+    },
+    "Clef-flash": {
+     "accuracy": 0.6982248520710059,
+     "most_common": "ID",
+     "most_common_share": 0.6982248520710059
+    },
+    "Jev": {
+     "accuracy": 0.7263313609467456,
+     "most_common": "ID",
+     "most_common_share": 0.7263313609467456
+    },
+    "CodeBERT CE": {
+     "accuracy": 0.9955621301775148,
+     "most_common": "ID",
+     "most_common_share": 0.9955621301775148
+    }
+   },
+   "NIO": {
+    "n": 105,
+    "Kev-4B": {
+     "accuracy": 0.0,
+     "most_common": "ID",
+     "most_common_share": 0.9809523809523809
+    },
+    "Clef": {
+     "accuracy": 0.047619047619047616,
+     "most_common": "ID",
+     "most_common_share": 0.9142857142857143
+    },
+    "Clef-flash": {
+     "accuracy": 0.22857142857142856,
+     "most_common": "ID",
+     "most_common_share": 0.6761904761904762
+    },
+    "Jev": {
+     "accuracy": 0.0,
+     "most_common": "OD",
+     "most_common_share": 0.6095238095238096
+    },
+    "CodeBERT CE": {
+     "accuracy": 0.0,
+     "most_common": "ID",
+     "most_common_share": 1.0
+    }
+   },
+   "OD": {
+    "n": 103,
+    "Kev-4B": {
+     "accuracy": 0.20388349514563106,
+     "most_common": "ID",
+     "most_common_share": 0.7378640776699029
+    },
+    "Clef": {
+     "accuracy": 0.23300970873786409,
+     "most_common": "ID",
+     "most_common_share": 0.5436893203883495
+    },
+    "Clef-flash": {
+     "accuracy": 0.1650485436893204,
+     "most_common": "NIO",
+     "most_common_share": 0.6699029126213593
+    },
+    "Jev": {
+     "accuracy": 0.32038834951456313,
+     "most_common": "ID",
+     "most_common_share": 0.6504854368932039
+    },
+    "CodeBERT CE": {
+     "accuracy": 0.10679611650485436,
+     "most_common": "ID",
+     "most_common_share": 0.883495145631068
+    }
+   },
+   "TD": {
+    "n": 36,
+    "Kev-4B": {
+     "accuracy": 0.6111111111111112,
+     "most_common": "TD",
+     "most_common_share": 0.6111111111111112
+    },
+    "Clef": {
+     "accuracy": 0.6944444444444444,
+     "most_common": "TD",
+     "most_common_share": 0.6944444444444444
+    },
+    "Clef-flash": {
+     "accuracy": 0.7777777777777778,
+     "most_common": "TD",
+     "most_common_share": 0.7777777777777778
+    },
+    "Jev": {
+     "accuracy": 0.7777777777777778,
+     "most_common": "TD",
+     "most_common_share": 0.7777777777777778
+    },
+    "CodeBERT CE": {
+     "accuracy": 0.0,
+     "most_common": "ID",
+     "most_common_share": 0.8888888888888888
+    }
+   }
+  }
+ },
+ "IDoFT detection": {
+  "kind": "detection",
+  "side": "bottom",
+  "budget": 0.1529921473057135,
+  "n_excluded": 131,
+  "examples": {
+   "right": [
+    {
+     "test_id": "idoft-03485",
+     "project": "graylog2-server",
+     "label": "non-flaky",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.8339,
+       "flagged": true
+      },
+      "FlakyLens focal": {
+       "p_flaky": 0.3481,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.7219,
+       "flagged": true
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.6956,
+       "flagged": true
+      },
+      "Kev-4B": {
+       "p_flaky": 0.0825,
+       "flagged": true
+      },
+      "Clef": {
+       "p_flaky": 0.0145,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.1149,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 0.05,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "hash-based or unordered iteration"
+     ],
+     "cue_line": "hash-based or unordered iteration (`objectMapper`)",
+     "excerpt": "@Test\npublic void testMethod() throws IOException {\n    assertJsonEqualsNonStrict(objectMapper.writeValueAsString(ValueReference.of(true)), \"{\\\"@type\\\":\\\"boolean\\\",\\\"@value\\\":true}\");\n    assertJsonEqualsNonStrict(objectMapper.writeValueAsString(ValueReference.of(false)), \"{\\\"@type\\\":\\\"boolean\\\",\\\"@value\\\":false}\");\n}",
+     "lines": 5
+    },
+    {
+     "test_id": "idoft-03490",
+     "project": "graylog2-server",
+     "label": "non-flaky",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.8355,
+       "flagged": true
+      },
+      "FlakyLens focal": {
+       "p_flaky": 0.3654,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.72,
+       "flagged": true
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.6507,
+       "flagged": true
+      },
+      "Kev-4B": {
+       "p_flaky": 0.1041,
+       "flagged": true
+      },
+      "Clef": {
+       "p_flaky": 0.0155,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.0847,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 0.06,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "hash-based or unordered iteration"
+     ],
+     "cue_line": "hash-based or unordered iteration (`objectMapper`)",
+     "excerpt": "@Test\npublic void testMethod() throws IOException {\n    assertJsonEqualsNonStrict(objectMapper.writeValueAsString(ValueReference.of(\"\")), \"{\\\"@type\\\":\\\"string\\\",\\\"@value\\\":\\\"\\\"}\");\n    assertJsonEqualsNonStrict(objectMapper.writeValueAsString(ValueReference.of(\"Test\")), \"{\\\"@type\\\":\\\"string\\\",\\\"@value\\\":\\\"Test\\\"}\");\n}",
+     "lines": 5
+    },
+    {
+     "test_id": "idoft-03493",
+     "project": "graylog2-server",
+     "label": "non-flaky",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.9446,
+       "flagged": false
+      },
+      "FlakyLens focal": {
+       "p_flaky": 0.4027,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.8003,
+       "flagged": true
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.7615,
+       "flagged": true
+      },
+      "Kev-4B": {
+       "p_flaky": 0.3023,
+       "flagged": true
+      },
+      "Clef": {
+       "p_flaky": 0.0229,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.0688,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 0.09,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "hash-based or unordered iteration"
+     ],
+     "cue_line": "hash-based or unordered iteration (`objectMapper`)",
+     "excerpt": "@Test\npublic void testMethod() {\n    final LookupCacheKey cacheKey = LookupCacheKey.createFromJSON(\"prefix\", null);\n    final JsonNode node = objectMapper.convertValue(cacheKey, JsonNode.class);\n    assertThat(node.isObject()).isTrue();\n    assertThat(node.fieldNames()).containsExactlyInAnyOrder(\"prefix\", \"key\");\n    assertThat(node.path(\"prefix\").isTextual()).isTrue();\n    assertThat(node.path(\"prefix\").asText()).isEqualTo(\"prefix\");\n    assertThat(node.path(\"key\").isNull()).isTrue();\n}",
+     "lines": 10
+    }
+   ],
+   "wrong": [
+    {
+     "test_id": "idoft-02544",
+     "project": "spring-data-jdbc",
+     "label": "flaky",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.3339,
+       "flagged": true
+      },
+      "FlakyLens focal": {
+       "p_flaky": 0.2326,
+       "flagged": true
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.7477,
+       "flagged": true
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.6962,
+       "flagged": true
+      },
+      "Kev-4B": {
+       "p_flaky": 0.9001,
+       "flagged": true
+      },
+      "Clef": {
+       "p_flaky": 0.0261,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.0886,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 0.07,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test\npublic void testMethod() {\n    SqlIdentifierParameterSource parameters = new SqlIdentifierParameterSource(identifierProcessing);\n    parameters.addValue(SqlIdentifier.unquoted(\"key1\"), 111, 11);\n    parameters.addValue(SqlIdentifier.unquoted(\"key2\"), 111);\n    SqlIdentifierParameterSource parameters2 = new SqlIdentifierParameterSource(identifierProcessing);\n    parameters2.addValue(SqlIdentifier.unquoted(\"key2\"), 222, 22);\n    parameters2.addValue(SqlIdentifier.unquoted(\"key3\"), 222);\n    parameters.addAll(parameters2);\n    assertSoftly(softly -> {\n        softly.assertThat(parameters.getParameterNames()).isEqualTo(new String[] {\n            \"key1\", \"key2\", \"key3\"\n        }); softly.assertThat(parameters.getValue(\"key1\")).isEqualTo(111); softly.assertThat(parameters.hasValue(\"key1\")).isTrue(); softly.assertThat(parameters.getSqlType(\"key1\")).isEqualTo(11); softly.assertThat(parameters.getValue(\"key2\")).isEqualTo(222); softly.assertThat(parameters.hasValue(\"key2\")).isTrue(); softly.assertThat(parameters.getSqlType(\"key2\")).isEqualTo(22); softly.assertThat(parameters.getValue(\"key3\")).isEqualTo(222); softly.assertThat(parameters.hasValue(\"key3\")).isTrue(); softly.assertThat(parameters.getSqlType(\"key3\")).isEqualTo(Integer.MIN_VALUE); softly.assertThat(parameters.getValue(\"blah\")).isNull(); softly.assertThat(parameters.hasValue(\"blah\")).isFalse(); softly.assertThat(parameters.getSqlType(\"blah\")).isEqualTo(Integer.MIN_VALUE);\n    });\n}",
+     "lines": 15
+    },
+    {
+     "test_id": "idoft-03390",
+     "project": "kylin",
+     "label": "non-flaky",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.9758,
+       "flagged": false
+      },
+      "FlakyLens focal": {
+       "p_flaky": 0.3617,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.9508,
+       "flagged": false
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.9891,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.9939,
+       "flagged": false
+      },
+      "Clef": {
+       "p_flaky": 0.1554,
+       "flagged": false
+      },
+      "Clef-flash": {
+       "p_flaky": 0.2783,
+       "flagged": false
+      },
+      "Jev": {
+       "p_flaky": 0.18,
+       "flagged": false
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test(expected = ClusterStateException.class)\npublic void testMethod() throws IOException {\n    ReceiverAdminClient receiverAdminClient = mockReceiverClientFailOnStopAndSync();\n    coordinator = new Coordinator(metadataStore, receiverAdminClient);\n    Map < Integer, List < Partition > > preAssignMap = metadataStore.getAssignmentsByCube(cubeName).getAssignments();\n    Map < Integer, List < Partition > > newAssignMap = new LinkedHashMap < >();\n    newAssignMap.put(1, Lists.newArrayList(p1, p2, p3));\n    newAssignMap.put(2, Lists.newArrayList(p4, p5));\n    newAssignMap.put(3, Lists.newArrayList(p6));\n    CubeAssignment preAssigment = new CubeAssignment(cube.getName(), preAssignMap);\n    CubeAssignment newAssigment = new CubeAssignment(cube.getName(), newAssignMap);\n    try {\n        coordinator.doReassign(cube, preAssigment, newAssigment);\n    } catch (ClusterStateException rune) {\n        assertSame(ClusterStateException.ClusterState.ROLLBACK_FAILED, rune.getClusterState());\n        assertSame(ClusterStateException.TransactionStep.STOP_AND_SNYC, rune.getTransactionStep());\n        System.out.println(rune.getMessage());\n        throw rune;\n    }\n}",
+     "lines": 20
+    },
+    {
+     "test_id": "idoft-03438",
+     "project": "tyrus",
+     "label": "non-flaky",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.9971,
+       "flagged": false
+      },
+      "FlakyLens focal": {
+       "p_flaky": 0.5373,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.8816,
+       "flagged": false
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.9877,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.9886,
+       "flagged": false
+      },
+      "Clef": {
+       "p_flaky": 0.4989,
+       "flagged": false
+      },
+      "Clef-flash": {
+       "p_flaky": 0.3128,
+       "flagged": false
+      },
+      "Jev": {
+       "p_flaky": 0.45,
+       "flagged": false
+      }
+     },
+     "cues": [
+      "threads"
+     ],
+     "cue_line": "threads (`AtomicBoolean`)",
+     "excerpt": "@Test\npublic void testMethod() throws DeploymentException, InterruptedException, IOException {\n    Map < String, Object > serverProperties = getServerProperties();\n    serverProperties.put(TyrusWebSocketEngine.INCOMING_BUFFER_SIZE, 1);\n    final AtomicBoolean warningLogged = new AtomicBoolean(false);\n    LoggerHandler handler = new LoggerHandler() {\n        @Override\n        public void publish(LogRecord record) {\n            String expectedWarningMessage = LocalizationMessages.ENDPOINT_MAX_MESSAGE_SIZE_TOO_LONG(2, \"onTooBigMessage\", LargeMaxMessageSizeServerEndpoint.class.getName(), 1);\n            System.out.println(\"Expected message: \" + expectedWarningMessage);\n            System.out.println(\"Logged message: \" + record.getMessage());\n            if (expectedWarningMessage.equals(record.getMessage())) {\n                warningLogged.set(true);\n            }\n        }\n    };\n    logger.setLevel(Level.CONFIG);\n    logger.addHandler(handler);\n    Server server = null;\n    try {\n        server = startServer(LargeMaxMessageSizeServerEndpoint.class);\n    } finally {\n        stopServer(server);\n    }\n    assertTrue(warningLogged.get());\n    logger.removeHandler(handler);\n}",
+     "lines": 27
+    }
+   ],
+   "contrast": [
+    {
+     "test_id": "idoft-03338",
+     "project": "commons-collections",
+     "label": "non-flaky",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.9761,
+       "flagged": false
+      },
+      "FlakyLens focal": {
+       "p_flaky": 0.404,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.9509,
+       "flagged": false
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.9336,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.9705,
+       "flagged": false
+      },
+      "Clef": {
+       "p_flaky": 0.0173,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.1191,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 0.08,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "public void testMethod() {\n    final MultiValuedMap < K, V > map = makeFullMap();\n    try {\n        map.removeMapping(\"one\", \"uno\");\n        fail();\n    } catch (final UnsupportedOperationException e) {\n    }\n    this.assertMapContainsAllValues(map);\n}",
+     "lines": 9
+    },
+    {
+     "test_id": "idoft-03418",
+     "project": "castle-java",
+     "label": "non-flaky",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.9067,
+       "flagged": false
+      },
+      "FlakyLens focal": {
+       "p_flaky": 0.277,
+       "flagged": true
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.6724,
+       "flagged": true
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.5978,
+       "flagged": true
+      },
+      "Kev-4B": {
+       "p_flaky": 0.6628,
+       "flagged": true
+      },
+      "Clef": {
+       "p_flaky": 0.1123,
+       "flagged": false
+      },
+      "Clef-flash": {
+       "p_flaky": 0.2705,
+       "flagged": false
+      },
+      "Jev": {
+       "p_flaky": 0.34,
+       "flagged": false
+      }
+     },
+     "cues": [
+      "hash-based or unordered iteration"
+     ],
+     "cue_line": "hash-based or unordered iteration (`toJson`)",
+     "excerpt": "@Test\npublic void testMethod() {\n    CastleContext aContext = new CastleContext();\n    String contextJson = model.getGson().toJson(aContext);\n    JsonParser parser = new JsonParser();\n    String expected = \"{\\\"active\\\":true,\" + SDKVersion.getLibraryString() + \"}\";\n    Assertions.assertThat(parser.parse(contextJson)).isEqualTo(parser.parse(expected));\n}",
+     "lines": 8
+    },
+    {
+     "test_id": "idoft-03781",
+     "project": "spring-data-r2dbc",
+     "label": "non-flaky",
+     "scores": {
+      "CodeBERT CE": {
+       "p_flaky": 0.9855,
+       "flagged": false
+      },
+      "FlakyLens focal": {
+       "p_flaky": 0.648,
+       "flagged": false
+      },
+      "RLCD Laya-512": {
+       "p_flaky": 0.9024,
+       "flagged": false
+      },
+      "CE-only Laya-512": {
+       "p_flaky": 0.9078,
+       "flagged": false
+      },
+      "Kev-4B": {
+       "p_flaky": 0.9823,
+       "flagged": false
+      },
+      "Clef": {
+       "p_flaky": 0.0172,
+       "flagged": true
+      },
+      "Clef-flash": {
+       "p_flaky": 0.0766,
+       "flagged": true
+      },
+      "Jev": {
+       "p_flaky": 0.09,
+       "flagged": true
+      }
+     },
+     "cues": [
+      "nothing visible in the test"
+     ],
+     "cue_line": "nothing visible in the test",
+     "excerpt": "@Test\nvoid testMethod() throws Exception {\n    R2dbcQueryMethod queryMethod = getQueryMethod(\"findFirstByFirstName\", String.class);\n    PartTreeR2dbcQuery r2dbcQuery = new PartTreeR2dbcQuery(queryMethod, operations, r2dbcConverter, dataAccessStrategy);\n    RelationalParametersParameterAccessor accessor = getAccessor(queryMethod, new Object[] {\n        \"John\"\n    });\n    PreparedOperation < ? > preparedOperation = createQuery(r2dbcQuery, accessor);\n    assertThat(formatOperation(preparedOperation)).isEqualTo(formatQuery(\"SELECT \" + ALL_FIELDS + \" FROM \" + TABLE + \" WHERE \" + TABLE + \".first_name = $1 LIMIT 1\"));\n}",
+     "lines": 10
+    }
+   ]
+  },
+  "pool_sizes": {
+   "right": 9,
+   "wrong (minority class)": 124,
+   "wrong (majority class)": 2,
+   "contrast": 211
+  },
+  "tally": {
+   "right": {
+    "n": 9,
+    "counts": {
+     "sleep or wait": 0,
+     "clock or date": 0,
+     "hash-based or unordered iteration": 8,
+     "shared static state": 0,
+     "threads": 0,
+     "network or file I/O": 0,
+     "nothing visible in the test": 1
+    }
+   },
+   "missed": {
+    "n": 124,
+    "counts": {
+     "sleep or wait": 9,
+     "clock or date": 2,
+     "hash-based or unordered iteration": 24,
+     "shared static state": 8,
+     "threads": 5,
+     "network or file I/O": 13,
+     "nothing visible in the test": 78
+    }
+   },
+   "false alarm": {
+    "n": 2,
+    "counts": {
+     "sleep or wait": 0,
+     "clock or date": 0,
+     "hash-based or unordered iteration": 0,
+     "shared static state": 0,
+     "threads": 0,
+     "network or file I/O": 0,
+     "nothing visible in the test": 2
+    }
+   },
+   "all minority-class tests": {
+    "n": 521,
+    "counts": {
+     "sleep or wait": 10,
+     "clock or date": 14,
+     "hash-based or unordered iteration": 229,
+     "shared static state": 11,
+     "threads": 5,
+     "network or file I/O": 24,
+     "nothing visible in the test": 255
+    }
+   },
+   "all majority-class tests": {
+    "n": 3041,
+    "counts": {
+     "sleep or wait": 211,
+     "clock or date": 109,
+     "hash-based or unordered iteration": 650,
+     "shared static state": 143,
+     "threads": 145,
+     "network or file I/O": 407,
+     "nothing visible in the test": 1731
+    }
+   }
+  }
+ },
+ "_excluded": {
+  "code also appears with the other label": 245,
+  "name not removed": 37
+ }
+}

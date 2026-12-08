@@ -1,0 +1,14 @@
+# Detection on IDoFT: same model and settings as configs/codebert_ce.yaml, on canonical IDoFT's four fresh folds.
+# These runs are also the Javadoc comparison's comments-dropped arm.
+# CodeBERT, unweighted cross-entropy, binary detector (project design: "The cross-entropy reference is unweighted.
+# Other hyperparameters follow the FlakyLens code": lr 1e-5, weight decay 0.01, batch 8, 40 epochs,
+# early stopping with patience 20 on validation loss, best epoch restored; Bert_train_per_project.py:155,432,438).
+# Departure (project decision, 2026-10-14): patience 5, not 20. There is no learning-rate schedule, so the restored epoch
+# is unchanged whenever the best epoch is <= 5; it was 1-2 on every Stage 1 run.
+name: codebert_ce_idoft
+model: codebert
+task: binary
+dataset: idoft
+seed: 42
+codebert: {loss: ce, weighted: false, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, platt, platt_em, known_prior]

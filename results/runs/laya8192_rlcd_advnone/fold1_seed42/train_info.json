@@ -1,0 +1,91 @@
+{
+ "best_epoch": 2,
+ "best_val_ce": 0.150718554854393,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.16977307855575613,
+   "val_ce": 0.17354296147823334,
+   "sigma": 0.4,
+   "rl_weight": 1.0,
+   "seconds": 375.2531537370087,
+   "peak_GiB": 9.280185222625732,
+   "val_mean_p_true_class": 0.9634068608283997,
+   "val_mean_p_flaky_on_flaky": 0.00730329193174839,
+   "val_mean_p_flaky_on_nonflaky": 0.003512777155265212
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.15907100763595988,
+   "val_ce": 0.150718554854393,
+   "sigma": 0.25,
+   "rl_weight": 1.0,
+   "seconds": 339.2984449939977,
+   "peak_GiB": 9.502227306365967,
+   "val_mean_p_true_class": 0.9623120427131653,
+   "val_mean_p_flaky_on_flaky": 0.0192730650305748,
+   "val_mean_p_flaky_on_nonflaky": 0.005059590097516775
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.12230308125047604,
+   "val_ce": 0.16937009990215302,
+   "sigma": 0.09999999999999998,
+   "rl_weight": 1.0,
+   "seconds": 326.48760718000995,
+   "peak_GiB": 9.502227306365967,
+   "val_mean_p_true_class": 0.9575722813606262,
+   "val_mean_p_flaky_on_flaky": 0.055096063762903214,
+   "val_mean_p_flaky_on_nonflaky": 0.011202666908502579
+  }
+ ],
+ "class_weights": null,
+ "train_prior": [
+  0.9669953713020728,
+  0.03300462869792715
+ ],
+ "selection": "lowest unweighted validation cross-entropy over epochs",
+ "rl_class_weights": null,
+ "loss_terms": "soft CE + RLCD REINFORCE x1 (adv_norm none)",
+ "max_len": 8192,
+ "head_max_len": 256,
+ "epochs": 3,
+ "micro_batch": 4,
+ "grad_accum": 4,
+ "rl_weight": 1.0,
+ "weighted": false,
+ "adv_norm": "none",
+ "max_tokens": 16384,
+ "config": {
+  "name": "laya8192_rlcd_advnone",
+  "model": "laya",
+  "task": "binary",
+  "dataset": "flakebench",
+  "seed": 42,
+  "laya": {
+   "max_len": 8192,
+   "head_max_len": 256,
+   "epochs": 3,
+   "micro_batch": 4,
+   "grad_accum": 4,
+   "rl_weight": 1.0,
+   "weighted": false,
+   "adv_norm": "none",
+   "max_tokens": 16384
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "platt",
+   "platt_em",
+   "known_prior"
+  ],
+  "keep_comments": false,
+  "save_weights": false,
+  "extra_test": null
+ },
+ "fold": 1,
+ "wall_seconds": 1145.5352050560032,
+ "peak_GiB": 9.502227306365967,
+ "torch": "2.14.1+cu130"
+}

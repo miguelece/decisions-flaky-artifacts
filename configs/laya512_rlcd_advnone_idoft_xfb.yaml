@@ -1,0 +1,11 @@
+# configs/laya512_rlcd_advnone_idoft.yaml, also scoring all 8,210 FlakeBench tests (predictions_extra_flakebench.jsonl) for the IDoFT -> FlakeBench transfer.
+# Training is unchanged.
+name: laya512_rlcd_advnone_idoft_xfb
+model: laya
+task: binary
+dataset: idoft
+seed: 42
+laya: {max_len: 512, head_max_len: 192, epochs: 3, micro_batch: 4, grad_accum: 4, rl_weight: 1.0, weighted: false,
+       adv_norm: none}
+calibration: [raw, ts, platt, platt_em, known_prior]
+extra_test: flakebench

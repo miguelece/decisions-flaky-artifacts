@@ -1,0 +1,9 @@
+# CodeBERT, unweighted cross-entropy, six-way head. P(flaky) = 1 - P(non-flaky).
+# Patience 5 instead of FlakyLens's 20 (project decision, 2026-10-14; see codebert_ce.yaml).
+name: codebert_ce_sixway
+model: codebert
+task: sixway
+dataset: flakebench
+seed: 42
+codebert: {loss: ce, weighted: false, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, bcts, bcts_em]

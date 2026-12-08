@@ -1,0 +1,10 @@
+# The category transfer FlakeBench <-> ReproFlake: configs/codebert_ce_sixway.yaml, also scoring reproflake's fold-k test tests in mapped categories
+# (src/pipeline.py::transfer_rows) as predictions_extra_reproflake.jsonl. Training is unchanged.
+name: codebert_ce_sixway_xrf
+model: codebert
+task: sixway
+dataset: flakebench
+seed: 42
+codebert: {loss: ce, weighted: false, lr: 1.0e-5, batch_size: 8, max_epochs: 40, patience: 5}
+calibration: [raw, ts, bcts, bcts_em]
+extra_test: reproflake

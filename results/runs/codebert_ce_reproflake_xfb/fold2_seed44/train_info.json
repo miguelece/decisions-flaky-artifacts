@@ -1,0 +1,101 @@
+{
+ "best_epoch": 4,
+ "best_val_loss": 0.9350268840789795,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6451539227494859,
+   "val_loss": 1.0146621465682983,
+   "seconds": 11.259162707999849
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.33371974262985765,
+   "val_loss": 1.122007131576538,
+   "seconds": 7.223456218000138
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.3008317479218358,
+   "val_loss": 1.1048446893692017,
+   "seconds": 7.069672845000014
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.20405871937422607,
+   "val_loss": 0.9350268840789795,
+   "seconds": 7.230550545999904
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.11360426101485799,
+   "val_loss": 1.0866457223892212,
+   "seconds": 14.01209090400016
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.041749311848485064,
+   "val_loss": 1.256447434425354,
+   "seconds": 6.984589785000026
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.008937943081373158,
+   "val_loss": 0.9869624972343445,
+   "seconds": 6.875809378999747
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.004462909847548101,
+   "val_loss": 1.108705997467041,
+   "seconds": 7.037986838000052
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.0022144226212709927,
+   "val_loss": 1.2425217628479004,
+   "seconds": 9.873119247999966
+  }
+ ],
+ "class_weights": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "weighted": false,
+ "loss": "ce",
+ "num_labels": 4,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_ce_reproflake_xfb",
+  "model": "codebert",
+  "task": "fourway",
+  "dataset": "reproflake",
+  "seed": 44,
+  "codebert": {
+   "loss": "ce",
+   "weighted": false,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts"
+  ],
+  "extra_test": "flakebench",
+  "keep_comments": false,
+  "save_weights": false,
+  "train_subsample": null
+ },
+ "fold": 2,
+ "wall_seconds": 83.44260216500015,
+ "peak_GiB": 3.211298942565918,
+ "torch": "2.14.1+cu130"
+}

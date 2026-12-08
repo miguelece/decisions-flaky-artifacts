@@ -1,0 +1,14 @@
+# The Javadoc comparison's comments-kept arm, model_input(record, keep_comments=True); otherwise identical to
+# configs/laya512_rlcd_advnone_idoft.yaml, whose runs are the comments-dropped arm. IDoFT's only comments are a leading Javadoc.
+# Laya-512, RLCD + CE (upstream recipe: REINFORCE on log + 0.75 x spherical reward, 4 noisy samples, sigma
+# 0.4 -> 0.1, group-mean baseline) with the RLCD diagnosis fix: the group-centred advantage is NOT divided by its
+# micro-batch std (adv_norm: none). Unweighted, Noul "Is this test flaky?", the pilot configuration otherwise.
+name: laya512_rlcd_advnone_idoft_comments
+model: laya
+task: binary
+dataset: idoft
+seed: 42
+keep_comments: true
+laya: {max_len: 512, head_max_len: 192, epochs: 3, micro_batch: 4, grad_accum: 4, rl_weight: 1.0, weighted: false,
+       adv_norm: none}
+calibration: [raw, ts, platt, platt_em, known_prior]

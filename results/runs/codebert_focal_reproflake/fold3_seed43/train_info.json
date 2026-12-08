@@ -1,0 +1,107 @@
+{
+ "best_epoch": 5,
+ "best_val_loss": 1.5320576429367065,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.8520860142487217,
+   "val_loss": 3.0474348068237305,
+   "seconds": 7.204785337000203
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.5921736852517304,
+   "val_loss": 1.7092357873916626,
+   "seconds": 7.3734983540000485
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.34486186849755823,
+   "val_loss": 2.4287667274475098,
+   "seconds": 7.283388207000144
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.2891110191180992,
+   "val_loss": 1.8711602687835693,
+   "seconds": 7.146268982000038
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.1689821193268458,
+   "val_loss": 1.5320576429367065,
+   "seconds": 7.079223838999951
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.0812852358375755,
+   "val_loss": 2.875859498977661,
+   "seconds": 7.05889305300002
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.04481632432865336,
+   "val_loss": 1.900814414024353,
+   "seconds": 7.15380749000019
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.0014865443775357587,
+   "val_loss": 2.348479986190796,
+   "seconds": 7.205295366999962
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.0003585846644286849,
+   "val_loss": 1.7578606605529785,
+   "seconds": 7.025480173999995
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.00014311799084198618,
+   "val_loss": 1.7896583080291748,
+   "seconds": 7.160745189000181
+  }
+ ],
+ "class_weights": [
+  0.3756377696990967,
+  1.7323529720306396,
+  1.472499966621399,
+  12.270833015441895
+ ],
+ "weighted": true,
+ "loss": "focal",
+ "num_labels": 4,
+ "lr": 1e-05,
+ "batch_size": 8,
+ "max_epochs": 40,
+ "patience": 5,
+ "config": {
+  "name": "codebert_focal_reproflake",
+  "model": "codebert",
+  "task": "fourway",
+  "dataset": "reproflake",
+  "seed": 43,
+  "codebert": {
+   "loss": "focal",
+   "weighted": true,
+   "lr": 1e-05,
+   "batch_size": 8,
+   "max_epochs": 40,
+   "patience": 5
+  },
+  "calibration": [
+   "raw",
+   "ts",
+   "bcts"
+  ],
+  "keep_comments": false,
+  "save_weights": false,
+  "extra_test": null,
+  "train_subsample": null
+ },
+ "fold": 3,
+ "wall_seconds": 74.85582037000017,
+ "peak_GiB": 3.211298942565918,
+ "torch": "2.14.1+cu130"
+}

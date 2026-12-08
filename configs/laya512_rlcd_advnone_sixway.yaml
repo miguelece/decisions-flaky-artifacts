@@ -1,0 +1,11 @@
+# RLCD Laya-512 (adv_norm none, the Laya for every later stage; project decision 2026-10-14) on the six-way
+# Choice head; configs/laya512_ce_sixway.yaml with the RLCD term on, as configs/laya512_rlcd_advnone.yaml is to laya512_ce.yaml.
+# First RLCD run on the six-way head: smoke-gated in the training queue.
+name: laya512_rlcd_advnone_sixway
+model: laya
+task: sixway
+dataset: flakebench
+seed: 42
+laya: {max_len: 512, head_max_len: 192, epochs: 3, micro_batch: 4, grad_accum: 4, rl_weight: 1.0, weighted: false,
+       adv_norm: none}
+calibration: [raw, ts, bcts, bcts_em]
