@@ -6,7 +6,8 @@ import re
 
 from src.data.java import tokenize
 
-BOUNDARY_FEATURES = ("K05", "K06", "K08", "K09", "K10", "K13")
+BOUNDARY_FEATURES = ("test_annotation", "starts_with_at", "top_level_methods", "type_declaration", "ends_with_brace",
+                     "access_modifier_first")
 KEYWORDS = frozenset("""abstract assert boolean break byte case catch char class const continue default do
 double else enum extends final finally float for goto if implements import instanceof int interface long
 native new package private protected public return short static strictfp super switch synchronized this
@@ -96,7 +97,7 @@ class _Tokens:
 
 
 def boundary_features(text):
-    """[K05, K06, K08, K09, K10, K13] of `text`."""
+    """The six `BOUNDARY_FEATURES` of `text`, in that order."""
     tk = _Tokens(tokenize(text))
     v = tk.text
     spans = [tk.annotation_span(i) for i in range(tk.n)]

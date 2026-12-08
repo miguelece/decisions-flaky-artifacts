@@ -226,7 +226,7 @@ def test_length_features():
 
 
 @pytest.mark.parametrize("text,expected", [
-    # K05 K06 K08 K09 K10 K13
+    # test_annotation starts_with_at top_level_methods type_declaration ends_with_brace access_modifier_first
     ("@Test\npublic void testMethod() {\n    f();\n}", [1, 1, 1, 0, 1, 1]),
     ("@org.junit.Test(timeout = 5)\nvoid testMethod() throws IOException, X {\n}", [1, 1, 1, 0, 1, 0]),
     ("public void a() {\n}\nprivate int b(List<List<String>> x) {\n    return 1;\n}", [0, 0, 2, 0, 1, 1]),

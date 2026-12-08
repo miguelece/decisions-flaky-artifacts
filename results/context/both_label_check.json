@@ -24,7 +24,7 @@
  "fix_wholly_outside_test_method": 2,
  "fix_partly_outside_test_method": 38,
  "fix_in_test_method_only": 4,
- "method": "Per pair: the test method at both commits against the shown code (token level, local clones read with lazy fetching off), the PR's files, patch and commits and the commit comparisons (read-only GitHub GETs), then a review (2026-10-27): per PR an origin lens and a fix-location lens, each told to refute, and a critic that re-checked all 44 pairs. Verdict ids: A1 shown code = method at the PR head, not at detection; A2 that change comes from the PR's commits; A3 the shown code is the PR's post-fix version; P1 the context difference is exactly the listed piece; P2 it is part of the PR's change; P3 (pairs that do not differ) the change lies in the test method; P4 the resolver missed nothing.",
+ "method": "Per pair: the test method at both commits against the shown code (token level, local clones read with lazy fetching off), the PR's files, patch and commits and the commit comparisons (read-only GitHub GETs), then a review (2026-10-27): per PR an origin lens and a fix-location lens, each told to refute, and a critic that re-checked all 44 pairs. Verdict keys: shown_code_is_pr_head, shown code = method at the PR head, not at detection; change_from_pr_commits, that change comes from the PR's commits; shown_code_is_post_fix, the shown code is the PR's post-fix version; difference_is_listed_piece, the context difference is exactly the listed piece; difference_in_pr_change, it is part of the PR's change; change_in_test_method, for pairs that do not differ, the change lies in the test method; resolver_missed_nothing, the resolver missed nothing.",
  "rows": [
   {
    "tests": [
@@ -46,12 +46,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson JsonElement trees (assertJsonStringEquals) instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -74,12 +74,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -102,12 +102,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -130,12 +130,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -158,12 +158,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -186,12 +186,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -214,12 +214,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -242,12 +242,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -270,12 +270,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -298,12 +298,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -326,12 +326,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -354,12 +354,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -382,12 +382,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -410,12 +410,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 1 call",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -438,12 +438,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -466,12 +466,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -494,12 +494,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -522,12 +522,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -550,12 +550,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -578,12 +578,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -606,12 +606,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -634,12 +634,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -662,12 +662,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -690,12 +690,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -718,12 +718,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -746,12 +746,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -774,12 +774,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -802,12 +802,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 1 call",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -830,11 +830,11 @@
    "fix_location": "test method only",
    "fix_approach": "loosen contains() checks to accept the field with or without a trailing comma (field order varies)",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P3": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "change_in_test_method": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -857,12 +857,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -885,12 +885,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -913,12 +913,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 1 call",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -941,12 +941,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 1 call",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -969,12 +969,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -997,12 +997,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -1025,12 +1025,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -1053,12 +1053,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -1081,12 +1081,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare pretty-printed JSON as gson trees instead of strings; 1 call",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -1109,11 +1109,11 @@
    "fix_location": "test method only",
    "fix_approach": "use LinkedHashMap instead of HashMap for the input map and expect the query string in insertion order (the PR also edits the import line). Both rows' shown code is already the post-fix method (LinkedHashMap): compare_to_shown det=false, fix=true. This is the both-label artifact: the flaky row's input equals the fixed twin's.",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P3": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "change_in_test_method": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -1136,11 +1136,11 @@
    "fix_location": "test method only",
    "fix_approach": "use LinkedHashMap instead of HashMap so the map iteration order is the same each time (the PR also adds an import). Both rows' shown code is the post-fix method: compare_to_shown det=false, fix=true. This is the both-label artifact.",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P3": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "change_in_test_method": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -1163,12 +1163,12 @@
    "fix_location": "test method + setup (setUp and tearDown); the test method itself is unchanged by the PR",
    "fix_approach": "reset the shared static Tracer.exceptionPredicate in @Before/@After so setExceptionPredicate cannot leak into the other tests (order-dependent pollution); an earlier PR commit reset it inside the test methods instead",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "refuted",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "refuted",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -1191,12 +1191,12 @@
    "fix_location": "test method + setup (setUp and tearDown); the test method itself is unchanged by the PR",
    "fix_approach": "reset the shared static Tracer.exceptionPredicate in @Before/@After to stop the order-dependent leak from setExceptionPredicate; an intermediate PR commit (the detection_sha) reset it inside the test method instead",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "refuted",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "refuted",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -1219,12 +1219,12 @@
    "fix_location": "test method only",
    "fix_approach": "Assert on the array length plus hamcrest arrayContainingInAnyOrder instead of an order-sensitive assertArrayEquals over HashSet iteration order. Supporting changes outside the method: two static imports and a hamcrest-library test dependency in hbase-common/pom.xml. An earlier PR commit that made the ClassFinder callee ordered (LinkedHashSet plus Arrays.sort) was reverted before the head.",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P3": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "change_in_test_method": "holds",
+    "resolver_missed_nothing": "holds"
    }
   },
   {
@@ -1247,12 +1247,12 @@
    "fix_location": "test method + helper method in test class",
    "fix_approach": "compare JSON as gson trees instead of strings; 2 calls",
    "verdicts": {
-    "A1": "holds",
-    "A2": "holds",
-    "A3": "holds",
-    "P1": "holds",
-    "P2": "holds",
-    "P4": "holds"
+    "shown_code_is_pr_head": "holds",
+    "change_from_pr_commits": "holds",
+    "shown_code_is_post_fix": "holds",
+    "difference_is_listed_piece": "holds",
+    "difference_in_pr_change": "holds",
+    "resolver_missed_nothing": "holds"
    }
   }
  ]
